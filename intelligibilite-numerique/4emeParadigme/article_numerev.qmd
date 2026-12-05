@@ -1,0 +1,398 @@
+---
+title: "Du texte au diagramme : modéliser les pouvoirs dans un environnement numérique"
+title-en: "From text to diagram: modelling powers in a digital environment"
+version: 0.1.0
+lang: fr
+bibliography:
+  - references.bib
+  - references_ajouts.bib
+csl: apa.csl
+number-sections: true
+crossref:
+  fig-title: Figure
+  fig-prefix: Figure
+  sec-prefix: section
+  title-delim: " :"
+author:
+  - name: Samuel Szoniecky
+    orcid: 0000-0002-7643-3342
+    email: samuel.szoniecky@univ-paris8.fr
+    affiliations:
+      - name: Laboratoire Paragraphe
+        address: Université Paris 8
+        city: Saint-Denis
+        country: France
+abstract-title: Résumé
+abstract: |
+  Les intelligences artificielles génératives deviennent des consommables incontournables du travail scientifique et renforcent le 4e paradigme de la science fondé sur l'exploration des données massives. Plutôt que de nous en tenir à une interprétation critique de leurs productions ou au décryptage de leurs présupposés, nous proposons une méthode de modélisation infocommunicationnelle pour évaluer comment ces outils augmentent ou diminuent les pouvoirs de discerner, de raisonner, de résonner et d'agir des acteurs humains et des agents numériques. Nous présentons un protocole en six étapes, mis en œuvre dans Omeka S et expérimenté avec des étudiants de master, qui décrit une activité (ici l'écriture d'un article scientifique) sous la forme de raisons trajectives, de pulsations existentielles et de pouvoirs existentiels dont l'intensité est évaluée. Cette proposition méthodologique exploratoire vise à fournir des supports de discussion argumentée sur l'éthique du numérique. Elle nous conduit enfin à défendre l'intérêt d'une pensée diagrammatique, complémentaire de la pensée textuelle, pour communiquer avec les machines et gérer la complexité des écosystèmes de connaissances.
+keywords:
+  - quatrième paradigme
+  - intelligence artificielle générative
+  - modélisation
+  - pouvoir d'agir
+  - éthique du numérique
+  - diagramme
+---
+
+::: {.abstract-en lang="en"}
+**Abstract**
+
+Generative artificial intelligences are becoming indispensable consumables of scientific work and reinforce the fourth paradigm of science, based on the exploration of massive data. Rather than limiting ourselves to a critical interpretation of their outputs or to deciphering their assumptions, we propose an info-communicational modelling method to assess how these tools increase or decrease the powers of discerning, reasoning, resonating and acting of human actors and digital agents. We present a six-step protocol, implemented in Omeka S and tested with master's students, which describes an activity (here, writing a scientific article) in terms of trajective reasons, existential pulsations and existential powers whose intensity is evaluated. This exploratory methodological proposal aims to provide material for reasoned discussions on digital ethics. Finally, it leads us to argue for diagrammatic thinking, complementary to textual thinking, as a way of communicating with machines and managing the complexity of knowledge ecosystems.
+
+**Keywords:** fourth paradigm, generative artificial intelligence, modelling, power to act, digital ethics, diagram
+:::
+
+## Les pouvoirs du quatrième paradigme
+
+La multiplication des grands modèles de langage (LLM) et leurs usages de plus en plus nombreux placent les technologies intelligentes [@verlaet2020] au cœur des pratiques scientifiques que ce soit pour gérer la production de textes, pour calculer des modèles économiques, biologiques ou physiques ou même pour gagner un prix Nobel [@mauger2025]. Ces "IAs" accentuent encore l'importance du 4e paradigme de la science [@tansley2009] en offrant des capacités nouvelles à l’exploration des données massives qui occupe désormais une place prépondérante dans le processus de découverte scientifique. L'IA devient un consommable incontournable au même titre que le traitement de texte qui a révolutionné l'éditorialisation scientifique il y a plus de trente ans [@biezunski1989], ou le CMS (Content Management System) il y a plus de vingt ans [@broudoux2005]. Aujourd'hui, ces outils numériques forment des environnements spécifiques, des milieux [@berque2009], dans lesquels nous évoluons en nous "co-développant" [@bachimont2020]. Humains et machines partagent des écosystèmes communs dont ils sont les acteurs humains [@callon2006] ou les agents numériques [@abrami2014; @balbo2018; @barkol2025]. Ils possèdent des compétences spécifiques et des manières d'être [@latour2012] qui ne sont pas toujours réciproquement profitables et de manière plus flagrante quand on prend en compte ces environnements dans leurs dimensions géopolitiques [@saleh2024].
+
+À la question de pourquoi le développement de ces environnements est de plus en plus rapide et global alors qu'ils ne sont pas toujours durables et profitables, notre éditeur de texte (Visual Studio Code + Copilot cf. <https://visualstudio.microsoft.com/fr/github-copilot/>) nous propose de continuer d'écrire la suite de notre article et nous propose le texte suivant :
+
+> "Une accélération technologique non sans conséquence
+>
+> Le développement rapide et global des environnements numériques s'explique par plusieurs facteurs. Tout d'abord, la convergence des technologies de l'information et de la communication (TIC) a permis une interconnexion sans précédent des systèmes, facilitant ainsi leur adoption à grande échelle [@castells2000]. Ensuite, la pression économique et sociale pour innover et rester compétitif pousse les acteurs à intégrer ces technologies, souvent sans évaluation approfondie de leur durabilité ou de leur impact à long terme [@schwab2017].
+>
+> Cependant, cette accélération n'est pas sans conséquence. Les infrastructures numériques consomment des ressources énergétiques et matérielles importantes, contribuant à l'épuisement des ressources naturelles et à l'augmentation des émissions de gaz à effet de serre [@bordage2019]. De plus, les inégalités d'accès et de compétences numériques creusent des écarts entre les populations, limitant les bénéfices potentiels pour certains groupes [@vandijk2019].
+>
+> Face à ces défis, il devient crucial de réfléchir à des approches qui favorisent une symbiose durable entre les acteurs humains, les agents numériques et les environnements. Cela implique de repenser les processus de conception, d'évaluation et de régulation des technologies pour qu'ils intègrent des critères de durabilité, de profitabilité et d'équité."
+
+Que faire face à cette proposition ?
+
+Nous pourrions nous contenter de cette réponse et après quelques vérifications de bibliographie et un peu de mise en page, passer à une autre question et ainsi de suite, paragraphes après paragraphes, écrire un article cohérent, mais sans doute insipide, car reflétant uniquement l'état de l'art statistique des questions abordées.
+
+Nous pourrions aussi rentrer dans les détails de cette réponse pour en faire une interprétation précise et questionner :
+
+> "non pas la "vérité" d'une connaissance, mais son "importance", non pas son contenu, mais le cadrage des pratiques qui conditionnent son statut et ses utilisations possibles." [@citton2010, p. 30]
+
+Par exemple, il est symptomatique de lire dans la conclusion que propose l'IA que "Face à ces défis" d'une "accélération technologique" la solution consiste à créer de nouvelles technologies : "Cela implique de repenser les processus de conception". Même si cette solution technophile est atténuée par des processus "d'évaluation et de régulation", l'IA ne propose pas de mettre fin à cette course à la technique. Comment l'en blâmer, qui d'un tant soit peu raisonnable, scierait la branche sur laquelle il est assis... Mais nous supposons là une conscience que cette IA serait capable de convoquer pour justifier son existence et faire en sorte qu'elle perdure. Sans rentrer dans les débats sur l'émergence effective ou non de cette conscience artificielle ou d'une IA générale (<https://fr.wikipedia.org/wiki/Intelligence_artificielle_g%C3%A9n%C3%A9rale>), retenons tout de même qu'ils posent une question éthique comme le souligne Alain Cardon :
+
+> "le développement puis la mise en exploitation de systèmes psychiques artificiels dotés de consciences intentionnelles doivent nécessairement poser le problème des choix de leurs usages ou bien la décision justifiée de sa non-réalisation. Donc, il faut clairement poser maintenant le problème éthique de l’usage de la conscience artificielle." [@cardon2018, p. 2]
+
+Une autre possibilité, comme le propose Marcello Vitali Rosati, serait de décrypter les approches computationnelles mises en place par les ingénieurs qui ont conçu l'IA que nous utilisons, afin de "saisir les présupposés épistémologiques, les implications politiques et culturelles, les visions du monde" [@vitalirosati2025] et ainsi estimer quelles valeurs de l'intelligence sont affirmées et dans quelles hiérarchies sociales elles nous placent. C'est sans doute un travail très important à mener face à des pratiques impliquant des formalismes très complexes que nous faisons fonctionner sans questionner leurs sens comme le soulignait Miora Mugur-Schächter, il y a déjà vingt ans dans le domaine de la mécanique quantique en définissant les objectifs de la méthode de conceptualisation relativisée qui :
+
+> "élabore un système cohérent et consensuel d'algorithmes de conceptualisation : des algorithmes de génération et développement de sens; à caractère effectif et protégés par construction de toute insertion de faux problèmes ou de paradoxes." [@mugur-schächter2006, p. 314]
+
+Toutefois, si l'on adhère aux analyses sur le capitalisme cognitif avancé [@corteel2025], il est discutable de nous lancer dans un décryptage de technologies qui cherchent "à favoriser l’intégration des actions entraînant des gains (information) et l’évacuation des actions entraînant des pertes sur les marchés (entropie), par-delà l’échange interindividuel, au niveau de la coopération entre les cerveaux et les IA". Il nous semble que cette stratégie de décryptage aurait comme effet d'accélérer encore davantage l'aliénation de "nos facultés d’invention, de création ou d’innovation" :
+
+> "Car ce qui compte, ce n’est pas ce que j’écris, c’est l’activité cognitive que je génère dans l’échange avec l’IA ; c’est la valeur d’échange immatérielle, dont on m’exproprie en analysant mon activité cognitive." [@corteel2025]
+
+Nous pourrions aussi partir de l'idée que "les intelligences artificielles génératives ne laissent aucune place aux activités d’expression, d’interprétation, de discussion ou de délibération" [@alombert2023] pour diagnostiquer avec raison les problèmes soulevés par ces technologies intellectuelles :
+
+> "le modèle mis en œuvre par un outil comme ChatGPT est un modèle purement consumériste, au sein duquel l’usager est réduit à une position de passeur de commande et de consommateur de contenu, privé de la possibilité de participer à la production symbolique (d’images ou de textes) car incapable de comprendre les règles qui permettent la « génération automatique » des contenus ni de remonter aux sources des opérations algorithmiques." [@alombert2023]
+
+Relativisons cette position en replaçant ce propos dans un autre contexte, par exemple celui de l'alimentation. La citation ci-dessus garde tout son sens si l'on pense aux consommateurs qui se nourrissent de plats ultra-transformés sans connaître ni la recette ni le mode de fabrication d'un plat : ils ne participent pas "à la production symbolique" ou plutôt ils participent uniquement à la production symbolique de la marque du produit qu'ils consomment. À l'opposé, les personnes qui cuisinent et mangent les légumes de leur jardin comprennent parfaitement que la « génération automatique » des légumes n'est pas si automatique que ça et demande beaucoup d'efforts même s'ils s'aident d'un motoculteur, de produits chimiques, d'une communauté... Entre ces consommateurs et ces producteurs, il y a une multitude de relations possibles entre des aliments et leur consommation que chacun de nous compose suivant des agencements plus ou moins équilibrés : pensons à ces boites de soupes qu'Andy Warhol a transformées en œuvres d'art...
+
+Même si dans l'article que nous venons de citer, Anne Alombert émet quelques doutes quant à l'usage des analogies pour comprendre et analyser un phénomène, celle que nous venons d'utiliser montre toute la complexité inhérente à la consommation d'un produit qu'il soit une carotte ou un chatbot. Au-delà d'une analyse des impacts généraux de l'IA sur nos pratiques [@eddekkar2025], ce sont ces multitudes d'agencements et d'équilibres plus ou moins stables qu'il nous faut étudier pour analyser et comprendre les enjeux du quatrième paradigme de la science. Nous sommes dans un environnement complexe où les IAs deviennent indispensables à la pratique scientifique, mais aussi problématiques quant à leurs usages pour par exemple produire rapidement un texte sans saveur et contenant des erreurs. Entre l'interprétation critique des productions de ces IAs, le décryptage de leurs présupposés épistémologiques et la construction d'automates computationnels au service de l’intelligence collective [@alombert2023], nous proposons dans cet article une méthode de modélisation infocommunicationnelle ayant pour ambition d'évaluer la fluctuation des pouvoirs dans les activités intellectuelles.
+
+Nous nous plaçons dans les perspectives de recherche qu'empruntent @chateauraynaud_algorithmes_2025 pour analyser les pouvoirs des algorithmes dans un écosystème sociotechnique. Mais au lieu de privilégier uniquement l'étude de l'environnement matériel dans lequel ils existent, nous nous intéresserons aussi aux relations qu'entretiennent ces matérialités avec nos "intériorités" [@descola2005]. Notre objectif est de définir un protocole de modélisation et d'analyse de ses relations comme le proposent les recherches pour une science de la collaboration humain-IA pour la prise de décision :
+
+> "Future research will require longitudinal field studies, shared benchmarks that evaluate collaboration processes rather than accuracy alone, and deeper investigation into how Human–AI teams evolve, adapt, and maintain alignment over time" [@gonzalez2026, p. 18]
+
+Nous proposons une méthode pour analyser comment un individu humain ou artificiel évolue dans un environnement et quelles répercussions cela engendre. Nous concevons ces modélisations et ces analyses comme un travail d'introspection qui cherche à révéler "l'authenticité" [@benbouzid2025] de nos pratiques, renforcer notre esprit critique [@jacquemot2025] et nous conduire à des choix éthiques [@deleuze2003a], c'est-à-dire des choix dont nous sommes capables de vivre les conséquences.
+
+Dans un premier temps, nous expliquerons comment modéliser des actions situées [@quéré2020] sous la forme de flux infocommunicationnels. Dans un second temps, nous présenterons un protocole [@sauret2017] en prenant comme exemple l'écriture d'un article scientifique, afin de mesurer l'augmentation et la diminution des pouvoirs de discernement, de raisonnement, de résonance et d'agir [@szoniecky2020].
+
+En conclusion, nous expliquerons pourquoi cette expérience de modélisation et d'évaluation tend vers un dépassement de la pensée textuelle au profit d'une pensée diagrammatique qui mobilise des "schémas interprétatifs" [@bachimont2020] impliquant des capacités de calcul de plus en plus grandes et une adéquation de plus en plus forte entre acteurs humains et agents numériques.
+
+Avec cet article, nous souhaitons orienter les réflexions sur l'intelligibilité du numérique vers une méthodologie précise incluant des protocoles spécifiques ouvrant à des discussions argumentées et constructives. Ce qui nous intéresse ici, c'est de poser les bases d'une discussion sur l'éthique du numérique ayant pour objectif de choisir d'exercer ou non les pouvoirs qui sont à notre disposition.
+
+## Modéliser les pouvoirs dans les flux infocommunicationnels
+
+Il faudrait sans doute replacer les propos qui vont suivre dans un état de l'art plus consistant qui présenterait comment nous positionnons "les images de pensée" [@caraës2011] comme des cartographies [@guattari1989] issues d'une modélisation des espaces vivants [@aït-touati2019], à partir d'une esthétique orientée par les données [@drucker2020] et d'une sémiotique visuelle spécifique [@dondero2020] se basant sur une théorie de l'esprit [@plagnol2025]. Mais cela dépasserait grandement le cadre de cet article dont l'objectif principal est de présenter une méthode concrète pour analyser les fluctuations de pouvoirs à partir d'une modélisation des flux infocommunicationnels qui s'appuie sur les principes de modélisation et de représentation que nous avons présentés dans notre HDR [@szoniecky2024].
+
+Pour illustrer notre utilisation de cette méthode de modélisation des communications entre acteurs et agents dans l'environnement numérique, nous prendrons un exemple en lien avec le quatrième paradigme de la science : l'écriture d'un article scientifique. Pour ce faire, nous modéliserons un écosystème de connaissances en concevant cette pratique comme la définition d'une multitude d'états transitoires dans ce qu'on pourrait nommer une "chronotopologie" [@ferri2021]. En accord avec les principes que nous avons définis dans notre HDR [@szoniecky2024] et du méta-modèle ontoéthique qui en résulte (@fig-ModeleExistenceInformationnelle), nous représentons ces successions d'états topologiques sous la forme d'une existence informationnelle dans un espace-temps donné. Nous ne détaillerons pas ici les principes théoriques et cartographiques du méta-modèle qui compose les dimensions de l’existence (physique, actant, concept, rapport) corrélées aux métriques (euclidienne, topographique, topologique, temporelle) permettant de les mesurer ; aux concepts prétopologiques (extérieur, bord, intérieur, flux) permettant de les modéliser et aux analogies (branches, graines, racines, sève) permettant de les représenter :
+
+![Modèle d'une existence informationnelle](media/ExistenceInformationnelle.png){#fig-ModeleExistenceInformationnelle}
+
+Dans notre HDR, nous avons montré que ce méta-modèle sert à calculer les complexités d'un écosystème de connaissances, comment les représenter, les explorer, les analyser et définir des objectifs existentiels. Ce qui nous importe ici, c'est de montrer que ce méta-modèle sert aussi à calculer des fluctuations de puissances dont les analyses alimenteront des discussions éthiques pour déterminer collectivement : quelles puissances préserver pour atteindre quels états précis de l'écosystème ?
+
+Pour calculer ces fluctuations de puissances, nous utilisons les principes des « pulsations existentielles » [@berque2009, p. 402] dans un cycle de sémiose [@µ2015] qui mettent en jeu successivement trois processus correspondant à trois pouvoirs : le pouvoir de discernement (anasémiose), le pouvoir de raisonnement / résonance (élaboration sémiotique), le pouvoir d’agir (catasémiose) (cf. @fig-dynamiquesPulsationsExistentielles). Aux deux extrémités du cycle, des interfaces transforment la matière en pensée (discernement) et la pensée en matière (agir), elles sont les « cribles » [@guattari1992] par lesquels passent les « pulsations existentielles » qui plongent dans l’intimité de nos élaborations et rebondissent jusqu’à la surface de nos expressions en élimant les « valeurs superflues » et en se chargeant des « valeurs importantes ». Ces cribles, Descola propose de les structurer à partir de « matrices ontologiques » [@descola2005, p. 323] qui définiront les rapports entre physicalités et intériorités. @hofstadter2013 [p. 233] nous expliquent que nous élaborons ces cribles par adoption et création d’un réseau d’analogies de plus en plus complexes. Ces auteurs venant de la sémiologie, de la géographie, de l’anthropologie, de l’intelligence artificielle et de la psychologie s’accordent pour dire qu’il est possible de modéliser ces interfaces, ces cribles, ces rapports, ces réseaux d’analogies qui vont influencer nos affects [@lordon2025] pour augmenter ou diminuer nos pouvoirs de discerner, de raisonnement / résonance et d'agir.
+
+![Dynamiques des pulsations existentielles](media/pulsationsExistentielles.png){#fig-dynamiquesPulsationsExistentielles fig-align="center" width="463"}
+
+Nous avons développé un environnement numérique pour modéliser et représenter les fluctuations de pouvoir que produisent les pulsations existentielles. Cet environnement a été expérimenté dans le cadre d'un cours sur l'Éthique des écosystèmes numériques donné en 2025 et 2026 aux étudiants du Master 2 Analyse et Conception des Environnements Humains Numériques (ACEHN)^[<https://humanites-numeriques.univ-paris8.fr/-Master-ACEHN->]. Cet environnement se compose de :
+
+-   une base de données d'objets définis par 4 classes différentes et leurs relations (@fig-diagClassRaisonTrajective) : des raisons trajectives, des pulsations existentielles, des pouvoirs, des temporalités.
+-   une application web de gestion de ces objets et de leur visualisation sous forme de diagramme (@fig-appliweb_raisontrajective).
+
+::: {#fig-diagClassRaisonTrajective}
+```{mermaid}
+classDiagram
+class Pouvoir["Pouvoir existentiel"] {
+    +String Title
+    +String Description
+    +Item a comme physique
+    +Item a comme crible
+    +Item a comme actant
+    +Item a comme concept
+    +Types de pouvoir Type
+    +Integer Intensité
+}
+class pulsationExistentielle["Pulsation existentielle"] {
+    +String Title
+    +String Description
+    +Item A comme pouvoir
+    +Item Flux
+}
+class raisonTrajective["Raison trajective"] {
+    +String Title
+    +String Description
+    +Item A comme pulsation existentielle
+}
+class Temporalitérelativedespulsations["Temporalité relative des pulsations"] {
+    +Temporalités Temporal Coverage
+    +Item A comme pulsation existentielle
+}
+raisonTrajective "1" --> "*" pulsationExistentielle : Ordre de la pulsation existentielle
+pulsationExistentielle "0" --> "*" Temporalitérelativedespulsations : A comme flux
+pulsationExistentielle "1" --> "*" Pouvoir : A comme pouvoir
+Temporalitérelativedespulsations "1" --> "*" pulsationExistentielle  : A comme pulsation existentielle
+```
+
+Diagramme de classes pour la modélisation des raisons trajectives
+:::
+
+Une des fonctions très utiles d'Omeka S consiste à donner comme valeur d'une propriété une ou plusieurs ressources (item, collection, media) présentes dans la base de données. Ainsi, il est possible de créer des réseaux d'objets à partir d'un triplet RDF : sujet = une ressource -\> prédicat = une propriété de la ressource -\> objet = une ou plusieurs ressources.
+
+Dans le protocole que nous proposons, chaque classe d'objets est reliée aux autres par des propriétés spécifiques comme le décrit le diagramme de classes (@fig-diagClassRaisonTrajective) en précisant le type "item" pour les propriétés concernées.
+
+## Protocole de modélisation dans Omeka S
+
+Nous utilisons l'application Web PHP Omeka S (<https://omeka.org/s/>), car elle fournit les fonctionnalités nécessaires pour mettre à disposition les données de la recherche suivant les principes FAIR (Facile à trouver, accessible, interopérable et réutilisable) [@petitjean-monnin2020]. De plus, le développement sous la forme de modules offre une grande souplesse pour ajouter des fonctionnalités spécifiques comme la génération de diagramme, la transcription automatique, l'importation de données extérieures...
+
+Le protocole de modélisation des pouvoirs dans les flux infocommunicationnels consiste dans un premier temps à décrire les éléments qui composent les 4 dimensions existentielles d'un environnement (cf. @fig-ModeleExistenceInformationnelle), puis dans un second temps, à évaluer l'augmentation ou la diminution des pouvoirs dans les rapports qui composent une suite d'événements (raison trajective) entre les physicalités et les intériorités, entre les intériorités elles-mêmes et entre les intériorités et les physicalités (pulsations existentielles). Par exemple, un changement d'actant dans la pulsation existentielle "consulter une page Web" induit une augmentation du pouvoir d'agir si cet actant est un adulte majeur et une diminution si c'est un enfant mineur puisque ce dernier n'est pas autorisé à voir des pages réservées aux adultes. Autre exemple, l'utilisation du crible "Inspecter" dans un navigateur Web augmente le pouvoir de discernement en montrant les structures HTML d'une page...
+
+Nous avons résumé le protocole de modélisation en six étapes.
+
+### Créer une raison trajective {#sec-etape-raison}
+
+Cette étape consiste à créer dans Omeka S un item en utilisant le "ressource template" (cf. documentation^[<https://omeka.org/s/docs/user-manual/content/resource-template/>]) : Raison trajective (définition en json^[<https://acehn.jardindesconnaissances.fr/api/resource_templates/47>]).
+
+La raison trajective est définie par :
+
+-   un nom,
+
+-   une courte description,
+
+-   une temporalité des flux événementiels.
+
+Créer une raison trajective consiste à organiser les événements qui se produisent dans un environnement. À la manière d'une partition musicale [@stransky2014], la raison trajective va définir les relations temporelles des événements suivant une méthode spécifique. Par exemple, dans le cas qui nous occupe à savoir "La rédaction d'un article scientifique" (<https://acehn.jardindesconnaissances.fr/s/ecosysteme_connnaissances-ecrire_article_scientifique/page/accueil>), nous définissons quatre flux dans l'environnement :
+
+1.  Répondre à un appel à proposition,
+
+2.  Rédiger une proposition d'article,
+
+3.  Écrire un article scientifique,
+
+4.  Publier un document.
+
+Dans ce cas, la succession des flux est organisée de manière causale : il est nécessaire de faire l'action 1 avant l'action 2, etc. Toutefois, on peut imaginer bien d'autres manières d'organiser la succession des flux, en utilisant par exemple la méthode de l'effectuation :
+
+> "Causation processes take a particular effect as given and focus on selecting between means to create that effect. Effectuation processes take a set of means as given and focus on selecting between possible effects that can be created with that set of means." [@sarasvathy2001]
+
+Quelle que soit la méthode utilisée pour organiser la succession des événements, ceux-ci sont modélisés par une pulsation existentielle et un ordre qui correspond à la position temporelle de l'événement dans la raison trajective.
+
+### Créer des pulsations existentielles {#sec-etape-pulsation}
+
+Dans Omeka S, cela consiste à créer un item en utilisant le "ressource template" : Pulsation existentielle (définition en json^[<https://acehn.jardindesconnaissances.fr/api/resource_templates/45>]).
+
+Une pulsation existentielle est modélisée par :
+
+-   un titre,
+
+-   une courte description,
+
+-   un ensemble de pouvoirs,
+
+-   des relations avec d'autres pulsations.
+
+Alors que la temporalité des flux dans la raison trajective est déterminée par une succession temporelle d'états suivant une règle spécifique comme la causalité, dans les pulsations existentielles les relations entre les flux s'organisent par une temporalité relative : avant, pendant ou après. Cette gestion temporelle entre une succession des flux pour les raisons trajectives et une temporalité relative pour des pulsations existentielles permet de définir l'ordre des flux (raison trajective) et les liens entre flux (pulsation existentielle).
+
+Par exemple, la pulsation existentielle "Rédiger une proposition d'article" (<https://acehn.jardindesconnaissances.fr/s/ecosysteme_connnaissances-ecrire_article_scientifique/item/64549>) est modélisée avec trois pouvoirs :
+
+-   Définir un contexte avec Gemini,
+
+-   Définir un contexte manuellement,
+
+-   Définir un contexte avec Gemini - Visual Studio - Copilot.
+
+Cette pulsation est en relation avec une autre pulsation :
+
+-   avant : Être informé d'un appel à communication
+
+Cette modélisation n'a pas pour vocation d'être exhaustive et de refléter tous les états possibles de l'environnement, mais uniquement les états qui sont signifiants par rapport à une problématique spécifique. Ainsi, les trois pouvoirs que nous avons choisis illustrent trois états possibles de la pulsation suivant que nous l'expérimentons avec des IAs ou non.
+
+### Créer les pouvoirs existentiels {#sec-etape-pouvoir}
+
+Pour créer un pouvoir existentiel dans Omeka S, il faut créer un item en utilisant le "ressource template" : Pouvoir existentiel (définition en json^[<https://acehn.jardindesconnaissances.fr/api/resource_templates/46>]).
+
+Un pouvoir existentiel définit l'intensité d'un rapport entre des dimensions ontologiques composant une existence informationnelle (@fig-ModeleExistenceInformationnelle).
+
+L'intensité du pouvoir est définie suivant une échelle :
+
+-   -100 = diminution extrême du pouvoir
+
+-   0 = pas de fluctuation du pouvoir. Notons qu'il peut sembler incohérent de définir une intensité à 0, car une pulsation engendre toujours une fluctuation. D'autre part, si le pouvoir n'entraîne pas de fluctuation : pourquoi le modéliser alors qu'il est insignifiant ? Toutefois, nous défendons ici la possibilité d'un point de vue subjectif : "ça ne change rien". Nous verrons plus loin (@sec-analyser) comment une modélisation initiale qui reflète le point de vue du modélisateur est utile pour récolter d'autres points de vue qui eux peuvent considérer qu'un pouvoir n'apporte aucune fluctuation dans la pulsation.
+
+-   +100 = augmentation extrême du pouvoir
+
+Les dimensions ontologiques qui composent le rapport ne sont pas les mêmes suivant le type de pouvoir, chacun correspondant à une séquence de la pulsation physicalités \<-\> intériorités. Suivant les types de pouvoir, les rapports se composent ainsi :
+
+-   **Pouvoir de discerner** : c'est la capacité d'un actant à percevoir les informations dans un flux événementiel physique par l'intermédiaire d'un crible afin de les conceptualiser. Nous ne détaillerons pas ici la définition du crible, nous renvoyons les lecteurs curieux à @szoniecky2020 et @szoniecky2024 [p. 102]. En résumé, le crible est une interface de lecture et d’écriture utilisée comme grille d’analyse d’un contexte particulier (discerner) et comme système d’expression de ce contexte (agir).
+
+    -   séquence de la pulsation : physicalités -\> intériorités
+
+    -   dimensions ontologiques : physique -\> crible -\> actant -\> concept.
+
+    -   exemple : Être informé par sa communauté (<https://acehn.jardindesconnaissances.fr/s/ecosysteme_connnaissances-ecrire_article_scientifique/item/65093>)
+
+        -   physique : Paroles
+
+        -   crible : Conférence scientifique
+
+        -   actants : Communauté scientifique, Auteur d'un article scientifique
+
+        -   concept : informer
+
+-   **Pouvoir de raisonnement** : c'est la capacité d'un actant à créer des rapports formels entre concepts, c'est-à-dire obéissant à une loi : syntaxique, institutionnelle, déontologique, essentielle.
+
+    -   séquence de la pulsation : intériorités \<-\> intériorités
+
+    -   dimensions ontologiques : concept (sujet) -\> concept (prédicat) -\> concept (objet)
+
+    -   exemple :
+
+        -   concept (sujet) : Gemini.
+
+            Notons que dans ce pouvoir "Gemini" est considéré comme un concept et pas comme un actant. Un peu plus loin, nous verrons comment "Gemini" peut dans un autre pouvoir être considéré comme un actant.
+
+        -   concept (prédicat) : propose
+
+        -   concept (objet) : un texte
+
+-   **Pouvoir de résonance** : c'est la capacité d'un actant à créer des rapports d'analogie au sens de @hofstadter2013 et à expérimenter des rapports intuitifs au sens de Spinoza : *Scientia Intuitiva* [@tosel1998]. Ce pouvoir ne rejette pas le pouvoir de raisonnement, mais il le traverse si vite qu'il n'en a plus besoin comme béquille. Il est « non formel » au sens où il n'est plus une manipulation de symboles ou de règles, mais une **vision directe** d'affinité, de sympathie ou d'habitude. Il conviendrait d'approfondir cette définition en la confrontant au concept de "puissance harmonique" que propose @plagnol2025 dans sa théorie de l'esprit.
+
+    -   séquence de la pulsation : intériorités \<-\> intériorités
+
+    -   dimensions ontologiques : concept (source) -\> actant -\> concept (destination).
+
+        À la différence du pouvoir de raisonnement, l'actant est ici indispensable, car le pouvoir de résonance est spécifique à l'expérience de celui-ci. Notons qu'une des hypothèses fortes que nous défendons est que le pouvoir de résonance n'est pas accessible aux agents numériques et cela pour deux raisons. Premièrement, les agents numériques ne peuvent pas s'affranchir des rapports formels. Deuxièmement, le pouvoir de résonance en tant que connaissance des essences passe nécessairement par l'expérimentation de l'éternité [@deleuze1998], ce dont les agents numériques sont incapables.
+
+    -   exemple :
+
+        -   concept (source) : importance du "close reading"
+
+        -   actant : Samuel Szoniecky
+
+        -   concept (destination) : importance du "close writing"
+
+-   **Pouvoir d'agir** : défini dans le champ de la psychologie du travail, de l’ergonomie [@gouédard2012] et de l'analyse de l'activité [@brun2017], le pouvoir d'agir est utilisé ici pour expliciter le passage entre les intériorités et les physicalités par un actant « situé dans un rapport singulier au monde réel, rapport qui actualise et réalise la capacité d’agir en transformant les potentialités en pouvoir » [@gouédard2012, § 9]. Cette transformation des pensées en matières par un actant [@szoniecky2024, p. 102] passe aussi par la médiation des cribles [@szoniecky2024, p. 144] qui
+
+    > « constituent en interface entre 1) les virtualités virulentes du chaos, les proliférations stochastiques et 2) les potentialités actuelles dûment répertoriables et consolidables. » [@guattari1992, p. 140]
+
+    -   séquence de la pulsation : intériorités -\> physicalités
+
+    -   dimensions ontologiques : concept -\> actant -\> cribles -\> physiques.
+
+    -   exemple :
+
+        -   concept : écrire
+
+        -   actant : Samuel Szoniecky
+
+        -   cribles : clavier d'ordinateur
+
+        -   physiques : document texte
+
+### Créer les rapports entre raisons, pulsations et pouvoirs {#sec-etape-rapports}
+
+Après avoir créé les objets dans Omeka S, il faut ensuite créer les relations suivantes (cf. @fig-diagClassRaisonTrajective) :
+
+-   dans un item Raison trajective, ajouter les items Pulsation existentielle ;
+
+-   dans un item Pulsation existentielle, ajouter les items Pouvoir existentiel ;
+
+-   dans un item Pouvoir existentiel, ajouter les items des dimensions ontologiques liées à ce pouvoir (cf. ci-dessus).
+
+Pour faciliter la saisie de ce réseau complexe d'objets, nous avons modélisé des "resources templates" qui précisent les propriétés de chaque classe d'objets et le type de valeur attendue pour chaque propriété. Toutefois, la multiplication des objets et de leurs relations rend difficiles leur création, leur vérification et leur maintenance à partir de l'interface d'administration d'Omeka S. Nous avons donc développé un outil pour vérifier le réseau d'objets et le représenter sous forme de diagramme.
+
+### Vérifier la modélisation {#sec-etape-verifier}
+
+Nous avons conçu et développé un outil (code source^[<https://github.com/samszo/pulsationsExistentielles>]) pour afficher et vérifier le travail de modélisation des raisons trajectives. Il est accessible à la page : <https://acehn.jardindesconnaissances.fr/pulsationsExistentielles/index.html>.
+
+Pour commencer la vérification, il faut choisir la raison trajective dans la liste déroulante du haut de la page. Par exemple : ACEHN -\> Samuel Szoniecky -\> Écrire un article scientifique.
+
+L'application récupère les données de cette raison trajective avec l'API d'Omeka S et affiche (voir ci-dessous @fig-appliweb_raisontrajective) :
+
+-   sur la gauche, les détails de ces données et les erreurs éventuelles ;
+
+-   sur la droite, la représentation de cette raison trajective sous la forme d'un diagramme Mermaid (cf. documentation^[<https://mermaid.js.org/>]).
+
+![Application web pour la gestion des raisons trajectives](media/raisontrajective.png){#fig-appliweb_raisontrajective}
+
+Cette application propose des fonctionnalités très utiles pour observer les modélisations, mais il reste encore beaucoup à faire pour qu'elle soit pleinement opérationnelle (cf. @sec-design-new-tool), notamment pour analyser les fluctuations de puissances.
+
+### Analyser les fluctuations de puissances {#sec-analyser}
+
+La première ambition de ce travail était d'utiliser le protocole que nous avons décrit ci-dessus pour évaluer la symbiose entre acteurs, agents et environnement en comparant la réciprocité et la durabilité des fluctuations de puissances. Nous voulions ainsi participer aux recherches en cours sur cette question notamment pour quantifier les synergies entre humains et IA [@riedl] ou pour mesurer la capacité décisionnelle des individus [@suarez2025]. Malheureusement, nous n'avons pas mené ce projet en totalité faute de temps et de ressources. La complexité du processus de modélisation qui est nécessaire pour décrire précisément les fluctuations de puissances demande beaucoup de temps et nous ne pouvions pas mobiliser les étudiants pour faire ce travail que seul un chercheur est en capacité de faire. Toutefois, ce travail de conception du protocole et de développement de l'outil associé nous apporte des indications sur la manière de procéder à ces analyses en développant :
+
+> « des infrastructures \[…\] destinées à faciliter les processus d’interprétation, de délibération et de prise de décision collective » [@stiegler2020, cité par @alombert2023]
+
+L'objectif que nous poursuivons est celui « du perfectionnement des processus d’enquête et de la dissémination de leurs conclusions » [@ogien2014] en fournissant des dispositifs numériques permettant à chacun de se positionner dans un débat collectif complexe [@habermas2013].
+
+La modélisation d'une raison trajective crée le contexte d'une « action partagée » à partir de laquelle les individus pourront se positionner. Autrement dit, la modélisation d'une raison trajective est pour le chercheur un moyen de décrire très précisément une hypothèse afin de la soumettre à différents actants ayant chacun leur propre "mode d'existence" [@latour2012]. Suivant le rôle de ces actants, ils pourront se positionner en :
+
+-   évaluant l'augmentation ou la diminution des pouvoirs dans ce contexte ;
+
+-   modifiant les dimensions ontologiques qui composent les pouvoirs ;
+
+-   créant de nouvelles pulsations existentielles et raisons trajectives.
+
+Dès lors, il devient possible de mesurer les fluctuations de puissances entre une hypothèse initiale et ces modifications. Ce positionnement initial exprime le point de vue particulier du modélisateur en tant qu'individu, mais il peut aussi être la simulation des positionnements d'actants ayant des modes d'existence spécifiques. C'est notamment l'ambition que nous avions dans ce projet de recherche en positionnant dans une même raison trajective, celle de l'écriture d'un article scientifique, notre point de vue en tant que chercheur, celui d'un dispositif d'IA comme Gemini et celui de l'environnement en tant qu'individu ayant ses propres manières d'être [@latour2015]. Les fluctuations de pouvoirs entre ces différentes existences deviennent alors le support pour des discussions argumentées et précises sur les dimensions existentielles qui impactent l'environnement et sur les choix des pulsations à privilégier pour une raison spécifique.
+
+## Concevoir et développer un nouvel outil de modélisation des écosystèmes de connaissances {#sec-design-new-tool}
+
+Les expériences que nous avons menées avec les étudiants du Master 2 ACEHN nous ont montré que les difficultés à comprendre le travail de modélisation pouvaient être atténuées par plusieurs types de médiations. Premièrement, une médiation humaine pour expliquer oralement ce que sont les écosystèmes de connaissances et comment en évaluer l'éthique ; suivie de discussions argumentées par des lectures sur ce sujet. Deuxièmement, une médiation par des travaux dirigés basés sur un protocole écrit^[<https://github.com/Humanites-Numeriques-Universite-Paris-8/ACEHN_25-26/blob/main/ProtocolePulsationExistentielle.md>] et réalisés concrètement dans l'environnement numérique dédié à ce travail (Omeka S). Troisièmement, une vérification du travail avec l'interface de cartographie (cf. @fig-appliweb_raisontrajective) accompagnée de discussions sur l'interprétation des diagrammes. Enfin, une réflexion sur les améliorations à apporter au protocole et aux outils permettant de le réaliser (formalisée dans GitHub sous la forme d'issues^[<https://github.com/samszo/pulsationsExistentielles/issues>]).
+
+Il résulte de ces expérimentations que nous avons besoin de concevoir et de développer un nouvel outil de modélisation des écosystèmes de connaissances en y intégrant un module spécifique dédié à l'analyse des fluctuations de pouvoirs et en prenant en compte les corrections et les améliorations exprimées par les étudiants. Nous espérons mener à bien ce projet d'ici février 2027 pour continuer ces expérimentations avec la nouvelle promotion des étudiants ACEHN. Cet article est aussi l'occasion de mobiliser d'autres personnes qui seraient intéressées par la conception, le développement ou l'utilisation d'un tel outil.
+
+Quoi qu'en disent certains [@masi2026], une communication entre les machines et les humains par du texte dans un terminal n'est pas tout ce dont nous avons besoin, même si cette tendance s'affirme dans de nombreux projets (cf. par exemple fabric^[<https://github.com/danielmiessler/fabric>]) en réaction à la tendance des plateformes uniquement graphiques comme NotebookLM^[<https://notebooklm.google.com/>] ou à la multiplication des interfaces vocales initiées par ChatGPT. Le travail de modélisation que nous venons de présenter illustre bien la nécessité d'utiliser des abstractions graphiques pour comprendre la complexité des connaissances à gérer et la cohérence des multiples tâches à effectuer. En guise de conclusion, nous insisterons sur l'importance de penser les communications humains \<-\> machines autrement que par le texte uniquement en présentant une réflexion épistémique sur les enjeux du passage du texte au diagramme dans le contexte des sciences pilotées par les données.
+
+## Du texte au diagramme
+
+La lecture et l'écriture de textes sont les bases du travail scientifique. Cependant, on observe une importance grandissante des diagrammes notamment dans les thèses où l'on trouve de plus en plus de représentations graphiques même dans les disciplines des sciences humaines et sociales. La démocratisation des outils de dessin vectoriel et l'émergence de plateformes facilitant la production de dataviz [@louâpre2017] ont sans doute contribué au développement de ces expressions graphiques et spatiales qui pour David Rabouin sont au cœur du discours scientifique :
+
+> "Les écritures symboliques qui parsèment désormais n'importe quel écrit scientifique, ne sont d'ailleurs \[...\] qu'un prolongement de ces représentations spatiales." [@rabouin2010, p. 42]
+
+L'importance de ces diagrammes se manifeste par des recherches spécifiques [@jedrzejewski2007; @iafrate2015; @voss2019; @batt2005a; @battistini2004] qui prennent aujourd'hui la forme d'une "diagrammatologie" pour "rendre visibles les vecteurs de forces tels qu’ils s’opposent et s’entremêlent dans la formation des formes" [@dahan-gaida2023] ou d'une "ingénierie sémiotique des systèmes diagrammatiques" [@ferri2020] qui a pour vocation de modéliser : "les opérations qui excèdent toute formalisation algorithmique".
+
+La présence des diagrammes dans les discours scientifiques reflète la volonté des chercheurs de communiquer des informations autrement que par le texte :
+
+> "Alors que les symboles signifient, les diagrammes se caractérisent par leur générativité, leur capacité à produire autre chose que ce qu’ils représentent. Ils ne sont pas de simples instruments d’expression de la pensée, mais participent à la production de la connaissance. Ce sont des inscriptions matérielles dotées d’un sens qui conserve des traces non verbales." [@dahan-gaida2023]
+
+Le texte et le diagramme se différencient d'une part par leurs formes graphiques, l'une basée sur une succession linéaire de chaînes de caractères issues d'un alphabet et l'autre construite à partir d'un vocabulaire graphique plus global : points, lignes, plans. La différence se fait d'autre part sur l'activité cognitive que ces deux formes génèrent, l'une basée sur une construction linéaire du sens caractère après caractère, mot après mot… l'autre basée sur une compréhension :
+
+> "qui ne se saisit pas par une succession d’inférences logiques, mais globalement, intuitivement, dans une dimension intellectuelle et corporelle qui passe par le geste." [@jedrzejewski2007, p. 184]
+
+Cette communication spécifique du diagramme s'opère par un double pouvoir : "puissance de modélisation et pouvoir de générativité, il permet de comprendre les dynamiques d’émergence et de transformation des formes et de la pensée" [@dahan-gaida2023].
+
+Dans le contexte du 4e paradigme, les diagrammes sont efficaces pour représenter les masses d'informations complexes générées par les écosystèmes de connaissances et donnent aux chercheurs les moyens de construire des interprétations sur ces informations. Mais au-delà de ces fonctions heuristiques, les diagrammes offrent un langage pour communiquer avec les agents numériques autrement que par le texte. Par exemple, nous avons montré comment des diagrammes basés sur des modèles prétopologiques pouvaient servir à gérer les écosystèmes de l'Internet des Objets en offrant un vocabulaire manipulable par les humains et les machines [@szoniecky2020a].
+
+Les enjeux de la diagrammatisation des communications entre humains et machines, entre acteurs et agents, sont fondamentaux. Transformer ces échanges du texte vers le diagramme ouvre la voie à une communication qui ne se base plus sur une vectorisation du texte menée par les agents, mais sur une modélisation topologique à l'initiative des acteurs qui inclut non seulement les formalismes logiques, mais aussi :
+
+> "le contenu non logique d’une connaissance phénoménologique, c’est-à-dire la structure qualitative sur laquelle s’appuie la faculté intuitive non logique" [@ferri2020]
+
+Ce passage par la topologie donne aux acteurs les moyens d'utiliser les capacités des diagrammes de représenter "des rapports de force qui constituent le pouvoir" [@khatchatourov2017, p. 67] et par là même de se positionner en tant qu'individu responsable, autonome et authentique, car :
+
+> "Ce qui compte désormais n’est pas la proposition, mais le lieu, le topos qui a sa propre vie organique et qui impose ses modes de raisonnement. Par défaut, la logique immanente d’un topos est intuitionniste : le tiers exclu n’est plus valable, ni le mode de démonstration par l’absurde." [@jedrzejewski2007, p. 183]
+
+Le diagramme implique nécessairement le positionnement d'un acteur dans un champ de force [@chateauraynaud2011] et l'interrogation de ce qui engage cet acteur :
+
+> "Derrière cette question se joue une réflexion éthique sur le rapport à soi dans l’acte d’écrire, qui renvoie à une notion centrale de la philosophie morale contemporaine : l’authenticité, entendue comme cet idéal éthique qui renvoie à la capacité d’un individu à vivre en accord avec lui-même, en restant fidèle à ce qu’il reconnaît comme constitutif de son identité." [@benbouzid2025]
+
+Pour mener cette recherche de l'authenticité, le diagramme, en tant qu'expression d'un topos, est peut-être une forme d'écriture plus féconde que le texte pour gérer la complexité des flux infocommunicationnels entre acteurs, agents et environnements. Encore faut-il définir quelles formes prend ce diagramme ? Quelles topologies sont à l'œuvre dans sa construction ? Quelles analyses permet-il ? Voilà sans doute les questions auxquelles il nous faut encore répondre pour faire évoluer nos pratiques scientifiques à l'ère du quatrième paradigme.
+
+## Références {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,295 @@
+# Management responsable et intelligences multiples : Quels apports du design science ?
+
+::: {.auteurs}
+Isabelle CHOQUET
+:::
+
+::: {.resume}
+**Résumé.** Cette communication appréhende l’usage de l’intelligence dite artificielle dans le contexte de la gestion des organisations d’aujourd’hui considérées comme des intelligences collectives.  Plus particulièrement elle cherche à dénaturaliser l’idée d’un lien direct entre usage de l’intelligence artificielle (IA) et renforcement de l’intelligence collective (IC) au service d’un idéal démocratique.  En effet, les intelligences si elles sont aujourd’hui multiples ne sont peut-être pas toutes compatibles (dans leurs interactions comme isolément) avec cet idéal tel que l’on peut l’observer entre autres par exemple, dans les pratiques de gestion relatives à l’inclusion des profils dits neuro divergents.
+
+La communication est articulée autour de quatre parties.  La première pose la problématique inhérente à un management dit responsable (MR) c’est-à-dire entre autres durable et juste, qui serait IA Compatible en exposant l’état des connaissances à ce propos. La deuxième partie propose un cadre conceptuel à même d’apporter des éléments de réponse à cette problématique à partir des travaux de Howard Gardner pour questionner en particulier les intelligences disciplinaire, créative et éthique en matière d’usage de l’IA dans l’entreprise.  Ce cadre est alors mobilisé dans une troisième partie pour présenter et analyser des entretiens exploratoires avec des acteurs clés de ces usages, ayant pour particularité d’avoir accumulé des expériences en ce domaine tant issues du secteur privé que public.  La quatrième et dernière partie propose alors une discussion sur ces bases et quelques pistes de recherche en matière de conception de ces outils eu égard à la compatibilité.
+:::
+
+::: {.motscles}
+**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+Management responsable et intelligences multiples :
+
+Quels apports du design science ?
+
+« Nous sommes condamnés à rester soudés,
+
+sinon cela finira mal pour chacun de nous »
+
+(Benjamin Franklin,
+
+cité par H. Gardner in « Les 5 formes d’intelligence pour affronter l’avenir ».
+
+O.Jacobs,(2009))
+
+## Introduction {.unnumbered}
+
+<!-- > **Nous rappelons que ceci est une version non totalement finalisée de l’article.** -->
+
+Des travaux en sciences de gestion et théories des organisations mettent en exergue l’actuel développement d’un management 'autrement', dit responsable qui se différencie des courants dominants en la matière.  Ces derniers reposent, pour l’essentiel, sur la théorie de l’agence visant à aligner les décisions managériales sur les intérêts des actionnaires (Martinet, 2008). Ainsi, dès 2007, Dupuis souligne que l’entreprise, dans son approche économique, est considérée comme étant « en marché », espace amoral où la logique instrumentale prédomine. Toutefois, Martinet (2008) souligne quant à lui que la firme est aussi « en société ». Ainsi, l’approche dominante néo-libérale des organisations, qui promeut une croissance économique et technique au détriment des dimensions sociales et écologiques (Kemp & Loorbach, 2006), s’est progressivement traduite par la financiarisation du management (d’Iribarne, 2017). Cette notion de financiarisation est utilisée depuis plusieurs années pour caractériser ces modèles et pratiques de gestion (Chiapello, 2017). Dénonçant cette dernière, une approche alternative propose une transition vers un management qualifié de responsable (Audebrand, 2018).
+
+Dans le même temps et bien que l’intelligence artificielle (IA) soit et reste un objet polysémique et polymorphe (Chevalier & Dejoux, 2021), l’idée qu’elle participe d’un monde meilleur n’est pas neuve et trouve ses racines dans l’histoire même du développement de l’IA (Jeannin, 2020).  Elle est également répandue dans le monde des entreprises et de leur gestion.   Ces dernières sont aujourd’hui considérées elles-mêmes comme des intelligences collectives soulignant combien le technologique et l’humain sont intrinsèquement liés (Desbiolles, 2019).  Un mouvement dit d’IA responsable a émergé dans le monde des organisations reflétant une prise de conscience des enjeux sociaux et éthique de l’IA dans le champ du management (Jeannin, 2020).  Ce mouvement se traduit par diverses productions qui reflètent la multiplicité tant des acteurs concernés que des dimensions/problématiques impliquées.
+
+Les perspectives critiques en gestion (Clegg et al., 2022) privilégiées dans cette communication nous amènent à dénaturaliser l’idée d’un lien direct entre intégration de l’intelligence artificielle (IA) dans la gestion et renforcement de l’intelligence collective (IC) au service d’un idéal démocratique.  En effet, les intelligences, si elles sont aujourd’hui multiples, ne sont peut-être pas toutes compatibles (dans leurs interactions comme isolément) avec cet idéal.  Nous avons ici choisi de l’observer dans les pratiques de gestion des diversités dont en particulier celles relatives à l’inclusion des profils dits neuro divergents.  En effet, et comme nous allons l’expliciter par après, les diversités en entreprise sont au cœur des pratiques d’un management responsable au regard de ses caractéristiques d’une part, la question de l’intégration des profils neuro divergents est par ailleurs, à ce jour, une question peu traitée dans la littérature d’autre part.
+
+Pour exposer cette dénaturalisation, la communication est articulée autour de quatre parties.  La première pose la problématique inhérente à un management dit responsable (MR) c’est-à-dire entre autres durable et juste et à une IA responsable en exposant l’état des connaissances à ces propos. La deuxième partie explore l’intérêt de mobiliser les travaux de Howard Gardner pour questionner en particulier les intelligences disciplinaire, créative et éthique en matière d’intégration responsable de l’IA dans l’entreprise et sa gestion.  Ce cadre conceptuel est alors mobilisé dans une troisième partie exposant une approche méthodologie relevant du design science pour présenter et analyser des données exploratoires identifiées et traitées avec une IA.  Enfin, la quatrième et dernière partie propose une discussion sur ces bases et quelques pistes de recherche en matière de conception et d’intégration de ces IA eu égard à leur compatibilité dans une perspective responsable.
+
+## 1. Management et IA responsable : quelle compatibilité ? {.unnumbered}
+
+Poursuivant une triple performance économique, sociale et écologique, le management responsable constitue un nouveau paradigme (Laasch & Conaway, 2015).   Une de ses manifestations les plus connues aujourd’hui tient aux Principles of Responsable Management Education (PRME) énoncés par les Nations-Unies (https://www.unprme.org/).  Depuis la définition des principes PRME dans le dessein d’une économie globale inclusive et soutenable (Alcaraz et al., 2011), le management responsable fait l’objet d’un intérêt croissant (Carroll et al., 2020). D’une part, de nombreux auteurs ont exploré cet ensemble de principes clés pour la formation en business schools (Arruda Filho et al., 2019). D’autre part, plusieurs travaux de recherche proposent d’intégrer ces principes à la gestion des organisations, notamment à travers l’évolution des valeurs du management (Audebrand, 2018; Claeyé & Rousseau, 2024).  Dans la foulée, nos travaux nous amènent à le caractériser sur base de trois dimensions et de deux principes (De Ridder et al., 2023).
+
+Les trois dimensions du management responsable sont la performance globale (économique, environnementale et sociale), la gouvernance ouverte mobilisant une pluralité de parties prenantes et enfin la prise en compte des multiples temporalités de la gestion.  Quant à ses principes/bornes, il s’agit, sur le plan organisationnel toujours, de justice d’une part et de soutenabilité d’autre part.
+
+Ce management responsable constitue donc une logique managériale altérative faite de ce que Berthelot appelle "*Un schème d’intelligibilité (ou, par commodité langagière, un schème explicatif) est une matrice d’opérations permettant d’inscrire un ensemble de faits dans un système d’intelligibilité, c’est-à-dire d’en rendre raison et d’en fournir une explication (au sens non restrictif*) " (Berthelot, 1990, p 23).   Ces schèmes d’intelligibilité supposent en l’occurrence la prise en compte des paradoxes intrinsèquement constitutifs du management responsable : "*\[...\] scholars have found that embracing the tensions can lead to an innovative ("both-and") solution, followed by sustainable outcomes (Tracey et al., 2011; Jarzabkowski et al., 2013; Jay, 2013; Van der Byl and Slawinski, 2015; Ortiz-de-Mandojana and Bansal, 2016). » *(Luo et al., 2020, p. 2).
+
+Josserand et Perret (2000) soulignent quant à eux, la diversité des 'réponses' apportées aux paradoxes organisationnels. Ces auteurs cherchent à comprendre comment les organisations naviguent à travers les paradoxes inhérents à la vie organisationnelle et leurs implications en termes de pratiques managériales. En ce sens, ils rappellent que les paradoxes sont des éléments contradictoires mais interconnectés, qui existent simultanément et persistent dans le temps (Smith et al., 2017). Il n’y a donc pas lieu de les supprimer mais de « vivre avec » et d’y « faire face ». Ils identifient ainsi plusieurs réponses possibles telles que la différenciation qui consiste à séparer les éléments contradictoires temporellement ou spatialement pour gérer les tensions ou encore l’oscillation, qui consiste à alterner entre les éléments contradictoires au fil du temps pour répondre aux différents besoins. Leurs travaux sont synthétisés dans le tableau ci-dessous :
+
+![](images/04-choquet/Pictures/10000000000003B10000015FB8A9FF48.png){width="100%" fig-align="center"}
+
+*Source : Josserand et Perret, 2000*
+
+Dès lors une des traductions concrètes de ce management responsable tient en l’expression d’un mode de raisonnement dialogique tant disciplinant qu’habilitant (Koenig et al., 2016).
+
+Au vu de sa définition et de ses caractéristiques, les intelligences multiples sont partie intégrante du management responsable ce qui pourrait laisser à penser un lien évident avec l’intelligence artificielle (IA).  Toutefois il nous semble opportun de soulever la question des compatibilités considérant les avancées du mouvement dit de l’IA responsable dont les principales productions ont été synthétisée par Jeannin (2020).  L’auteure met en exergue le fait que « *Les années 2015-2016 apparaissent comme des années charnières en matière d’éthique et d’IA, sonnant le point de départ d’une série d’initiatives concrètes et foisonnantes de la part d’acteurs multiples* » (Jeannin, 2020, p. 116) qu’elle synthétise dans le tableau repris ci-dessous :
+
+![](images/04-choquet/Pictures/1000000100000422000002B7F6FDB5EB.png){width="100%" fig-align="center"}
+
+**Source : Jeannin H., 2020, p. 116**
+
+Son plaidoyer pour « *faire rentrer l’éthique dans les mécanismes décisionnels, les algorithmes, les pratiques* » (Jeannin, 2020, p. 117) nous invite à mobiliser les travaux de Gardner ans une approche inspirée du design science pour traiter de la question de la question qui nous occupe et ce, d’autant plus considérant l’essor des IA depuis les années 2000.
+
+## 2. Cadre conceptuel : Intelligences multiples en mode design science {.unnumbered}
+
+Au cours des dernières décennies, l’attention des sciences s’est progressivement déplacée : après avoir élucidé une grande partie des lois régissant les mondes physique et biologique, c’est désormais le fonctionnement de l’esprit et du cerveau humain qui constitue un objet central de recherche (Dehaene, 2014 ; Gardner, 2009, Changeux, 2004). Parallèlement, l’essor de la neurobiologie, de la psychologie cognitive et des sciences computationnelles a contribué à redéfinir les contours de l’intelligence, non seulement humaine, mais également non humaine. Des travaux en biologie végétale (Trewavas, 2005) ou en éthologie (Godfrey-Smith, 2016, Tomasello, 2016) ont mis en lumière des formes d’intelligence chez les plantes, les céphalopodes ou encore les grands singes, tandis que l’expansion des technologies numériques a légitimé l’usage du terme « intelligence » pour qualifier des systèmes algorithmiques, désormais regroupés sous l’étiquette d’intelligence artificielle (Russell & Norvig, 2021).
+
+Dès lors, l’idée d’une intelligence unique ou strictement humaine est remise en question au profit d’une pluralité d’intelligences --- humaines, non humaines et artificielles --- qui exige de penser une nouvelle forme de cohabitation cognitive, marquée par l’hétérogénéité et l’interdépendance (Floridi, 2014 ; Haraway, 2016). Ce contexte appelle à revisiter les cadres éducatifs et épistémiques traditionnels, notamment à travers des modèles intégrateurs tels que celui des «cinq esprits pour l’avenir » proposé par Gardner (2009).
+
+Dans ce contexte de redéfinition élargie de l’intelligence, le modèle de Gardner offre un cadre conceptuel pertinent pour penser l’évolution des pratiques cognitives et éducatives dans un monde caractérisé par la complexité, la diversité et la transformation rapide des savoirs. Les cinq types d’esprit qu’il étudie --- disciplinaire, synthétique, créatif, respectueux et éthique --- ne constituent pas seulement des compétences individuelles à cultiver, mais ils sont surtout « *des postures cognitives et sociales à articuler *» pour former des acteurs capables de naviguer dans des environnements hétérogènes et incertains.   Le tableau ci-dessous présente une illustration des cinq esprit de Gardner au questionnement qui nous occupe.
+
+<table>
+<tbody>
+<tr class="odd">
+<td>Les 5 Esprits de Gardner</td>
+<td>Application au management responsable et IA compatible</td>
+</tr>
+<tr class="even">
+<td>Disciplinaire</td>
+<td><p>Maîtriser les savoirs du management ET ceux propres à l’IA.</p>
+<p>Assurer la formation continue pour une compréhension critique et une utilisation responsable des technologies IA (Cherif &amp; Lemoine, 2019)</p></td>
+</tr>
+<tr class="odd">
+<td>Synthétique</td>
+<td><p>Relier les données issues de l’IA avec les connaissances humaines variées. Intégrer l’IA comme outil de croisement, sans oublier l’importance du jugement humain pour organiser les savoirs issus de multiples disciplines.</p>
+<p>Brown (2009), l’une des principales figures du design thinking encourage la synthèse des savoirs issus de différentes disciplines (management, sciences humaines, technologies…) et l’hybridation des compétences. C’est là l’essence même de l’esprit synthétique de Gardner.</p></td>
+</tr>
+<tr class="even">
+<td>Créatif</td>
+<td>Exploiter le potentiel d’innovation de l’IA tout en stimulant la créativité humaine : générer des idées originales, prototyper, expérimenter, mais aussi remettre en question les routines algorithmiques : la créativité humaine reste essentielle pour challenger et enrichir l’IA (Brown, 2009).</td>
+</tr>
+<tr class="odd">
+<td>Respectueux</td>
+<td><p>Utiliser l’IA pour favoriser l’inclusion, la diversité et l’écoute des parties prenantes, tout en restant vigilant face aux biais algorithmiques.</p>
+<p>Garantir que l’IA serve l’équité sans imposer un modèle unique ou majoritaire (Cherif &amp; Lemoine, 2019)</p></td>
+</tr>
+<tr class="even">
+<td>Ethique</td>
+<td>Examiner systématiquement l’impact de l’IA sur les personnes, les processus et la société. Mettre en place une gouvernance responsable des algorithmes : transparence, contrôle humain, protection des données, attention aux externalités sociales et environnementales (Cherif &amp; Lemoine, 2019).</td>
+</tr>
+</tbody>
+</table>
+
+**Source : tableau réalisé par les auteures**
+
+Il est dès lors aisé de comprendre que ces dimensions trouvent un écho direct dans les enjeux contemporains des sciences du design, qui ne se limitent plus à l’esthétique ou à la fonctionnalité des artefacts, mais s’étendent à la conception de systèmes de savoirs, de processus collaboratifs et de dispositifs d’anticipation (Findeli, 2010 ; Binder et al., 2011, Vial, 2015).
+
+Le design, entendu comme discipline réflexive et interdisciplinaire (Buchanan, 1992), est de plus en plus convoqué pour répondre à des problématiques sociétales complexes, nécessitant la mobilisation conjointe d’intelligences multiples, de capacités de synthèse et de sens éthique. Dans cette perspective, les sciences du design apparaissent comme un espace fécond pour opérer la convergence entre les exigences posées par la pluralité des intelligences --- humaines, non humaines et artificielles --- et les nécessités d’une action responsable, située et orientée vers le bien commun. Elles participent ainsi à une reconfiguration des modes de production des connaissances (Latour, 1999 ; Vial, 2014, Vial, 2015), en articulant rigueur intellectuelle, créativité et engagement éthique, à l’image des cinq esprits de Gardner. Cette convergence, que nous développerons plus avant dans le point suivant, constitue le point de départ de notre réflexion.
+
+En effet, nous avons choisi d’inscrire nos réflexions dans une approche issues du design science. Van Aken (2005) souligne que cette approche représente un potentiel significatif pour canaliser les résultats de la recherche vers des artefacts utilisables et utiles (Dubois & Rousseau, 2013). Plusieurs travaux ont ainsi mis en exergue des lignes directrices et des méthodes générales solides, tant dans le domaine de la recherche en systèmes d’information (Hevner & al., 2004 ; Peffers & al., 2008) que dans le domaine de la gestion et des théories des organisations (Jelinek & al., 2008 ; Mohrman, 2007 ; van Aken 2005).   Le design est à la fois un processus de « création de quelque chose de nouveau/différent » (= un ensemble d’activités) et un contenu (= l’artefact qui résulte de ce processus) (Walls et al. 1992).  Ainsi nous avons choisi d’expérimenter l’utilisation d’une IA pour traiter de notre question et nous relatons cette expérience dans les sections suivantes.
+
+## 3. Méthodologie : mobiliser l’IA pour questionner les intelligences multiples du management responsable {.unnumbered}
+
+Pour explorer cette problématique proposant de mobiliser le modèle de Gardner pour enrichir les productions actuelles relatives à l’IA responsable, et en particulier celles mobilisant le co-design dans une perspective inclusive, nous avons opté pour une approche originale.
+
+Soulignons avant toute chose que le choix de se focaliser dans cette exploration sur ce type de productions en particulier se justifie par notre questionnement quant à la compatibilité de l’IA et du management responsable ainsi que de par les apports précédemment identifiés du design.
+
+Nous avons choisi de mobiliser une IA, NoteBookLM, pour (1) identifier des sources traitant des débats actuels relatifs à l’IA responsable telle que définie ci-dessus et ensuite (2) questionner ces sources de façon itérative au regard de notre questionnement.
+
+En réponse à notre prompt « Trouve des sources audio visuelles (vidéos, podcasts) qui exposent des débats contradictoires (avec plusieurs parties prenantes) à propos de l’IA responsable (soutenable et éthique) », l’IA a identifié 10 sources dont nous en avons exclu deux portant d’une part sur le milieu scolaire et d’autre part sur les décisions de justice.  NoteBookLM produit ainsi un carnet avec un résumé de l’ensemble de ces sources.
+
+Nous avons volontairement choisi des sources audiovisuelles afin d’éviter les (déjà connus) articles scientifiques (soulignant e.a les nombreux biais) et avons mis le focus sur l’aspect contradictoire pour faire référence aux productions de type « Débats » mentionnées par Jeannin précédemment, en lien avec le fait de pouvoir traiter/faire face aux paradoxes inhérents au management responsable.
+
+Nous avons donc validé parmi les 10 sources présentées, 3 vidéos Youtube et 5 autres types de documents « papiers » dont le programme d’un Forum à venir (le 2 octobre 2025) et qui se tiendra en Belgique. Un autre document en provenance de la France est un Manifeste qui appelle à une maîtrise démocratique, exigeant une limitation drastique de ses usages pour prioriser le bien-être humain et planétaire. La troisième source papier provient de Suisse et relève plus de la boîte à outils pour travailler avec une IA durable. La quatrième source, également française, présente une méthodologie de l’analyse de la controverse[^04-1] appliquée à l’IA et au monde du travail.
+
+Parmi les trois vidéos, la première présente de longs débats pluridisciplinaires mobilisant plusieurs experts autour de la question de l’IA éthique. La seconde s’inscrit dans le Tour de France de la Sobriété Numérique avec l’ADEME, le CNRS et l’INRIA. La dernière provient de l’Institut Français des Relations Internationales et explore la gouvernance mondiale de l’IA.
+
+Ces sources présentent toutes bien des approches contradictoires et proviennent de pays voisins francophones. En outre, le document qui présente le Forum à venir en Belgique est une source intéressante pour identifier les protagonistes tout près de chez nous ainsi que leurs sphères de pouvoir respectives.
+
+Nous avons ensuite questionné cette même IA avec quatre prompts successifs :
+
+> \[1\] dans ces sources, lesquelles et comment abordent-elles la neurodivergence ?
+
+> \[2\] en mobilisant les cinq esprits de H. Gardner dis-moi comment les questions d’inclusion sont abordées et traitées dans ces sources ?
+
+> \[3\] dans ces résultats qu’est ce qui concerne le monde de l’entreprise (privée/publique, marchande/non marchande) et de sa gestion ?
+
+> \[4\] dans ces résultats, ou est passée la neurodivergence et l’IA inclusive ?
+
+> 
+
+Nous avons compilé et analysé les rapports fournis par l’IA en réponse à chaque question.
+
+## 4. Principaux résultats {.unnumbered}
+
+> 
+
+Dans cette expérimentation nous sommes parties sur la vision d’une dynamique d’ouverture partagée tant par Gardner (2009) que par Vial (2015) ainsi que le design science.  Elle plaide pour une vision moins réductionniste de l’intelligence (qui n’est pas univoque) et du design (qui n’est pas qu’un art ou qu’une technique) ; chaque domaine se nourrit d’interdisciplinarité, de transversalité et d’un enrichissement continu des savoirs.
+
+Ces travaux se rejoignent également dans la « manière d’aborder la complexité » : le design tout comme le modèle de Gardner, se fondent sur une lecture des situations complexes, non linéaires, qui exigent adaptabilité, synthèse, et reconnaissance de la diversité des talents ou des solutions. Le prompt premier a été utilisé pour s’inscrire dans cette démarche.
+
+Force est de constater dès la consultation des sources ainsi collectées que la notion d’IA soutenable et éthique ne génère pas de résultats incluant une IA inclusive. En consultant ensuite les résumés des différentes sources sélectionnées, nous ne retrouvons que brièvement les biais traditionnels concernant les femmes et les personnes racisées dans les processus de recrutement, mais rien sur les profils neurodivergents n’est par exemple mentionné. 
+
+Nous décidons alors de lancer un deuxième prompt sur la justification des sources en lien avec l’IA inclusive et les 5 esprits de Gardner.  Il nous semble que c’est là, le seul endroit où les réponses de l’IA amorcent des pistes de réflexion et des idées contradictoires mais la conclusion proposée est assez logiquement « cadrée » dans notre demande initiale de lien avec Gardner. Voici ce qu’elle suggère en guise de conclusion sur le sujet : « *En conclusion, les sources révèlent une conscience aiguë des enjeux d’inclusion liés à l’IA. Elles appellent à une compréhension disciplinée des défis techniques et de leurs biais, à une synthèse des perspectives diverses pour une approche holistique, à la création de solutions innovantes pour une IA équitable, à un respect profond de la diversité humaine et de ses besoins, et à une éthique rigoureuse pour garantir que l’IA serve l’humanité de manière juste et responsable*. » (rapport sur l’IA et les 5 esprits pour une inclusion éthique). Nous constatons à la lecture de cette conclusion que le sujet questionné est mis « à la sauce » des 5 esprits de Gardner mais aucun élément ne ressort vraiment. L’IA se trompe quant à l’interprétation de l’esprit « disciplinaire » en lien avec l’action de formation aux diverses formes d’intelligence dans le cadre de l’apprentissage et le qualificatif de discipliné qu’elle utilise ici.
+
+Nous poursuivons alors avec un troisième prompt qui nous renvoie uniquement dans les réponses obtenues à la source du débat avec Luc Ferry et al. Nous nous posons alors la question de savoir pourquoi NotebookLM ne mobilise-t-il pas la source en lien avec le monde du travail du CESE et de l’analyse de controverses ?
+
+Le 4ème prompt renvoie à nouveau l’IA sur les concepts de neurodivergence et d’inclusivité pour la pousser à aller plus loin sur cette piste, ce qui démontre qu’au fil de l’échange, notre préoccupation de départ sur l’IA inclusive et la neurodivergence disparaissent...
+
+Si nous reprenons maintenant le tableau synthétique avec les 5 esprits de Gardner en lien avec une IA inclusive, nous constatons au sein de notre exploration expérientielle, une dominance marquée de l’esprit synthétique qui se manifeste à travers des sources variées, contradictoires, et qui mêle divers savoirs comme la GRH, les politiques environnementales, la philosophie etc.
+
+Quant à l’esprit disciplinaire, il arrive en seconde place et ne se révèle vraiment que lors de prompts plus précis ou encore, lorsque dans les autres outils, l’IA propose l’option du « document de synthèse » où les résultats sont alors présentés en fonction des disciplines abordées mais sans autre référence à d’autres formes d’intelligence. Il faut quitter la zone de discussion de NotebookLM pour accéder au « studio » qui permet une présentation des résultats plus diversifiée que les textes présentés dans la zone « discussion » . C’est en effet dans le studio qu’il est possible de demander une carte mentale ou un podcast, formes qui sont plus adaptées à certaines formes d’intelligence.
+
+Quant à l’esprit créatif, nous sommes plus réservées : l’idée de « jouer »/  « challenger » l’outil est bien en amont de ce que son utilisation suscite. Si les options sont riches, elles restent néanmoins peu convaincantes pour nous ouvrir de nouveaux pans de connaissances. Toutefois, l’IA propose d’autres modalités de présentation des connaissances et là c’est déjà un peu plus original (carte mentale, ligne du temps, podcast, vidéo parlée, guide d’étude...) et ouvert à d’autres formes d’intelligences (voir point plus haut). Le fait de pouvoir partager/communiquer  le(s) rapport(s) à d’autres personnes, qui peuvent (ou non selon les droits conférés) modifier/enrichir le contenu, font de l’outil une aide concrète pour soutenir l’intelligence collective.
+
+De plus, le contenu traité et généré par l’IA peut lui-même devenir une source (par validation humaine ici) et rejoindre le corpus des sources validées en amont. En procédant de la sorte, n’y a-t-il pas ici une possibilité d’une dérive ontologique en permettant aux sources générées par l’IA de devenir l’égale des documents produits par les humains ? En devenant « source », cela engendre de facto un auteur, qui ici est d’une autre nature (l’IA) mais qui se retrouve 'sur le même pied' que les productions/sources humaines.
+
+Quant aux deux derniers types d’Esprits mentionnés par Gardner, le Respectueux et l’Éthique, nous ne pouvons, tant dans les résultats obtenus que dans l’utilisation de l’outil, dire les avoir rencontrés spontanément. Il faut à chaque fois relancer la question autour de l’inclusivité ou de l’éthique pour constater in fine que les résultats n’apportent rien de neuf à ce que tout le monde sait déjà. Nous restons donc sur notre faim en ce qui concerne la dimension inclusive et les profils neurodivergents.
+
+Par contre, si nous questionnons maintenant l’outil en lui-même, celui-ci reste très peu transparent quant à l’utilisation des données qu’il est possible d’ajouter au sein des carnets. Toutefois, il nous permet néanmoins de ne travailler qu’avec des sources « validées » et internes au carnet. Il référence également les sources au sein des réponses qu’il génère en montrant via un clic, un bon morceau de l’extrait original, permettant ainsi de se donner une meilleure idée du contexte.
+
+## 5. Discussions {.unnumbered}
+
+Les IA, même lorsqu’elles sont personnalisables, sont souvent conçues avec des logiques d’optimisation, des profils moyens, des échelles de performance standardisées. Cela peut marginaliser des intelligences moins valorisées par les modèles standards (créativité atypique, pensée latérale, hyperspécialisation, etc.), particulièrement chez les profils neurodivergents.
+
+Chaque forme d’intelligence mobilise des attentes spécifiques vis-à-vis des technologies : la créativité requiert par exemple de la flexibilité et de l’ouverture, l’éthique appelle à la traçabilité et à la responsabilité, tandis que l’esprit disciplinaire valorise la rigueur et la reproductibilité. Ces exigences, parfois contradictoires, posent un véritable défi pour la conception des systèmes d’intelligence artificielle. Pour y répondre, il est nécessaire d’adopter une approche réflexive et inclusive, capable de prendre en compte cette diversité cognitive. Or, dans des environnements technologiques souvent dominés par des logiques d’efficacité et de standardisation, une telle démarche reste encore marginale et contre-intuitive.
+
+Même si les entreprises valorisent de plus en plus la diversité cognitive, dans les faits, les outils d’IA sont rarement conçus pour épouser toutes les formes d’intelligence, surtout les moins « lisibles » par les machines (par exemple, une créativité divergente, des modes de communication non verbaux, une pensée en arborescence). Le risque est donc que l’outil vienne normaliser les pratiques au détriment des singularités, au lieu de réellement inclure les profils neuro atypiques.
+
+Gardner (2009) souligne que le potentiel émancipateur de la pluralité des intelligences nécessite un environnement capable de reconnaître, encourager et combiner ces différences. Or, l’IA, si elle n’est pas conçue ou utilisée avec une vigilance éthique et respectueuse, risque de produire une « fausse intelligence collective » : en agrégeant des données, elle peut fabriquer un consensus mou plutôt que de valoriser la confrontation créative et la diversité productive des singularités.
+
+Ainsi, souhaitant questionner la compatibilité de l’IA responsable dans une logique managériale du même nom, nous avons mobilisé une IA pour traiter de la pertinence du cadre conceptuel des intelligences multiples de Gardner.  Ce faisant nous avons opté pour une démarche issue du design science qu' Hevner (2007) caractérise par trois boucles d’activités à savoir une boucle de rigueur, une boucle de pertinence et une boucle de design.    Toutefois, à ce stade, ces travaux sont loin de répondre aux balises d’une recherche en design science telles que proposées par l’auteur (Hevner et al., 2004).  Le 'problème' appréhendé ici est pertinent non pas parce qu’il serait neuf mais bien parce qu’il est mal résolu en l’état actuel des choses.  L’idée de s’inscrire dans une telle approche ambitionne certes une ouverture inclusive mais elle n’est pas sans poser de questions en termes d’accessibilité et d’éthique.  A ce stade, c’est la dimension processus de cette démarche que nous souhaitons discuter avec la communauté scientifique de façon à pouvoir l’améliorer et la réitérer pour le traitement de la question soulevée en termes de compatibilité d’un management et d’une IA responsable.
+
+[^04-1]: L’analyse de controverses est quant à elle une *méthode de clarification des arguments*, en amont de toute position « pour » ou « contre ». Elle permet d’aboutir à une description documentée des arguments présentés à l’appui des différentes réponses envisageables. Elle ne vise pas à prendre parti sur le choix des réponses mais à identifier des points de vue différents, en décrivant de façon documentée leurs arguments. (CESE, 2024).
+## Bibliographie {.unnumbered .bibliographie}
+Alcaraz, J. M., Wiktoria Marcinkowska, M., & Thiruvattal, E. (2011). The UN‐Principles for Responsible Management Education: Sharing (and evaluating) information on progress. *Journal of Global Responsibility*, *2*(2), 151-169.
+
+Arruda Filho, N. D. P., Hino, M. C., & Przybylowicz Beuter, B. S. (2019). Including SDGs in the education of globally responsible leaders. *International Journal of Sustainability in Higher Education*, *20*(5), 856-870.
+
+Audebrand, L. K. (2018). *Le management responsable: Une approche axiologique*. Presses de l’Université Laval.
+
+Berthelot J-M., (1990) , \"L’intelligence du social\", P.U.F
+
+Binder, T., Brandt, E., Ehn, P., & Halse, J. (2011). *Design Things*. MIT Press.
+
+Buchanan, R. (1992). Wicked Problems in Design Thinking. *Design Issues*, 8(2), 5--21.
+
+Brown, T. (2009). *Change by Design: How Design Thinking Creates New Alternatives for Business and Society*. HarperBusiness
+
+Carroll, A. B., Adler, N. J., Mintzberg, H., Cooren, F., Suddaby, R., Freeman, R. E., & Laasch, O. (2020). What are responsible management? A conceptual potluck. In *Research handbook of responsible management* (pp. 56-71). Edward Elgar Publishing.
+
+Changeux, J.-P. (2004). *L’homme neuronal*. Odile Jacob.
+
+Cherif, M., & Lemoine, J.-F. (2019). Design de l’intelligence artificielle et responsabilités de l’organisation. *Management & Datascience*, 3(2), 45--63.
+
+Chevalier F., Dejoux C. (2021), Intelligence artificielle et Management des ressources humaines : pratiques d’entreprises, *Le numérique et la refondation du système électrique*, pp.  94-105, Annales des Mines - Enjeux numériques
+
+Chiapello, È. (2017). La financiarisation des politiques publiques. *Mondes en développement*, *178*(2), 23-40.
+
+Claeyé, F., & Rousseau, A. (2024). Est-ce bien responsable d’enseigner le management responsable en business school?. *Management & Avenir-PedagogiA*, *2*(1), 65-86.
+
+Clegg, S., Pina e Cunha, M., & Berti, M. (2022). Research movements and theorizing dynamics in management and organization studies. *Academy of Management Review*, *47*(3), 382-401.
+
+Dehaene, S. (2014). *Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts*. Viking.
+
+De Ridder, M., Durieux, C., & Rousseau, A. (2023). Quelles pratiques managériales pour soutenir un management responsable? Une revue systématique de la littérature. Conférence AIMS, Strasbourg.
+
+Desbiolles, J. (2019). IA et big data : L’ère de l’entreprise agile et collaborative. \[Artificial Intelligence and Big Data: the era of the agile and collaborative enterprise\] *Revue Française De Comptabilité, *(537), 44-45. Retrieved from [*https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2*](https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2)
+
+d’Iribarne, A. (2017). L’entreprise libérée et les «talents»: un avènement annonce?. *Revue internationale de psychosociologie et de gestion des comportements organisationnels*, (56), 247-264.
+
+Dubois, E., & Rousseau, A. (2013, February). Service science: A service system design science research method?. In *International Conference on Exploring Services Science* (pp. 100-113). Berlin, Heidelberg: Springer Berlin Heidelberg.
+
+Dupuis, J. C. (2007). La RSE, de la gouvernance de la firme à la gouvernance de réseau. *Revue française de gestion*, *180*(11), 159-175.
+
+Findeli, A. (2001). Rethinking design education for the 21st century: Theoretical, methodological, and ethical discussion. *Design Issues*, 17(1), 5--17. [*https://doi.org/10.1162/07479360152103731*](https://doi.org/10.1162/07479360152103731)
+
+Findeli, A. (2010). Searching for Design Research Questions: Some Conceptual Clarifications. In *Proceedings of the Swiss Design Network Symposium*.
+
+Floridi, L. (2014). *The Fourth Revolution: How the Infosphere is Reshaping Human Reality*. Oxford University Press.
+
+Gardner, H. (2009). *Les 5 formes de l’intelligence pour affronter l’avenir* (trans. 1re édition). Odile Jacob.
+
+Godfrey-Smith, P. (2016). *Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness*. Farrar, Straus and Giroux.
+
+Haraway, D. (2020). *Vivre avec le trouble. *Les Editions Les Mondes à faire*.*
+
+Hevner A., March S., Jinsoo P., Ram S., (2004),  "Design Science in Information Systems Research",  MIS Quarterly, 28(1), 75-105
+
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS quarterly*, 75-105.
+
+Jeannin H. (2020) L’émergence du mouvement IA responsable dans les organisations : structuration et enjeux, *Intelligence artificielle et communication des organisations*, n°2, pp. 105-120
+
+Jelinek M., Romme G., Boland R., (2008), " Introduction to the special issue: Organization studies as a science for design: Creating collaborative artifacts and research", Organization Studies, 29(3), pp. 317-329
+
+Josserand, E., & Perret, V. (2000). Logiques et enjeux des pratiques organisationnelles paradoxales. *Management international*, *5*(1), 31-44.
+
+Kemp, R., & Loorbach, D. (2006). Transition management: a reflexive governance approach. In *Reflexive governance for sustainable development*. Edward Elgar Publishing.
+
+Koenig G., Vandangeon-Derumez I., Marty M-C., Auroy Y., Dumond J-P. (2016) Le respect des règles élémentaires : enjeu d’un management dialogique, habilitant et disciplinant, Revue *M@n@gement*/1 (Vol. 19), pages 1 à 45
+
+Latour, B. (1999). Politiques de la nature. Comment faire entrer les sciences en démocratie ? Ed. La Découverte
+
+Laasch, O., & Conaway, R. N. (2015). *Principles of responsible management:: glocal sustainability, responsibility, ethics*. Cengage.
+
+Luo BN, Tang Y, Chen EW, Li S and Luo D (2020) Corporate Sustainability Paradox Management: A Systematic Review and Future Agenda. Front. Psychol. 11:57922. doi: 10.3389/fpsyg.2020.579272
+
+Martinet, A. C. (2008). 50 ans de recherche en stratégie: normalisation ou pluralisme épistémologique?. *Finance Contrôle Stratégie*, *11*, 39-66.
+
+Mohrman S.A, (2007), "Having relevance and impact: The benefits of integrating the perspectives of design science and organizational development", Journal of Applied Behavioural Science, 43 (1), pp. 12-22
+
+Peffers K., Tuunanen T., Rothenberger M., Chatterjee S., (2008), "A Design Science Research Methodology for Information Systems Research",  Journal of Management Information Systems, 24(3), pp 45-77
+
+Russell, S., & Norvig, P. (2021). *Artificial Intelligence: A Modern Approach* (4th ed.). Pearson.
+
+Smith, W. K., Lewis, M. W., Jarzabkowski, P., & Langley, A. (Eds.). (2017). *The Oxford handbook of organizational paradox*. Oxford University Press.
+
+Tremblay, D.-G., Psyché, V. et Yagoubi, A (2023). La mise en œuvre de l’IA dans les
+
+organisations est-elle compatible avec une société éthique? *Ad Machina*, 7(1), 166-187.
+
+[*https://doi.org/10.1522/radm.no7.1663*](https://doi.org/10.1522/radm.no7.1663)
+
+Trewavas, A. (2005). Green plants as intelligent organisms. *Trends in Plant Science*, 10(9), 413--419.
+
+Tomasello, F. (2016), *A natural history of human morality*. Cambridge, MA: Harvard University Press.
+
+Van Aken, J. E. (2005). Management research as a design science: Articulating the research products of mode 2 knowledge production in management. *British journal of management*, *16*(1), 19-36.
+
+Vial, S., & Findeli, A. (2015). Les sciences du design : introduction et perspectives. *Sciences du Design*, 1, 11--25.
+
+Vial, S. (2015). Qu’est-ce que les sciences du design ? *Sciences du Design*, 1, 22-36.
+
+Vial, S. (2014). *L’être et l’écran. Comment le numérique change la perception*. PUF.

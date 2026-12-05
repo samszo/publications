@@ -1,0 +1,181 @@
+# L’intelligence artificielle et la temporalité de la recherche doctorale : Entre processus de réflexion et immédiateté algorithmique
+
+::: {.auteurs}
+Claire NOY, Laurent COLLET et André TRICOT
+:::
+
+::: {.resume}
+**Résumé.** La recherche scientifique, et plus encore la recherche doctorale, s’inscrit dans une pluralité de temporalités qui ne relèvent pas seulement de contraintes logistiques ou institutionnelles, mais bien de conditions fondamentales à la production du savoir. Dans **Temps et temporalités en information-communication** (Domenget, Miège, Pélissier, 2014), les auteurs insistent sur la diversité des régimes temporels qui traversent les pratiques scientifiques : conceptualisation lente, validation par les pairs, cycles médiatiques accélérés, injonctions institutionnelles à la productivité.
+
+Ces régimes temporels définissent non seulement **le rythme** mais la **structure cognitive** même de la recherche : réfléchir longuement à une problématique, ajuster méthodologiquement un objet, suivre un parcours intellectuel, rencontrer la sérendipité, construire des liens. Le doctorant, dans cette configuration, est à la fois sujet et acteur de cette temporalité étirée, marquée par la réflexivité, l’intersubjectivité et la maturation progressive du savoir. A la suite d’un atelier participatif sur les compétences en action, organisée à l’Université Paul Valéry et à destination des doctorants, nous avons pu confirmer que cette temporalité longue de la recherche amène à produire des connaissances mais aussi des compétences particulières que ce cheminement doctoral construit et c’est ce que nous allons essayer de mettre en résonance avec les potentialités des intelligences artificielles génératives.
+:::
+
+::: {.motscles}
+**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+## Introduction {.unnumbered}
+
+La recherche scientifique, et plus encore la recherche doctorale, s’inscrit dans une pluralité de temporalités qui ne relèvent pas seulement de contraintes logistiques ou institutionnelles, mais bien de conditions fondamentales à la production du savoir. Dans *Temps et temporalités en information-communication* (Domenget, Miège, Pélissier, 2014), les auteurs insistent sur la diversité des régimes temporels qui traversent les pratiques scientifiques : conceptualisation lente, validation par les pairs, cycles médiatiques accélérés, injonctions institutionnelles à la productivité.
+
+Ces régimes temporels définissent non seulement *le rythme* mais *la structure cognitive* même de la recherche : réfléchir longuement à une problématique, ajuster méthodologiquement un objet, suivre un parcours intellectuel, rencontrer la sérendipité, construire des liens. Le doctorant, dans cette configuration, est à la fois sujet et acteur de cette temporalité étirée, marquée par la réflexivité, l’intersubjectivité et la maturation progressive du savoir. A la suite d’un atelier participatif sur les compétences en action, organisée à l’Université Paul Valéry et à destination des doctorants, nous avons pu confirmer que cette temporalité longue de la recherche amène à produire des connaissances mais aussi des compétences particulières que ce cheminement doctoral construit et c’est ce que nous allons essayer de mettre en résonance avec les potentialités des intelligences artificielles génératives (IAG) textuelles.
+
+Capables de produire en quelques secondes des argumentations, synthèses ou plans structurés, ces outils introduisent une forme de temporalité fondée sur l’instantanéité et l’efficacité formelle que nous nommerons immédiateté computationnelle (Castillo, M.  2017). Cette accélération ne constitue pas simplement un *gain de temps (*Noy C. & Cases A.S. 2024). Elle redéfinit la nature même de l’acte de recherche : là où l’on attendait une progression lente, itérative et critique, on voit apparaître une production automatisée de formes discursives « prêtes à l’emploi ». Cette notion d’immédiateté n’est pas anodine. Il suffit de quelques secondes, symbolisées par ces points, indicateurs de la production de contenu, pour que les intelligences artificielles génératives proposent ces contenus « prêts à l’emploi ».  Ainsi pour un doctorant, cela peut représenter à la fois une opportunité (accès rapide à des reformulations, aide à l’organisation d’idées) et une menace (affaiblissement de la posture critique, standardisation des raisonnements).
+
+Nous proposons donc de nous intéresser aux menaces autour de trois questions : la remise en question des cycles du raisonnement, les compétences développées sur le long terme, et de l’apprentissage continu du chercheur.
+
+## 1. Le temps de la recherche comme cycle cognitif fragilisé par les IA génératives {.unnumbered}
+
+L’intelligence s’exprime aussi bien dans le geste que dans l’émotion, la perception ou la relation à autrui.
+
+Or, les modèles génératifs actuels, tels que ChatGPT, reposent presque exclusivement sur la manipulation du langage et des représentations textuelles. Ils privilégient une intelligence linguistique et statistique, négligeant d’autres dimensions -- corporelle, sensorielle, émotionnelle ou écologique. Cette conception partielle de la cognition prolonge un déséquilibre déjà à l'œuvre dans les systèmes éducatifs et sociaux, où les compétences verbales et analytiques sont survalorisées au détriment d’autres formes d’intelligence. Sans médiations diversifiées --- mobilisant la création, l’expérimentation ou la collaboration --- cette tendance pourrait accentuer une forme de standardisation mentale : seules les pensées logico-textuelles ou discursives seraient reconnues, tandis que les formes plus intuitives, empathiques ou esthétiques demeureraient marginalisées (Ben Amor, 2025).
+
+Ce phénomène se manifeste déjà dans les environnements numériques contemporains, où la logique algorithmique s’infiltre dans la plupart des sphères de l’activité humaine : information, justice, santé, culture, travail, formation. L’expérience de la connaissance y devient progressivement médiée par des agents computationnels. Résumés, recommandations, diagnostics ou scénarios d’action s’appuient sur des corrélations statistiques plutôt que sur des raisonnements argumentés. Cette automatisation du jugement installe une illusion de rationalité : la cohérence apparente du discours masque souvent la pauvreté de l’enquête ou l’absence d’expérimentation.
+
+L’enjeu dépasse la question de la vérité : il touche au rapport attentionnel et temporel à la connaissance. Les intelligences artificielles génératives (IAG), par leur capacité à produire instantanément des textes ou à reformuler des contenus complexes, instaurent un régime de satisfaction cognitive immédiate. L’effort mental est réduit, parfois proche du néant. L’usager délègue les opérations de synthèse, de hiérarchisation et d’interprétation. Une IAG qui explique bien peut court-circuiter la réflexion personnelle ; une IAG qui rassure peut éviter le désaccord ; une IAG qui répond vite peut dissuader de poursuivre la recherche. Ce déplacement subtil transforme le rapport anthropologique au savoir : lenteur, doute, erreur et révision --- constitutifs de la pensée --- cèdent la place à une forme de pensée assistée, sans friction ni résistance (Ben Amor, 2025).
+
+Roxin (2025), cité par Ben Amor (2025), alerte sur les effets potentiels de cette délégation cognitive sur la plasticité cérébrale : une « intellectualisation superficielle, émotivement anesthésiante et moralement passive », nourrie par l’automatisation du raisonnement. À partir d’une étude expérimentale menée au MIT (2025), il montre que 54 participants, invités à rédiger un texte avec ou sans l’aide de ChatGPT, ont vu leur activité cérébrale (EEG) diminuer de moitié lorsqu’ils étaient assistés par l’IA. Si la rédaction était 60 % plus rapide, la charge cognitive active chutait de 32 %, et 83 % des participants ne se souvenaient plus du contenu produit. Roxin désigne ce phénomène comme une « dette cognitive » : un déficit de mobilisation intellectuelle qui fragilise, à long terme, mémoire, attention et construction du sens. On peut aussi retenir de cette étude que les participants qui utilisent intelligemment ChatGPT (pour avoir un retour sur leur texte) en tirent bénéfice, contrairement à ceux qui se font "piéger\" par la facilité. L’illusion de facilité est un problème majeur en éducation, notamment avec le déploiement des outils numérique, au moins depuis l’arrivée des calculatrices dans les classes de mathématiques au milieu des années 1980. Cette illusion de facilité ne pénalise pas tous les élèves / étudiant.e.s. Et elle atteint des niveaux très élevés avec les IAG.Des travaux récents confirment ces observations : selon Dergaa et al. (2024), l’offloading cognitif facilité par les IA provoquerait un déclin des capacités de mémoire de travail, d’attention soutenue et de pensée critique. L’esprit retient moins le contenu que la localisation de l’information, développant une dépendance structurelle à l’assistance numérique.
+
+Ce déplacement pourrait transformer profondément la cognition humaine : penser ne reviendrait plus à élaborer, mais à sélectionner ; apprendre ne consisterait plus à s’approprier, mais à consulter. C’est ce déplacement épistémologique que nous proposons d’interroger, à la lumière du modèle de la connaissance élaboré par Charles Sanders Peirce, fondé sur le cycle dynamique abduction -- déduction -- induction.
+
+L’abduction ouvre le processus de connaissance. Elle consiste à formuler une hypothèse explicative face à un phénomène surprenant. C’est un moment d’invention où l’esprit imagine une raison possible. La déduction applique ensuite cette hypothèse pour en tirer des conséquences logiques et testables, assurant la cohérence du raisonnement. L’induction confronte enfin ces prévisions à l’expérience empirique, validant ou ajustant l’hypothèse initiale. Peirce ne décrit pas ici une succession mécanique, mais un mouvement vivant de construction du sens : un va-et-vient entre invention, formalisation et vérification. La pensée scientifique s’y présente comme une oscillation entre doute et croyance, où la rationalité se construit dans la tension entre surprise et rigueur.
+
+L’abduction, première étape de cette dynamique, naît de la surprise --- ce moment où quelque chose résiste à la compréhension. Elle mobilise ce que Peirce nomme un « instinct logique » : la faculté d’imaginer une explication plausible à partir d’un indice partiel. Or, c’est précisément cette phase que les IAG risquent d’affaiblir. En générant spontanément des hypothèses, des plans ou des arguments, elles court-circuitent le moment de désorientation où l’esprit cherche un sens. Le processus d’invention se transforme en simple sélection parmi des propositions déjà formulées. L’abduction cesse d’être une recherche : elle devient une option à choisir. Toutefois, cette situation peut être renversée si le chercheur tire parti des « hallucinations » des IA génératives comme déclencheurs d’hypothèses inattendues qu’il se charge ensuite de confronter au terrain. Zhang (2023) parle à ce propos de « démocratisation de l’accès à la créativité scientifique ». Les modèles génératifs, bien qu’ils ne soient pas intelligents en eux-mêmes, favorisent la mise en relation de savoirs hétérogènes et stimulent des rapprochements transdisciplinaires susceptibles d’enrichir la pensée scientifique.
+
+La déduction, deuxième étape du cycle peircien, vise à déployer les conséquences logiques d’une hypothèse et à vérifier sa cohérence interne. Ce moment exige rigueur conceptuelle et sens de l’abstraction. Les IAG semblent capables d’en reproduire la forme, en produisant des textes cohérents et structurés. Pourtant, leur logique reste corrélative : elles repèrent des régularités statistiques sans comprendre les causalités qu’elles évoquent. Leur rigueur est donc formelle, non substantielle. Le risque est double : d’une part, ces discours donnent l’apparence d’une solidité rationnelle qu’ils n’ont pas ; d’autre part, ils peuvent induire chez les jeunes chercheurs un sentiment illusoire de maîtrise, où la cohérence textuelle remplace la cohérence théorique.
+
+L’induction, enfin, confronte les hypothèses au réel. C’est par elle que la connaissance acquiert sa robustesse : la plausibilité devient vérifiabilité. Or, dans un contexte saturé de contenus générés, cette confrontation s’affaiblit. Les outils d’analyse automatisée de corpus textuels permettent certes d’identifier des structures ou régularités langagières invisibles à l'œil humain, mais cette puissance repose sur des catégories formelles et des logiques probabilistes qui tendent à aplatir la complexité du sens. Ce que l’on gagne en systématicité, on le perd souvent en finesse interprétative. L’induction se mue alors en simple agrégation textuelle, où l’expérience du monde s’efface derrière l’expérience du discours. La recherche glisse de l’observation vers la compilation, de la vérification vers la redondance.
+
+Ce déséquilibre menace la cohérence du processus de connaissance. En externalisant l’abduction, les IAG affaiblissent la créativité intellectuelle ; en simulant la déduction, elles donnent l’illusion d’une rigueur logique ; en remplaçant l’induction par une accumulation textuelle, elles éloignent la recherche du réel. Ce n’est pas seulement la cognition individuelle qui s’en trouve fragilisée, mais la structure même de la rationalité scientifique. Dès lors, la formation à la recherche doit viser à restaurer les conditions du cycle peircien. L’abduction doit être réapprise comme un geste heuristique : savoir formuler une hypothèse originale face à l’inattendu. La déduction doit redevenir une pratique argumentative : articuler logiquement les idées et accepter leur révision. L’induction, enfin, doit être vécue comme une expérience empirique, fondée sur la confrontation et l’épreuve du réel. Ces trois gestes --- inventer, raisonner, vérifier --- forment ensemble la condition d’une rationalité vivante.
+
+## 2.  L’expérience du chercheur et le temps long {.unnumbered}
+
+Face à ces enjeux, la question n’est pas tant de rejeter les intelligences artificielles génératives que de repenser *la posture du doctorant* dans un nouvel environnement socio-technique. Les IAG redessinent-ils les régimes temporels de la recherche scientifique, notamment dans le cadre de la formation doctorale, en imposant une tension entre la logique de l’immédiateté et celle de la réflexivité. ? On comprend que cette transformation n’est pas neutre : elle engage la manière même dont le savoir est construit, compris et partagé. (Aussenac-Gilles N., Charlet J., Reynaud-Delaître C. (2014).
+
+Nous tenterons dans cette partie de comprendre quel agencement peut se construire entre ces formes de temporalité en les mettant en résonance avec :
+
+- les connaissances primaires, pour lesquelles notre cerveau a évolué depuis les débuts d’homo sapiens et sont apprises très rapidement (reconnaissance des visages, langage oral, etc.)
+
+- les connaissances secondaires, qui viennent d’apparaître dans l’espèce humaine, pour lesquelles notre cerveau n’a eu le temps d’évoluer et qui sont apprises très lentement (le langage écrit, les mathématiques, la philosophie)
+
+Apprendre des connaissances académiques/secondaires est long, très long, pour des raisons biologiques. En didactique et en psychologie de l’éducation, on distingue la *connaissance*, qui est construite par les apprenants et qui est l’objectif des situations d’enseignement apprentissage de la *tâche*, qui est réalisée par les apprenants. Si on contourne la tâche (de rédaction, de recherche bibliographique, d’élaboration méthodologique) on contourne le moyen d’apprendre. Donc on n’apprend pas. D’où l’importance, par exemple des calculatrices en classes de mathématiques : elles soulagent le calcul mais pas la tâche de résolution de problème, c’est pour cela qu’elles sont tellement utiles aux élèves les plus performants en mathématiques. Les élèves en difficultés en mathématiques se font avoir par les calculatrices. Sera-ce le cas avec les IAG ?
+
+Plutôt que de céder à l’illusion d’une recherche accélérée, il s’agit de réaffirmer la valeur des temporalités lentes, comme condition de la rigueur, de la créativité et de la scientificité. Mais plus que cela, c’est tout le référentiel de connaissances et compétences du doctorant qui est en jeu, son expertise spécifique mais aussi sa capacité d’adaptation et de création inhérente à à la temporalité de l’écriture et de la recherche doctorale. Nous essaierons dans la prochaine partie d’éclairer cet ensemble de connaissances, compétences et aptitudes que développe la temporalité longue du travail doctoral et qui est trop peu valorisé dans les organisations françaises.
+
+## 3. Connaissances, compétences et aptitudes spécifiques en temps long {.unnumbered}
+
+Le travail doctoral est, par essence, un processus **l**ong et complexe, où l’écriture ne se sépare jamais de la lecture, où la formulation d’hypothèses exige plusieurs reformulations, lectures croisées et discussions. L’utilisation des IAG tend à réduire ce temps réflexif, en mettant à disposition immédiate des textes qui peuvent ressembler à des résultats aboutis, mais qui court-circuitent le lent processus de construction de sens.
+
+Cette opposition entre temporalité épistémique et temporalité computationnelle soulève une tension forte dans le parcours doctoral et ses compétences que Jean Piaget, définira à travers trois questions principales relatives au statut, à la méthode et à la valeur de la connaissance : la question gnoséologique, la question méthodologique et la question éthique. Cette définition[\[1\]](https://module-apcxt.mcxapc.org/ressource/epistemologie#_ftn1), s’organise en trois grandes questions qui interrogent sur la légitimité des connaissances auxquelles il fait appel pour construire son raisonnement et agir en conséquences :
+
+--- Qu’est-ce que la connaissance (la question gnoséologique) ?
+
+--- Comment se construit la connaissance (la question méthodologique) ?
+
+--- Comment justifier de sa validité (la question éthique) ?[^09-1]
+
+Ces compétences peuvent être reliées à celles caractérisées par les "hard skills ", "soft skills " et " mad skills " qui nous paraissent être une clé pour saisir l’importance du travail du doctorant et des compétences particulières et expertes qu’il permet :
+
+● Les "*hard skills*" représentent les aspects techniques et spécialisés de nombreux domaines, des savoirs faire.
+
+● Les "*soft skills*" concernent les interactions sociales et représentent ce que nous pourrions qualifier de savoir-être.  "C*es compétences dites transversales comprennent la communication efficace, la pensée critique, la résolution de problèmes, le travail d’équipe, la gestion du temps, la créativité, la résilience, et l’intelligence émotionnelle. Les soft skills, nommées aussi compétences non techniques sont des aptitudes personnelles, interpersonnelles et comportementales essentielles pour réussir dans divers domaines de la vie, y compris le travail*."(FADILI , S., & BELHAJ , L. 2025)
+
+● « *Les "mad skills" en lien avec la créativité et l’innovation, sont nouvellement explorées dans le champ lexical des compétences et aujourd’hui indispensables pour relever des défis complexes, proposer des solutions novatrices et favoriser la compétitivité des organisations. La transition active vers l’économie du savoir met en évidence la place influente des compétences. D’un côté, les entreprises reconnaissent de plus en plus la valeur de ces différentes formes de compétences et cherchent à les cultiver chez leurs collaborateurs. Capitaliser sur la combinaison de ces savoirs, savoir-faire et savoir-être est aujourd’hui un enjeu essentiel pour conduire les entreprises vers une performance pérenne et une innovation durable*. » (Novice-Béatrix, A. 2024).
+
+Le terme "mad" fait référence à un concept issu des start-up californiennes "*Make A Difference*". Cela suggère que les mad skills vont au-delà des compétences classiques et institutionnalisées. Elle propose une approche différente, innovante, et apporte une touche d’originalité, qui permet de résoudre des situations particulièrement complexes ou inédites avec un haut niveau de complexité, en complément des soft skills et hard skills. (Patroix, I. et Rivet, C. 2024).
+
+Le doctorat en sciences humaines ne constitue pas seulement un parcours de spécialisation scientifique ; il représente une véritable formation à la complexité, à la réflexivité et à la créativité intellectuelle. En ce sens, il façonne un ensemble de connaissances, de compétences de savoir-être, de savoir-faire et de savoir agir (Le Boterf G., 2010). Loin de se réduire à un simple répertoire de savoir-être, ces compétences s’enracinent dans une expérience profonde du rapport au savoir, à l’incomplétude et à l’altérité.
+
+Selon Edgar Morin (Morin E. 1990), penser la complexité, c’est apprendre à relier plutôt qu’à séparer, à concevoir la connaissance comme un tissage plutôt qu’un découpage. Le doctorat en sciences humaines s’insère indubitablement dans cette pensée complexe, en invitant le chercheur à articuler des dimensions théoriques, empiriques et éthiques dans un cadre méthodologique souple et critique. Nous rajouterons à ces dimensions, une dimension identitaire, car il nous paraît important d’insister sur la prégnance de la posture du doctorant, son investissement dans une recherche, dès lors incarnée. Cette complexité est nourrie des compétences d’analyse, de synthèse et d’adaptation : savoir problématiser, contextualiser, interpréter, mettre en lien, modéliser mais aussi reconnaître les zones d’incertitude du savoir. L’autonomie intellectuelle, la rigueur et la persévérance, souvent citées parmi les *soft skills* des docteurs, trouvent ici leur ancrage dans cette posture réflexive face à la complexité du réel.
+
+Mélodie Faury (Faury M.2012, 2020) a ainsi démontré que le parcours doctoral engage une subjectivité épistémique, c’est-à-dire une mise en tension entre l’expérience personnelle et les exigences de la discipline scientifique. Le doctorat devient ainsi un espace de réflexivité. Cette dernière s’incarne dans une série de compétences transversales : sens critique, communication, écoute des acteurs, compréhension des, prise en compte de l’écosystème et de ses enjeux humains et culturels.
+
+Au-delà des *soft skills*, le doctorat en sciences humaines fait émerger ce que l’on peut nommer des *mad skills*, ces compétences naissant de l’expérience de recherche elle-même. Il s’agit par exemple en Sciences Humaines, de la nécessité de circuler entre les disciplines, de construire des passerelles ou encore de créer de nouvelles façons de dire et de penser le monde. Ces compétences relevant de l’innovation traduisent un rapport différent à la connaissance : elles valorisent la curiosité, la prise de risque intellectuelle et la capacité à naviguer, comme nous l’avons mentionné plus haut dans un sentiment d’incomplétude qui accompagne constamment le doctorant, le poussant à enrichir toujours plus son travail. Comme le souligne Morin, « *la connaissance doit affronter la complexité du réel plutôt que la fuir* » (Morin, 1990), et c’est précisément ce à quoi le doctorant est confronté sur ce temps long.
+
+Cette épreuve du temps long amène à faire émerger une capacité à se confronter à soi-même autant qu’aux autres. Le doctorant en sciences humaines devient ainsi un acteur réflexif de la société de la connaissance, porteur d’une pensée critique et humaniste incarnée.
+
+Ainsi, le doctorat en sciences humaines ne forme pas seulement des spécialistes d’un champ disciplinaire ; il façonne des individus aptes à penser la complexité, à relier les savoirs et à proposer de nouvelles grilles de compréhension du monde.
+
+Dans un contexte où les savoirs tendent à se fragmenter, cette capacité à relier, à douter et à créer constitue sans doute l’une des contributions les plus précieuses des doctorants à la recherche en sciences humaines et à la société contemporaine. Ce processus d’écriture nécessairement long, nous paraît relever d’un processus d’écriture scientifique dès lors innovant, puisqu' agencé par et dans une pensée complexe.
+
+« *Installer un espace à soi et accepter de l’ouvrir en y restant présent, c’est se montrer vulnérable et fragile aussi dans une recherche en cours. C’est partager un geste en train de se déployer. On se cherche en même temps que l’on cherche. On accepte de se tromper, de faire des erreurs. On ne cherche pas l’autorité, la puissance du savoir. On peut humblement chercher, expliciter le mieux possible ce que l’on est en train de tenter. *» (Faury, 2019)
+
+## Conclusion {.unnumbered}
+
+L’idée de « Mad skill » pourrait finalement être l’entrée la plus intéressante pour redonner un poids à la persévérance, à la création, l’inventivité, la complexité et l’inspiration. Cette inspiration est sans doute ce que l’on délègue parfois trop souvent aux IAG alors qu’elle s’avère être le premier engagement qui représente le chercheur et son action.
+
+Ainsi, nous pensons avec L. Castillo que *« cette externalisation des data génériques rend l’humanité étrangère à elle-même, au risque d’y perdre sa ressource créative la plus propre : l’inspiration. L’inspiration n’est pas un don capricieux qui serait à la disposition d’individus désœuvrés ; elle est une énergie vitale, à la fois biologique, intellectuelle, morale et spirituelle. Elle rythme une temporalité irréductible à toute prévision car elle agit par une création de sens qui se fait à l’intérieur de l’esprit. Elle fait émerger des significations qui ne se réalisent qu’au moment de se partager par une compréhension qui rend seulement possible une réinvention du sens transmis*. » (Castillo, M.  2017).
+## Bibliographie {.unnumbered .bibliographie}
+> · Aussenac-Gilles N., Charlet J., Reynaud-Delaître C. (2014) Ingénierie des connaissances. Pierre Marquis; Odile Papini; Henri Prade. Représentation des connaissances et formalisation des raisonnements, 1 (Chapitre 20), Cépaduès Editions, pp.500-537, 2014, Panorama de l’intelligence artificielle, 978-2364930414. ffhal-03104862f
+
+> · Castillo, M. (2017). Existe-t-il une solidarité propre au genre humain ? Dans M. Wieviorka.Les Solidarités (p. 43-51). Éditions Sciences Humaines. <https://doi-org.ezpupv.scdi-montpellier.fr/10.3917/sh.wievi.2017.01.0043>..
+
+> · Dergaa, I., Ben Saad, H., Glenn, J. M., Amamou, B., Ben Aissa, M., Guelmami, N., Fekih-Romdhane, F., & Chamari, K. (2024). From tools to threats: A reflection on the impact of artificial-intelligence chatbots on cognitive health. Frontiers in Psychology, 15, 1259845. https://doi.org/10.3389/fpsyg.2024.1259845
+
+> · Domenget J.C, Miège B. et Pélissier N.(dir.) (2017), *Temps et temporalités en information-communication : des concepts aux méthodes*, Paris, L’Harmattan
+
+> · Gardner, H. (2008). Les intelligences multiples : La théorie qui bouleverse nos idées reçues (trad. de l’anglais). Paris : Retz.
+
+> · FADILI , S., & BELHAJ , L. (2025). L’enseignement des soft skills au niveau de l’université : vers un changement de paradigmes dans les dispositifs de formation. *L’Archétype*, *3*(1), 80--86. <https://doi.org/10.34874/PRSM.archtype-vol3iss1.54364>
+
+> · Faury, M. (2012). *La réflexivité en acte : penser sa posture de chercheur dans les sciences humaines et sociales*. Paris : Presses Universitaires de France.
+
+> · Faury M. (2019) Carnets de thèse et écriture de soi dans la recherche, *Revue de la BnF*, 58, pp.73-81
+
+> · Faury, M. (2020). *Être chercheur·e aujourd’hui : expériences, postures, réflexivités. *En ligne, carnet Hypothèses.
+
+> · Geary, D. C. (2008). An evolutionarily informed education science. *Educational psychologist*, *43*(4), 179-195.
+
+> · Hembree, R., & Dessart, D. J. (1986). Effects of hand-held calculators in precollege mathematics education: A meta-analysis. Journal for Research in Mathematics Education, 17(2) 83-99.
+
+> · Jackson D. & Chapman E. (2012). "Non-Technical Skill Gaps in Australian Business Graduates".EducationTraining,numéro54,pp :95-113. <https://doi.org/10.1108/00400911211210224>
+
+> · Kalika, M. (2017), Comment réussir son DBA ?, Éditions EMS, Caen.
+
+> · Le Boterf G., (2010) « Pour une approche intelligente de la compétence : l’urgence de raisonner juste », *Actualité de la formation permanente*, n° 220, 2010 ; *Repenser la compétence : pour dépasser les idées reçues : quinze propositions*, Paris, Editions d’Organisation, 2008 (2e édition).
+
+> · Le Moigne, J.-L. (2007). *Les épistémologies constructivistes. *(3e éd.). Presses Universitaires de France. <https://doi.org/10.3917/puf.lemoi.2007.01>.
+
+> · Morin, E. (1990). *La Méthode, Tome 1 : La nature de la nature.* Paris : Seuil.
+
+> · Morin, E. (1990). Science avec conscience, Seuil, Fayard, Paris.
+
+> · Morin, E. (2005). *Introduction à la pensée complexe.* Paris : Seuil
+
+> · Novice-Béatrix, A. (2024). Chapitre 2. Le transfert de compétences permis par les neurosciences. Dans Sous la direction de F. Guénot et O. De Lagarde Les neurosciences éducatives : Repenser la pédagogie au regard des neurosciences (p. 31-35). EMS Éditions. <https://doi.org/10.3917/ems.gueno.2024.01.0031>.
+
+> · Noy C. & Cases A.S. (2024) A la recherche d’une définition du temps connecté , *Netcom* \[En ligne\], mis en ligne le 29 janvier 2024. URL : <http://journals.openedition.org/netcom/7918>
+
+> · Patroix, I. et Rivet, C. (2024). Mad skills, de quoi s’agit-il et comment les transmettre ? Dans G. Martinache et R. Zerbib Formation : Comment relever le défi des compétences transversales ? (p. 245-255). EMS Éditions. <https://doi.org/10.3917/ems.marti.2024.01.0245>.
+
+> · Peirce, C. S. (1931--1958). *Collected Papers of Charles Sanders Peirce* (C. Hartshorne & P. Weiss, Eds.). Harvard University Press.
+
+> · Popper, K. R. (1988). La logique de la découverte scientifique, Éditions Payot et Rivages, Paris.
+
+> · Renzo Dell’Omodarme M.. Pour une épistémologie des savoirs situés : de l’épistémologie génétique de Jean Piaget aux savoirs critiques. Philosophie. Université Panthéon-Sorbonne - Paris I, 2014. Français. ffNNT : 2014PA010553ff. fftel-01233068f
+
+> · Roxin, I. (2025, juillet). IA générative : le risque de l’atrophie cognitive. Polytechnique Insights. https://www.polytechnique-insights.com/tribunes/neurosciences/ia-generative-le-risque-de-latrophie-cognitive/
+
+> · Sweller, J. (2015). In academe, what is learned, and how is it learned?. *Current Directions in Psychological Science*, *24*(3), 190-194.
+
+> · Vincent C. et Lejot E., (2025)« Des groupes de rédaction académique pour favoriser la professionnalisation scientifique des doctorants », *Revue internationale de pédagogie de l’enseignement supérieur* \[En ligne\], 41(1) \| 2025, URL : http://journals.openedition.org.ezpupv.scdi-montpellier.fr/ripes/6157 ; DOI : <https://doi-org.ezpupv.scdi-montpellier.fr/10.4000/13gp7>
+
+> · Waits, B.K., & Demana, F. (2000). Calculators in mathematics teaching and learning: Past, present, and future. In M. J. Burke and F. R. Curcio (Eds.), Learning mathematics for a new century (pp. 51-66). National Council of Teachers of Mathematics.
+
+> · Zhang, Y. (2023). Generative AI has lowered the barriers to computational social sciences. arXiv.\`
+
+### Autres Ressources {.unnumbered}
+
+> · <https://www.senat.fr/rap/r24-170/r24-170_mono.html#toc41>
+
+A
+
+[^09-1]: [\[1\]](https://module-apcxt.mcxapc.org/ressource/epistemologie#_ftnref1) présentée par J. Piaget dans l’introduction de l’Encyclopédie Pléiade sous le titre 'Logique et connaissance scientifique' (1967)

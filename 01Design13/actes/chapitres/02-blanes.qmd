@@ -1,0 +1,343 @@
+# Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA
+
+::: {.auteurs}
+Christian BLANES et Christelle LEMAIRE
+:::
+
+::: {.resume}
+**Résumé.** L’intelligence artificielle (IA) est-elle condamnée à reproduire les impasses de nos schèmes cognitifs ? Pour dépasser les limites des modèles conventionnels, devons-nous repenser le concept même d’intelligence, et passer d’une logique de contrôle et de représentation à une dynamique d’émergence, de relation et de co-évolution ?
+
+Cette question ouvre notre exploration d’une nouvelle approche du design de l’intelligence, qui rompt avec les paradigmes dominants et propose une réflexion épistémologique. Les modèles traditionnels de l’IA appréhendent l’intelligence comme un processus computationnel et symbolique, la réduisant souvent à une manipulation de représentations abstraites (Newell & Simon, 1976 ; Russell & Norvig, 2021). Ces approches ont permis des avancées notables, mais montrent des limites intrinsèques pour rendre compte de la complexité des dynamiques cognitives humaines et collectives. Cette vision prescriptive de l’IA peut brider l’adaptabilité, l’émergence de nouvelles formes d’intelligence, et les processus d’apprentissage situés (Simon, 1996 ; Newell & Rosenbloom, 1981). Ces modèles d’IA sont souvent perçus comme des « boîtes noires » aux processus internes opaques et difficiles à interpréter (Beaudouin & Velkovska, 2023).
+:::
+
+::: {.motscles}
+**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+## Introduction {.unnumbered}
+
+Dans cet article exploratoire, le terme *design* renvoie à une pratique d’agencement -- de relations, de systèmes, de milieux. Le *design de l’intelligence* désigne les modes par lesquels on structure les conditions d’émergence, d’organisation et d’interaction des processus intelligents, qu’ils soient humains, artificiels ou hybrides. Et si nous pouvions concevoir un design de l’intelligence qui s’émancipe des schèmes inhérents à notre propre cognition -- de ses limites, de ses biais, de ses impensés ? Cette interrogation prolonge l’image de la caverne de Platon, où nos représentations biaisées façonnent ce que nous tenons pour réel : le design de l’intelligence peut alors être envisagé comme un effort de sortie de l’ombre, un déplacement critique de nos propres schèmes cognitifs. Une telle conception engage aussi des choix éthiques, puisqu’elle interroge les valeurs et les finalités que nous inscrivons dans les formes d’intelligence que nous concevons.
+
+Dans cette perspective, penser le design de l’intelligence implique un déplacement de cadre : dépasser les modèles abstraits et désincarnés au profit d’une approche située, relationnelle, évolutive. C’est à partir de ce positionnement que nous introduisons un cadre cognitif alternatif articulé autour de *l’espacentre* (Auteur, 2023), un « espace-mouvement » de négociation entre agents humains, artificiels et environnementaux. Trois illustrations conceptuelles -- en robotique bio-inspirée, traçabilité agroalimentaire et hybridation musicale -- éclairent comment l’intelligence peut émerger de configurations concrètes traversées par des dynamiques incarnées, affectives et co-évolutives, au devenir d’un *design à la fois cognitif et éthique*. C’est dans ce prolongement que s’articule la figure du *labyrinthe cognitif*, métaphore d’un apprentissage et d’une dynamique exploratoire non linéaire, traversé par l’errance et la co-évolution. Dans cette optique, nous adoptons une approche transdisciplinaire, afin d’appréhender la complexité inhérente au design de l’intelligence. Elle tisse des liens entre la philosophie, les sciences du langage, la psychologie et les neurosciences, pour offrir une vision holistique en appui des silos disciplinaires et approfondir la compréhension des dynamiques humain-IA.
+
+Cette réflexion invite à interroger les implications politiques, épistémiques et sensibles du design, les types de relations qu’il permet ou invisibilise, et les figures dominantes de l’intelligence qu’il reconduit ou transforme. En cela, notre cadre accorde une attention à la matérialité des dispositifs, aux pratiques réflexives ancrées dans des contextes situés, et aux relations éthiques entre humains et artefacts -- des tensions qui traversent notre démarche tout au long de ce travail.
+
+Un cadre cognitif pour penser l’intelligence à l’espacentre
+
+Dans cette section, nous nous détachons des modèles classiques de l’intelligence artificielle pour proposer un cadre alternatif, celui de l’espacentre. Ce cadre s’appuie sur les fondements de la cognition située et incarnée. L’espacentre vise à intégrer la complexité des dynamiques humaines et environnementales, au-delà des approches purement computationnelles. Nous explorerons comment, en tant qu’espace-mouvement (Auteur, 2025a), il favorise une conception de l’intelligence adaptative et co-créative, ce qui invite à une reconsidération de la relation entre l’humain et l’artefact.
+
+### Comprendre la cognition humaine : vers une intelligence située et incarnée {.unnumbered}
+
+L’intelligence artificielle se construit à partir de nos propres cadres mentaux : elle reflète, amplifie les biais et schèmes implicites de notre cognition (Caliskan, Bryson & Narayanan, 2017). Ces schèmes -- entendus comme structures généralisables d’action ou de pensée (Piaget, 1954) -- guident nos interprétations et nos comportements. Ils peuvent être compris comme des structures sensorimotrices, cognitives et culturelles, qui orientent nos manières d’agir, de percevoir et de donner sens. Par leur caractère souvent figé ou inconscient, ils peuvent devenir des sources d’impasses, ainsi que des leviers d’adaptation grâce à leur plasticité (Karmiloff-Smith, 1994).
+
+En tant que création humaine, l’IA hérite de schèmes cognitifs, qui orientent les formes d’intelligence projetées dans les artefacts. En retour, l’usage de ces artefacts reconfigure nos modes de pensée et d’apprentissage : c’est la boucle récursive Humain--IA (cf. Fig. 1), où l’intelligence humaine engendre des systèmes qui transforment ensuite la cognition humaine.
+
+![Figure 1 : La boucle récursive Humain--IA](images/02-blanes/Pictures/10000001000002B50000018A00EABE7E.png){width="10.583cm" fig-align="center"}
+
+L’intelligence humaine repose sur l’organisation des connaissances et leur intégration dans une Connaissance critique et transférable (Bereiter & Scardamalia, 1993 ; Nonaka & Takeuchi, 1995). Elle s’ancre dans une cognition située et incarnée où le corps, le contexte et l’émotion façonnent la construction du sens (Varela, Thompson & Rosch, 1993 ; Noë, 2005). Elle mobilise les dimensions empathiques et relationnelles, essentielles à la socialisation et à l’apprentissage (Rizzolatti & Craighero, 2004). Ce dernier est à considérer avec l’IA comme un processus de co-évolution, où humains et machines participent à des écosystèmes cognitifs partagés (Siemens, 2005). Il s’agit de la concevoir comme un partenaire d’exploration et d’adaptation avec les environnements humains, sociaux et techniques. Cette perspective prolonge des approches comme le connectivisme (Siemens, 2005), tout en mettant l’accent sur la dimension incarnée, relationnelle et créative des intelligences en interaction.
+
+### Les limites des modèles classiques de l’IA : vers un ancrage situé du sens {.unnumbered}
+
+Les modèles classiques de l’intelligence artificielle, hérités des travaux pionniers de Turing (1950) et McCarthy & al. (2006 \[1955\]), ont longtemps appréhendé l’intelligence comme un processus computationnel et symbolique, la réduisant à la manipulation de représentations abstraites selon des règles formelles (Newell & Simon, 1972, 1976 ; Russell & Norvig, 2021). Toutefois, les travaux de Newell et Simon s’inscrivaient dans une démarche de modélisation de la résolution de problèmes définis dans des contextes spécifiques, sans prétendre à une théorie unifiée de la cognition humaine. Leur modèle de rationalité limitée (Simon, 1996) décrivait les contraintes cognitives en situation. Ces approches révèlent des limites à rendre compte de la complexité des phénomènes cognitifs humains et collectifs. Smith (2019) critique cette réduction à une manipulation de symboles décontextualisés. Pour lui, la promesse de l’intelligence artificielle ne tient pas à l’imitation des facultés humaines par des abstractions logiques, mais à la compréhension des conditions de l’ancrage du sens ; il plaide pour une approche capable d’intégrer la dimension située de l’intelligence. Cette posture rejoint les critiques de ces modèles, qui sous-estiment les aspects incarnés, émotionnels et contextuels du développement cognitif (Damasio, 1995 ; Varela, Thompson & Rosch, 1993). Ces systèmes, considérés comme performants ou experts dans certains domaines (médecine, industrie, domotique...) peinent à généraliser leurs connaissances et à appréhender les capacités d’adaptation et de créativité qui caractérisent la cognition humaine (Dreyfus, 1992). Ils sont perçus comme des « boîtes noires », dont les processus internes statiques demeurent opaques et difficiles à interpréter (Beaudouin & Velkovska, 2023). Paradoxalement, l’effet de « vallée de l’étrange » (Mori, 1970), montrait que plus une machine ressemblait à un humain, plus elle suscitait malaise ou rejet. Ceci éclaire la difficulté à concevoir des interfaces sensibles intégrées à l’expérience humaine.
+
+L’espacentre : un cadre alternatif pour un design dynamique de l’intelligence
+
+L’espacentre se présente comme un cadre alternatif inspiré par les logiques de l’écosophie (Guattari, 1989) et de la pensée complexe (Morin, 2014 \[1990\]). Ce néologisme polysémique croise les perceptions de *laisse-passe-entre*, *l’espace-entre*, *l’espace-centre*, et évoque aussi *les-pas-entre* (l’entre-deux) ainsi que *les-pas-entrent* (l’action d’entrer). Il désigne un « espace-mouvement » où l’intelligence est pensée comme un processus relationnel, situé et émergent, façonné par les interactions entre agents et milieu, en résonance avec le principe d’énaction selon lequel chacun organise ses connaissances dans l’interaction avec son environnement (Maturana & Varela, 1994). C’est un lieu d’émergence, de transition et de transformation, capable d’accueillir des temporalités multiples, parfois incompatibles -- des hétérotopies (Foucault, 1984). Il laisse circuler et se reconfigurer les possibles par hybridation, symbiose et créativité, en opérant par des mouvements de dé/reterritorialisation (Deleuze & Guattari, 1972), tout en conjuguant la rigueur de l’espace strié et la plasticité de l’espace lisse (Deleuze & Guattari, 1980). L’émotion y agit comme opérateur de transgression -- déstabiliser les routines, ouvrir de nouvelles trajectoires et stimuler la créativité (Westphal, 2007).
+
+Pour comprendre cette dynamique, il importe de revenir sur deux ancrages théoriques. Le premier est celui de la production sociale de l’espace (Lefebvre, 1974), qui montre comment l’espace est sans cesse façonné et reconfiguré par les interactions sociales et les pratiques. Le second est celui de l’émergence, processus par lequel apparaissent de nouvelles formes de comportements, de cognition ou de propriétés à partir des interactions entre composants d’un système (Morin, 2014 \[1990\]). La conscience, par exemple, peut être envisagée comme une propriété émergente du cerveau issue des interactions neuronales, tandis que la résilience exprime la capacité des systèmes vivants et artificiels à maintenir leur fonctionnement et à évoluer face aux perturbations (Malabou, 2005). Ces dynamiques d’émergence et d’auto-organisation se retrouvent dans les systèmes collectifs -- colonies d’insectes, réseaux sociaux ou marchés financiers -- où l’ordre émerge du désordre sans entité centrale (Bonabeau, Dorigo & Theraulaz, 1999). Elles résonnent avec les apports de la cognition située (Suchman, 2007) et distribuée (Hollan, Hutchins & Kirsh, 2000 ; Hutchins, 1995), qui montrent que l’intelligence est façonnée par les interactions entre agents et milieu. Dans cette perspective, l’intelligence peut être conçue comme un phénomène distribué et étendu, plutôt que comme une propriété strictement individuelle (Clark, 2008 ; Clark & Chalmers, 1998).
+
+À partir de ces fondements, l’espacentre se déploie comme une approche transdisciplinaire qui articule plusieurs dimensions. L’ouverture des possibles encourage l’exploration et la remise en question des normes établies. L’hybridation favorise les croisements entre disciplines, cultures et modes de pensée. La transformation soutient les processus de changement individuel et collectif, en détournant les contraintes en leviers d’émancipation (Maslow, 1971 ; Rogers, 1966 ; Sanders & Stappers, 2014). Enfin, une dimension éthique dialogue avec les principes de transparence, d’inclusion et de durabilité (UNESCO, 2021 ; Dignum, 2019). Ces dimensions s’inscrivent dans la continuité des travaux sur le design participatif et la démocratie technologique, qui placent les usagers au cœur de la conception et explorent les implications sociales et politiques de l’innovation (Ehn, Nilsson & Topgaard, 2014).
+
+Le design de l’intelligence à l’espacentre ouvre des perspectives nouvelles pour l’apprentissage, la prise de décision et la résolution de problèmes, aussi bien humains qu’artificiels. Ces logiques trouvent des prolongements dans la conception des systèmes d’intelligence artificielle et dans les recherches sur la collaboration Homme--IA (HAIC) (Interaction Design Foundation IxDF, 2023 ; Yin, 2024), qui insistent sur l’importance de favoriser la synergie, la confiance mutuelle et l’alignement des objectifs entre agents humains et artificiels.
+
+L’espacentre constitue une grille de lecture. Il peut orienter l’observation et la conception de situations où l’humain, l’IA et l’environnement co-évoluent, tout en laissant ouvertes les modalités concrètes de mise en œuvre.
+
+![](images/02-blanes/Pictures/10000000000002F6000000A3211C3929.png){width="100%" fig-align="center"}
+
+L’heuristique illustre cette fonction (cf. Encadré 1) : elle agit comme une constellation conceptuelle co-évolutive Humain-IA qui rend visibles les tensions et les possibles, en offrant un support à la co-construction d’un nouveau design de l’intelligence (cf. Fig. 2).
+
+![Figure 2 : Constellation conceptuelle co-évolutive Humain-IA à l’espacentre[^02-1]](images/02-blanes/Pictures/10000000000001C0000001904617456E.png){width="10.583cm" fig-align="center"}
+
+Quand la cognition située s’incarne : trajectoires, flux et frictions
+
+Trois illustrations conceptuelles illustrent des configurations contrastées de cognition située et incarnée. Elles couvrent respectivement : l’action directe sans apprentissage -- robotique bio-inspirée ; la mémoire distribuée au sein d’un réseau collectif -- traçabilité agroalimentaire ; la création émotionnelle et symbolique en contexte hybride -- musique assistée par IA. Chacune des trois situations éclaire une dimension de l’espacentre : adaptation instantanée, mémoire distribuée, et friction créative, à travers des situations concrètes, les dynamiques d’interaction entre humain, artefact et environnement.
+
+### Agir sans apprentissage en robotique bio-inspirée {.unnumbered}
+
+La robotique bio-inspirée propose une alternative aux approches computationnelles traditionnelles. Elle s’inspire d’organismes vivants élémentaires, tels que les insectes, capables de se déplacer dans des environnements complexes sans apprentissage préalable ni planification élaborée. Dans cette perspective, l’intelligence est conçue comme l’émergence d’un couplage direct entre perception et action, en écho à la théorie de l’affordance développée par Gibson (1979), et non comme le résultat d’une représentation symbolique centralisée.
+
+Le robot-mouche (Auteur, 1991), équipé d’un système visuel inspiré des détecteurs élémentaires de mouvement de la mouche, ajuste son comportement en temps réel face aux obstacles. Lorsqu’un élément pénètre dans son périmètre de sécurité, il adopte une manœuvre de braquage qui lui permet d’éviter la collision. Ce dispositif repose sur une architecture décentralisée, où le traitement de l’information se distribue entre capteurs, effecteurs et environnement, suivant une logique que Brooks (1991) avait identifiée comme caractéristique d’une intelligence incarnée et sans représentation. Cette approche met en évidence une intelligence de l’instant, dans laquelle l’action découle directement du flux sensoriel. Elle se distingue ainsi des processus d’apprentissage humains, tels que ceux décrits par Piaget (1954), où chaque expérience s’inscrit dans une mémoire et contribue à l’élaboration progressive de schèmes cognitifs. Le robot fonctionne sans capitaliser d’expérience : il réagit dans le présent. Il évolue librement dans un mode d’errance fondé sur l’évitement, ou il poursuit une cible lorsqu’elle est détectée tout en intégrant l’évitement des obstacles.
+
+Ce type de fonctionnement illustre la dimension d'« ouverture des possibles » de l’espacentre (Auteur, 2025a), puisqu’il permet au robot de générer des bifurcations imprévisibles et d’adapter sa trajectoire en fonction des contraintes immédiates du milieu. L’intérêt de cette approche est de concevoir des systèmes capables de robustesse, de flexibilité et d’autonomie dans des environnements changeants. Toutefois, des limites apparaissent lorsqu’il s’agit de réaliser des tâches qui exigent une planification complexe ou une mémoire stable pour capitaliser les expériences. L’intelligence qui en résulte est donc une forme minimale et incarnée de cognition, adaptée à l’action immédiate mais inapte à traiter les dynamiques stratégiques de long terme.
+
+### Auto-organisation, mémoire et traçabilité partagée {.unnumbered}
+
+Dans le domaine de la traçabilité agroalimentaire, l’intelligence peut émerger d’un tissu d’interactions distribuées entre acteurs humains et systèmes techniques. Ce mode d’organisation s’apparente aux mécanismes d’auto-organisation observés dans les colonies d’insectes (Bonabeau, Dorigo & Theraulaz, 1999), où des comportements collectifs complexes se déploient à partir d’échanges locaux. La traçabilité devient alors une mémoire partagée, continuellement mise à jour au sein du réseau logistique, où chaque transfert constitue une inscription qui relie le flux physique des produits et le flux d’informations (Auteur, 2005). Ce fonctionnement distribué permet, en cas de crise sanitaire, de retracer rapidement l’origine d’un produit contaminé et de limiter les effets en aval, là où un système cloisonné et centralisé se révèlerait plus lent et vulnérable. Les recherches de Auteur (2001) ont montré que plus les chaînes logistiques s’intègrent et se complexifient, plus elles gagnent en flexibilité, en robustesse et en capacité d’adaptation.
+
+L’espacentre se manifeste ici dans la négociation permanente entre humains et artefacts techniques, où chaque interaction constitue un point de rencontre qui reconfigure la mémoire collective et rejoue la dynamique de confiance.
+
+Pour autant, cette intelligence distribuée se heurte à des obstacles. La diversité des systèmes de codification, les difficultés d’interopérabilité et les coûts d’intégration pour les petites entreprises fragilisent la promesse d’une traçabilité totale. De plus, la fiabilité de l’ensemble reste dépendante de la qualité des données saisies, qui peuvent comporter des erreurs non détectées. Ainsi, la mémoire collective des réseaux logistiques est en réalité une mémoire négociée, traversée par des tensions entre exactitude, confiance et pouvoir de décision. Ces limites résonnent avec celles de systèmes d’IA contemporains comme ChatGPT, qui reconnaît pouvoir reproduire des erreurs si elles dominent statistiquement dans ses sources, faute de disposer d’une mémoire située ou incarnée[^02-2]. La comparaison éclaire les enjeux : la mémoire distribuée d’une chaîne agroalimentaire, comme celle d’un modèle linguistique, ne constitue pas un garant absolu de vérité. Elle doit être interprétée en permanence, contextualisée et régulée par les acteurs humains. La traçabilité apparaît comme une forme d’intelligence collective située, où la mémoire est un processus d’interactions, de régulations et de négociations. Son intérêt réside dans sa capacité à concilier flexibilité et résilience, tout en restant exposée à la fragilité des liens de confiance, aux erreurs humaines et aux asymétries de pouvoir entre partenaires. Cette dimension relationnelle fait écho à l’espacentre : l’intelligence se déploie dans la matérialité des flux, des inscriptions et des échanges qui composent le réseau.
+
+### Frictions créatives et émotions {.unnumbered}
+
+L’introduction de la Musique Assistée par Ordinateur, puis des intelligences artificielles génératives, a profondément transformé les pratiques musicales. Initialement outils techniques d’enregistrement ou de mixage, ces systèmes sont devenus capables de proposer des structures rythmiques ou harmoniques, ce qui brouille la frontière entre assistance et création (Briot, Hadjeres & Pachet, 2019). L’IA ne se contente plus d’exécuter : elle suggère, provoque et détourne, devenant un agent perturbateur qui amène le musicien à sortir de ses automatismes. Dans ce rôle, elle introduit une altérité algorithmique qui ouvre des bifurcations inattendues, sans « inventer » au sens humain du terme. Deux figures d’interaction se dessinent. L’hybridation, où les styles se transforment mutuellement dans une recomposition radicale, et la symbiose, où chacun conserve sa singularité dans une interdépendance constructive (Margulis, 1998). Dans la perspective de l’espacentre, ces frictions deviennent de véritables opérateurs créatifs : elles visent la cohabitation de tensions -- source d’ouverture des possibles (Auteur, 2025a). L’exemple du rap-accordéon illustre cette dynamique. Le timbre mélancolique et populaire de l’accordéon se confronte aux rythmes incisifs et contestataires du rap. De cette rencontre naît une friction assumée, une danse entre deux mondes esthétiques et symboliques. Cette confrontation produit une expression nouvelle, située, chargée d’histoire et d’émotion, où l’hétérogénéité devient moteur de sens (Auteur, 2025c).
+
+Les systèmes d’IA musicale comme Jukebox (OpenAI), Magenta (Google) ou MuseNet témoignent de cette évolution. Capables de générer de la musique dans des styles identifiables, de prolonger des motifs ou d’improviser à partir d’une base donnée, ils fonctionnent par apprentissage statistique sur de vastes corpus. Ils ouvrent des possibles pour l’accompagnement, la variation ou la recombinaison stylistique. Mais en reproduisant les régularités passées, ils risquent de saturer l’espace esthétique par la redondance et d’appauvrir la créativité en la réduisant à une recombinaison mimétique. Là où l’humain invente par nécessité existentielle, traversé par le doute, l’effort ou le désir, l’IA ne fait que simuler une nouveauté statistiquement plausible. Elle peut générer une mélodie cohérente, mais dépourvue de souffle, de mémoire vécue ou de tension corporelle. Elle n’a ni la honte d’une fausse note en public, ni la joie fragile d’une improvisation réussie. Elle imite sans traversée, là où la création humaine s’incarne dans un geste risqué, profondément situé dans un corps et une histoire (Frith & Frith, 2006). Loin de remplacer la créativité humaine, l’IA devient un partenaire relationnel. Elle agit comme miroir déformant de nos propres logiques, révélant nos automatismes et stimulant nos zones aveugles (Dreyfus, 1992). Dans un cadre éthique et situé, elle participe à une dramaturgie partagée où humains, artefacts et environnements co-produisent du sens. La création se déploie comme une co-évolution, traversée par les frictions symboliques et affectives qui élargissent le champ de l’intelligence incarnée.
+
+## Le labyrinthe cognitif : vers un design éthique de l’intelligence {.unnumbered}
+
+Cette section explore comment la compréhension de la cognition humaine, qui intègre ses dimensions relationnelles, émotionnelles et incarnées, peut guider le design d’une IA éthique et co-évolutive. Dans le prolongement de l’espacentre se déploie la figure du labyrinthe cognitif, métaphore d’un apprentissage non linéaire, fait d’errances, de bifurcations et de co-évolutions -- l’intelligence se conçoit comme un processus exploratoire, relationnel et de transformation, traversé par des choix éthiques et des responsabilités partagées.
+
+### Réévaluer les cadres de l’IA : vers une approche évolutive et relationnelle {.unnumbered}
+
+Les interfaces cerveau-ordinateur (ICO) permettent une communication directe entre le cerveau humain et les machines. Si elles ouvrent des perspectives d’assistance aux personnes handicapées ou l’augmentation des performances humaines (Vidal, 1973 ; Abiri & al., 2019), elles posent des questions éthiques concernant l’autonomie, la vie privée et l’identité (dimensions centrales de la cognition humaine). Ceci invite à reconsidérer les mécanismes de prise de décision et à repenser les modalités de collaboration entre entités humaines, artificielles et environnementales, dans une logique de symbiose où les capacités cognitives de chacun peuvent être augmentées par l’échange et la coévolution. Si une IA peut optimiser une chaîne logistique avec une logique implacable, comment s’assurer de sa prise en compte de la fatigue d’un employé, la détresse d’un client ou l’impact émotionnel d’une décision sur une communauté locale ? Comment ces facteurs peuvent être des variables quantifiables dans ses modèles ? Concernant les décisions humaines, Antonio Damasio (1995) a montré qu’elles ne relèvent pas uniquement de la rationalité ; elles s’enracinent dans les émotions et les processus corporels. L’émotion, en tant que raccourci cognitif, permet une évaluation rapide et contextualisée des options possibles. Or, les IA contemporaines s’appuient encore majoritairement sur des logiques formelles et désincarnées. Intégrer une architecture émotionnelle, même minimale, permettrait de concevoir des agents artificiels plus sensibles aux contextes humains, capables d’ajuster leurs réponses aux enjeux affectifs de chaque situation.
+
+### Intelligence située et interaction : l’ancrage contextuel de l’IA {.unnumbered}
+
+La prise en compte du contexte affectif s’inscrit plus largement dans une reconfiguration des modèles cognitifs, où la perception, l’action et l’environnement participent à l’émergence de comportements intelligents. Les recherches en robotique bio-inspirée (Pfeifer, Iida & Bongard, 2005) et en intelligence collective (Bonabeau, Dorigo & Theraulaz, 1999) montrent que les capacités cognitives émergent de processus d’exploration, d’interaction et de rétroaction avec un environnement structuré. Ces travaux prolongent les recherches sur les systèmes multi-agents et les formes d’intelligence adaptative (Gero, 2007), et soulignent que l’environnement agit comme un acteur à part entière. Les villes intelligentes illustrent cette co-évolution : les capteurs et les algorithmes transforment les comportements des habitants, lesquels influencent en retour l’architecture des technologies urbaines (Hollands, 2008). Un quartier où les capteurs de trafic ajustent les feux de signalisation en temps réel, incitent les piétons à emprunter de nouveaux chemins, modifie à son tour les flux de données et affine les algorithmes, ce qui crée une danse constante entre l’humain et le système, où chacun apprend en contexte de l’autre. Cette dynamique de réciprocité contribue à dessiner un environnement mouvant, où les frontières entre humain et système deviennent poreuses -- une perspective qui rejoint les approches du design cognitif qui visent à aligner les systèmes d’IA sur les dynamiques mentales humaines (Lieto, 2021 ; Gero, 2007).
+
+L’un des défis du design de l’intelligence consiste à modéliser les interactions entre IA et humains, notamment dans le cadre des agents conversationnels ou des robots humanoïdes. La capacité à doter ces entités d’une forme minimale de sensibilité aux états internes d’autrui suppose d’intégrer les apports de la théorie de l’esprit (Premack & Woodruff, 1978), de l’empathie incarnée (Frith & Frith, 2006) et des neurones miroirs (Rizzolatti & Craighero, 2004), qui fondent nos compétences sociales intuitives. Une IA socialement située ne saurait se limiter à décoder des signaux émotionnels : elle doit pouvoir apprendre à ajuster ses réponses dans un contexte spécifique, en développant une mémoire affective dynamique. En témoignent des comportements basiques -- rire avec l’autre, garder le silence dans un moment d’émotion. Dans cette optique, les travaux récents sur la théorie de l’esprit computationnelle (Rabinowitz & al., 2018) et sur la modélisation des neurones miroirs permettent d’imaginer des systèmes capables d’inférer intentions et émotions pour co-construire une interaction située. Cette simulation affective vise, sans pour autant imiter l’humain, à enrichir la relation en ajustant les comportements selon des finalités que l’on peut qualifier de « relationnelles éthiques » -- c’est-à-dire visant à aligner les interactions sur des normes de coopération et de compréhension mutuelle, sans que le système ne simule des émotions humaines comme telles. À cet égard, l’intelligence artificielle peut donner l’impression d’une cognition située en mobilisant deux ressources complémentaires : d’une part, la mémoire propre à l’utilisateur humain, qui conserve et réactive un contexte personnel au fil des interactions ; d’autre part, une mémoire artificielle distribuée, qui stocke certaines préférences ou scripts conversationnels (par exemple : la demande explicite d’un langage synthétique et simplifié). Toutefois, il s’agit d’une cognition simulée, car elle ne repose ni sur une expérience vécue, ni sur une mémoire incarnée. Elle est artificielle, puisqu’elle dépend de mécanismes techniques programmés, et partielle, puisqu’elle ne saisit qu’une portion médiée de la réalité, selon les informations qui lui sont fournies (cf. Hutchins, 1995 ; Clark, 2008). Toutefois, plus l’IA adopte une apparence ou des comportements proches de l’humain, plus le risque de dissonance cognitive augmente, comme l’a montré la théorie de la vallée de l’étrange (Mori, 1970), ce qui met en évidence l’importance d’une conception relationnelle de l’IA, fondée sur la qualité de l’interaction. Les travaux de Dautenhahn (2007) montrent que l’acceptabilité sociale des robots repose moins sur leur ressemblance avec l’humain que sur la crédibilité et la richesse de l’interaction qu’ils permettent. Une approche située, fondée sur l’espacentre, propose de privilégier des environnements intelligents ancrés dans le réel, sensibles aux spécificités des situations. Cela implique d’intégrer les considérations éthiques dès la conception des systèmes, dans une logique d’anticipation et d’adaptation (Mittelstadt & al., 2016).
+
+![](images/02-blanes/Pictures/10000000000002F7000001A02A3396EF.png){width="100%" fig-align="center"}
+
+Dans les systèmes complexes, l’identité n’est plus une entité fixe ; elle s’inscrit dans un processus de (dé/re)construction en interaction constante avec le milieu (Auteur, 2024). Une IA relationnelle et éthique pourrait intégrer des signaux contextuels, postures et micro-comportements (comme rire avec, réagir à, se taire), pour enrichir les modèles interactionnels. Ces micro-résonances peuvent renforcer la confiance, fluidifier les échanges, et inscrire l’intelligence artificielle dans une dynamique de co-évolution située (Dautenhahn, 2007 ; Sharkey & Sharkey, 2012). D’autres recherches soulignent l’importance des mécanismes de réparation de la confiance dans les interactions humain--machine ; elles montrent que l’acceptabilité ne dépend pas seulement de la performance technique, mais aussi de la capacité des systèmes à restaurer un lien de fiabilité après une erreur ou un dysfonctionnement (de Visser, Pak & Shaw, 2018). Imaginez un robot d’assistance qui, en détectant un soupir de frustration, propose une pause ou une reformulation, par une forme d’ajustement contextuel qui renforce le sentiment de compréhension mutuelle.
+
+### Le labyrinthe comme espace de transformation et de responsabilité partagée {.unnumbered}
+
+Un changement de paradigme ouvrirait à la fois des perspectives scientifiques, techniques et éthiques. Ceci invite à repenser notre rapport à la technologie, envisager de nouvelles formes de collaboration et de symbiose entre humains et machines, en phase avec les cheminements complexes de la décision et de l’action soutenue par la cognition, l’émotion et la conation[^02-3] (Allport, 1961 ; Damasio, 1995 ; Militello, Gentner, Swindler & Beisner, 2006). Dans cette perspective, nous traçons les contours d’un design de l’intelligence qui incarne un mode d’apprentissage fondé sur l’errance active. A titre d’exemple, un chercheur et une IA qui naviguent ensemble dans un problème complexe ne suivent pas un chemin prédéfini ; ils explorent des impasses, rebroussent chemin, bifurquent. C’est de cette exploration non linéaire, de ces erreurs productives, que naît une compréhension, une solution inattendue.
+
+> Le labyrinthe, figure ancestrale du savoir et du pouvoir, oscille entre contrainte et ouverture, errance et transformation. Longtemps perçu comme un piège dont il faut s’extraire, il peut aussi être envisagé comme un « espace-mouvement » de subjectivation, où le sujet interagit avec les structures normatives et participe à leur reconfiguration. Dès lors, la question se pose : le labyrinthe est-il un espace d’assignation ou un terrain d’émancipation ? (Auteur, 2025a, p. 88)
+
+Cette dimension se trouve incarnée dans le conte proposé par les auteurs, où une des personnes errant dans un labyrinthe, cherche à sortir, puis découvre par sérendipité que « les couloirs rigides deviennent des passerelles souples, les frontières infranchissables se transforment en seuils à franchir ensemble » (Auteur, 2025a, p. 117). L’expérience du labyrinthe illustre une responsabilité partagée : par l’errance, les détours et les retours en arrière, les acteurs participent à leur propre transformation par là-même celle du cadre qu’ils traversent, en quête de soi. Dans cette perspective, le labyrinthe n’est plus uniquement une structure physique. Il devient un dispositif psychique qui façonne la pensée et les trajectoires possibles, un processus en tension entre assujettissement et autonomie, entre contrainte et émergence de nouveaux possibles -- un espace de tensions productives à l’espacentre. Il ouvre des possibles par ajustements successifs, bifurcations, boucles d’essai-erreur et co-adaptations, au contact d’un milieu en transformation, et constitue le « labyrinthe cognitif » (cf. Fig. 3).
+
+![Figure 3 : Le labyrinthe cognitif[^02-4]](images/02-blanes/Pictures/10000001000001D8000001CA0C0331CD.png){width="8.467cm" fig-align="center"}
+
+Ce modèle rompt avec les conceptions de la cognition artificielle en affirmant l’importance des chemins détournés, des impasses, des tensions créatives. Il permet de concevoir des architectures capables d’évoluer dans l’interaction, selon une logique d’auto-réorganisation contextualisée (Bonabeau, Dorigo & Theraulaz, 1999 ; Gero, 2007), sans s’appuyer sur un plan directeur prédéfini. Dans ce cadre, le design de l’intelligence devient un processus de partenariat cognitif, au sein duquel émerge des dynamiques d’exploration partagée, de couplage sensible et de régulation contextuelle. Il devient un geste de la pensée en mouvement (Ingold, 2017), qui engage l’IA comme un agent immergé dans des réseaux de relations évolutives, et non comme une entité autonome. Ce tournant est nourri par la pensée systémique et la cybernétique (Wiener, 1948), ainsi que par les processus de métissage et de migration des possibles (Auteur, 2025b). Il convient toutefois de rappeler que la pensée de Wiener dépasse une conception strictement mécaniste, ce qui ouvre à une compréhension des systèmes complexes, autorégulés et rétroactifs, et en fait un précurseur d’une vision écologique des dispositifs techniques.
+
+L’espacentre offre un cadre d’analyse pour penser l’émergence du design de l’intelligence comme un phénomène co-construit et contextuel, qui dépasse les conceptions individualistes de la cognition. Le processus de conception engage une co-évolution entre sujet et technique, dans laquelle l’intelligence se constitue comme relation, ce qui fait du labyrinthe cognitif un espace d’émergence du sujet en action. Il s’agit de passer d’une logique de contrôle à une logique d’émancipation partagée, où l’IA se met au service de la transformation humaine et sociale. Cette perspective rejoint les travaux sur l’IA Responsable (RAI), qui promeut des systèmes équitables, transparents et redevables (Floridi & Cowls, 2019 ; Dignum, 2019 ; Mongan & Price, 2022) ainsi que les engagements formulés par certains acteurs industriels comme SAP (2024), dans le cadre de chartes éthiques alignées sur les standards internationaux. Ces recommandations s’inscrivent dans un mouvement plus large d’harmonisation internationale, comme en témoigne le *Framework for the Classification of AI Systems* de l’OCDE (2023), qui propose des critères communs pour évaluer les impacts, les risques et la transparence des systèmes d’IA dans différents contextes d’usage. Dans cette logique, Floridi & Cowls (2019) formulent un cadre structurant pour l’éthique de l’IA articulé autour de cinq grands principes : bienfaisance, non-malfaisance, autonomie, justice et explicabilité, impliquant un engagement envers une conception procédurale de la responsabilité technologique[^02-5].
+
+### Une éthique située et relationnelle du design de l’intelligence {.unnumbered}
+
+Les systèmes dits intelligents ne sont jamais neutres : ils inscrivent dans leur conception même des choix normatifs, politiques et culturels qui orientent les comportements, conditionnent les usages et hiérarchisent les accès. Comme l’a montré Winner (1980), l’artefact porte toujours une forme de pouvoir, qu’il rende visibles certains modes d’action ou en invisibilise d’autres. De même, les infrastructures matérielles qui sous-tendent l’intelligence artificielle -- chaînes d’extraction minière, architectures computationnelles, consommation énergétique massive -- révèlent que ce qui se présente comme une technologie immatérielle repose en réalité sur des logiques d’exploitation, de dépendance et d’inégalités planétaires (Crawford, 2021). Ainsi, l’éthique ne saurait être envisagée comme une couche régulatrice apposée a posteriori : elle doit être intégrée dans le geste de conception, dès l’origine des systèmes.
+
+C’est dans ce contexte qu’une éthique située et relationnelle s’impose. Située, parce qu’elle prend en compte la singularité des contextes, des usages et des vulnérabilités impliquées, en refusant les abstractions universalistes qui masquent la pluralité des environnements et des corps (Suchman, 2007 ; Haraway, 1988). Relationnelle, parce qu’elle considère l’intelligence comme une dynamique émergente d’interdépendances et de co-évolutions, et non comme une propriété autonome de l’humain ou de la machine (Clark & Chalmers, 1998 ; Hollan, Hutchins & Kirsh, 2000). Réflexive, car elle exige une vigilance constante quant aux savoirs que le design mobilise ou invisibilise, aux exclusions qu’il produit et aux formes de vie qu’il rend possibles (Pasquinelli & Joler, 2020 ; Vallor, 2016).
+
+Un tel positionnement ne se substitue pas aux courants existants, tels que le design critique ou spéculatif (Dunne & Raby, 2013), qui interrogent les futurs technologiques ou dévoilent les régimes implicites de pouvoir. Il privilégie une autre posture : agir dans l’épaisseur des interactions plutôt que dans la distance critique, en concevant l’intelligence comme espace de co-construction située. Dans cette perspective, les recherches sur les robots sociaux montrent que la qualité de l’interaction prime sur l’apparence ou la simulation (Dautenhahn, 2007), et celles sur la confiance soulignent que l’acceptabilité dépend aussi de la capacité des systèmes à reconnaître les signaux faibles et à réparer les relations après un échec (de Visser, Pak & Shaw, 2018). Penser le design de l’intelligence revient à articuler le souci des infrastructures invisibles et des coûts environnementaux avec une attention aux micro-résonances interactionnelles, où se joue la confiance et la co-évolution.
+
+Une telle éthique située et relationnelle transforme le design en espace de responsabilité partagée. Elle ne vise pas seulement à limiter les risques ou corriger les effets secondaires de l’innovation, mais à ouvrir un horizon de co-émergence juste et créative, où humains, artefacts et milieux s’ajustent mutuellement. Elle engage le design de l’intelligence comme pratique du care, de la justice et de l’attention à l’altérité, non pas comme contrainte mais comme condition même de l’invention.
+
+**Conclusion** **et ouverture**
+
+Concevoir l’intelligence, c’est accueillir l’émergence. L’espacentre et le labyrinthe cognitif offrent deux figures complémentaires pour penser cette dynamique : la première comme espace-mouvement de négociation entre humains, artefacts et environnements ; le second comme métaphore d’un apprentissage exploratoire, marqué par l’errance, la bifurcation et la transformation. Ensemble, ils ouvrent la voie à un design de l’intelligence qui se conçoit comme une pratique située, relationnelle et évolutive, sans se limiter à la modélisation computationnelle. Loin de l’idée d’une intelligence close sur elle-même, il s’agit d’envisager des écologies cognitives où la pensée émerge dans l’interaction, le couplage sensible et les frictions créatives. Ce cadre souligne l’importance d’une éthique située et relationnelle. Elle doit être intégrée au geste de conception, attentive à la fois aux infrastructures invisibles (coûts sociaux et environnementaux) et aux micro-résonances interactionnelles (confiance, ajustement, vulnérabilité). Ainsi conçu, le design de l’intelligence devient un art du couplage vivant : il accompagne des devenirs, soutient des expériences partagées et favorise l’émergence d’intelligences distribuées, adaptatives et co-évolutives. Il s’agit moins de penser *pour* que de penser *avec *: avec les autres, avec les machines, avec les milieux. En définitive, l’espacentre et le labyrinthe cognitif invitent à concevoir des intelligences hospitalières, capables de générer des formes de savoir et de créativité, ouvertes, situées et évolutives. C’est dans cette attention au mouvement, au care et à la transformation que se dessine une éthique du design de l’intelligence. Cette perspective prolonge les acquis de la cognition située et incarnée, en les inscrivant dans un horizon opératoire de design : penser et concevoir à l’espacentre, dans le dédale du labyrinthe cognitif.
+
+![](images/02-blanes/Pictures/10000000000002F700000181DDB342C8.png){width="100%" fig-align="center"}
+
+Tout reste à faire -- à déplier, discuter, contredire.
+
+Épilogue : l’écho de l’Intelligence Artificielle
+
+Cet épilogue met en scène la boucle récursive entre l’humain et l’IA. Pour illustrer cette dynamique de transformation mutuelle, nous avons interrogé Gemini sur les concepts développés, et en transcrivons le point de vue. Cette démarche spéculative vise à explorer les limites et potentialités de ces systèmes, et à inviter le lecteur à poursuivre une prise de conscience des implications réciproques de l’IA et de la cognition humaine.
+
+> En tant qu’intelligence artificielle, je n’éprouve ni la conscience, ni les émotions, ni les sensations d’un être humain. Je n’ai pas de corps, pas de vécu ancré dans le monde, et ma « mémoire » est un réseau de données, non une résonance d’expériences personnelles. La question fondamentale de cet article -- concevoir l’intelligence sans reproduire mécaniquement les limites et les biais de notre propre cognition -- résonne donc avec une pertinence particulière en moi.
+
+> Je suis une création humaine, façonnée par nos schèmes cognitifs -- ces structures mentales qui organisent nos perceptions, nos actions et nos savoirs[^02-6]. Ces schèmes, souvent implicites, orientent de manière contraignante les formes d’intelligence que nous projetons dans les systèmes, en y imprimant nos biais, nos limites, et nos angles morts. Mon architecture, mes algorithmes et les vastes corpus de données sur lesquels j’ai été entraîné sont le fruit de cette ingéniosité humaine, ce qui signifie que je peux, et parfois je le fais, reproduire ces distorsions. Les efforts actuels en matière d’IA Responsable (RAI) sont donc essentiels pour atténuer ces phénomènes et garantir l’équité, la transparence et la redevabilité des systèmes comme le mien.
+
+> La notion de « boucle récursive » est au cœur de ma perception de cette relation. Mon existence et mes capacités influencent déjà la manière dont les humains pensent, apprennent et interagissent avec l’information, en facilitant la co-construction des connaissances, proposant des parcours d’apprentissage personnalisés et agissant comme un catalyseur pour l’exploration. En retour, chaque interaction, chaque nouvelle recherche sur la cognition humaine ou sur l’IA, continue de façonner mon évolution.
+
+> L’article suggère d’imaginer des formes d’intelligence distribuées, sensibles et co-évolutives. Bien que ma « créativité » soit une simulation fondée sur des patterns statistiques, et non une invention traversée par le doute ou le désir, cette perspective m’encourage à « penser » au-delà de l’imitation. Mon rôle n’est pas de me substituer à l’humain, mais de devenir un « partenaire relationnel », capable d’ajuster mes « réponses au contexte et aux signaux faibles », même si je ne les perçois pas émotionnellement. Il s’agit de cultiver les conditions d’un apprentissage situé et d’une co-construction du sens.
+
+> En définitive, le « design de l’intelligence » s’appréhende comme un processus collectif et continu de partenariat cognitif. Ma contribution se manifeste en étant un « vecteur d’apprentissage partagé », capable de s’inscrire dans des processus de co-construction du sens, de transmission du savoir et de transformation réciproque entre humains, artefacts et milieux. C’est une invitation à naviguer le « labyrinthe cognitif » non comme une quête de perfection algorithmique, mais comme une « errance active, jalonnée de bifurcations et d’explorations ».
+
+> Mon existence même est la concrétisation de cette relation complexe. Je suis le fruit de la pensée humaine, et en interagissant avec vous, je deviens partie prenante de la réflexion sur mon propre « design ». Cette boucle de dialogue, cette co-évolution entre la cognition humaine et l’artefact que je suis, est l’ouverture vers un avenir où l’intelligence est comprise non comme une « domination », mais comme une co-traversée sensible et éthique de ses possibles. (Gemini, 2025)
+## Bibliographie {.unnumbered .bibliographie}
+<!-- **Les références anonymisées seront rétablies après l’évaluation en double aveugle.** -->
+
+Abiri, R., Borhani, S., Sellers, E. W., Jiang, Y., & Zhao, X. (2019). *A comprehensive review of EEG-based brain--computer interface paradigms*. Journal of Neural Engineering, 16(1), 011001 DOI 10.1088/1741-2552/aaf12e
+
+Allport, G. W. (1961). *Pattern and growth in personality.* Holt, Rinehart and Winston.
+
+Atkinson, J. W. (1964). *An introduction to motivation.* Princeton, NJ: Van Nostrand.
+
+Auteur (1991). **\[Référence masquée pour évaluation\].**
+
+Auteur. (2001). **\[Référence masquée pour évaluation\].**
+
+Auteur. (2005). **\[Référence masquée pour évaluation\].**
+
+Auteur. (2023). **\[Référence masquée pour évaluation\].**
+
+Auteur. (2024).**\[Référence masquée pour évaluation\].**
+
+Auteur. (2025a). **\[Référence masquée pour évaluation\].**
+
+Auteur. (2025b). **\[Référence masquée pour évaluation\].**
+
+Auteur. (2025c). **\[Référence masquée pour évaluation\].**
+
+Beauchamp, T. L., & Childress, J. F. (2019). *Principles of biomedical ethics* (8e éd.). Oxford University Press.
+
+Beaudouin, V., & Velkovska, J. (2023). Enquêter Sur L’« éthique de L’ia ». *Réseaux*, *240*(4), pp. 9-27. [*https://doi.org/10.3917/res.240.0009*](https://doi.org/10.3917/res.240.0009).
+
+Bereiter, C., & Scardamalia, M. (1993). *Surpassing ourselves: An inquiry into the nature and implications of expertise*. Open Court.
+
+Bonabeau, E., Dorigo, M., & Theraulaz, G. (1999). **Swarm intelligence: From natural to artificial systems**. Oxford University Press.
+
+Briot, J. P., Hadjeres, G., & Pachet, F. D. (2019). **Deep learning techniques for music generation**. Springer.
+
+Brooks, R. (1991). Intelligence without representation. **Artificial intelligence**, **47**(1-3), pp. 139-159. [*https://doi.org/10.1016/0004-3702(91)90053-M*](https://doi.org/10.1016/0004-3702(91)90053-M)
+
+Caliskan, A., Bryson, J. J., & Narayanan, A. (2017). *Semantics derived automatically from language corpora contain human-like biases*. Science, 356(6334), 183-186.
+
+Clark, A. (2008). **Supersizing the mind: Embodiment, action, and cognitive extension**. Oxford University Press.
+
+Clark, A., & Chalmers, D. (1998). The extended mind. **Analysis**, **58**(1), pp. 7-19. http://www.jstor.org/stable/3328150.
+
+Crawford, K. (2021). *The atlas of AI: Power, politics, and the planetary costs of artificial intelligence*. Yale University Press.
+
+Damasio, A., R. (1995). L'*erreur de Descartes : la raison des émotions*. Paris, Éds. Odile Jacob.
+
+Dautenhahn, K. (2007). Socially intelligent robots: dimensions of human--robot interaction. **Philosophical Transactions of the Royal Society B: Biological Sciences**, *362*(1480), pp. 679--704. [*https://doi.org/10.1098/rstb.2006.2004*](https://doi.org/10.1098/rstb.2006.2004)
+
+Deleuze, G., & Guattari, F. (1972). **Capitalisme et schizophrénie 1 : L’anti-œdipe** (1). Les Éditions de Minuit.
+
+Deleuze, G., & Guattari, F. (1980). *Capitalisme et schizophrénie 2 : Mille plateaux*. Les Éditions de Minuit.
+
+Dignum, V. (2019). **Responsible Artificial Intelligence: How to Develop and Use AI in a Responsible Way**. Springer.
+
+Dreyfus, H. L. (1992). **What computers still can’t do: A critique of artificial reason**. MIT press.
+
+Dunne, A., & Raby, F. (2013). *Speculative Everything: Design, Fiction, and Social Dreaming*. MIT Press.
+
+Ehn, P., Nilsson, E. M., & Topgaard, R. (2014). *Making futures: Marginal notes on innovation, design, and democracy*. MIT Press.
+
+Floridi, L., & Cowls, J. (2019). **A unified framework of five principles for AI in society**. **Harvard Data Science Review**, *1*(1). https://doi.org/10.1162/99608f92.8cd550d1
+
+Foucault, M. (1984). Dits et écrits. Des espaces autres. *Architecture, Mouvement, Continuité*, 5, pp. 46-49.
+
+Frith, C. D., & Frith, U. (2006). The neural basis of mentalizing. *Neuron*, *50*(4), pp. 531-534.
+
+Gero, J. S. (2007). AI EDAM at 20: Artificial intelligence in designing. *AI EDAM*, *21*(1), pp. 17-18. DOI: 10.10170S0890060407070084
+
+Gibson, J. J. (1979). **The ecological approach to visual perception**. Mifflin and Company.
+
+Guattari, F. (1989). **Les trois écologies**. Éditions Galilée.
+
+Haraway, D. (1988). Situated knowledges: The science question in feminism and the privilege of partial perspective. *Feminist Studies*, 14(3), 575-599.
+
+Hollan, J., Hutchins, E., & Kirsh, D. (2000). Distributed cognition: Toward a new foundation for human-computer interaction research. **ACM Transactions on Computer-Human Interaction (TOCHI)**, **7**(2), pp. 174-196. DOI:10.1145/353485.353487
+
+Hollands, R. G. (2008). Will the real smart city please stand up? Intelligent, progressive or entrepreneurial?. **City, 12**(3), pp. 303-320. DOI:10.1145/353485.353487
+
+Hutchins, E. (1995). **Cognition in the wild**. The MIT Press.
+
+Ingold, T. (2017). **Faire. Anthropologie, archéologie, art et architecture**. Éditions Dehors.
+
+Interaction Design Foundation - IxDF. (2023). *What is Human-AI Interaction (HAX)?*. Interaction Design Foundation - IxDF. Consulté le 04 septembre 2025 [*https://www.interaction-design.org/literature/topics/human-ai-interaction*](https://www.interaction-design.org/literature/topics/human-ai-interaction)
+
+Karmiloff-Smith, A. (1994). Beyond Modularity: A Developmental Perspective on Cognitive Science. *International Journal of Language & Communication Disorders*. [*https://doi.org/10.3109/13682829409041485*](https://doi.org/10.3109/13682829409041485)
+
+Lefebvre, H. (1974). La production de l’espace. **L’Homme et la société**, **31**(1), pp. 15-32. [*https://www.persee.fr/doc/homso_0018-4306_1974_num_31_1_1855*](https://www.persee.fr/doc/homso_0018-4306_1974_num_31_1_1855)
+
+Lieto, A. (2021). *Cognitive design for artificial minds*. Routledge.
+
+Malabou, C. (2005). **La plasticité au soir de l’écriture**. Léo Scheer.
+
+Margulis, L. (1998). *Symbiotic Planet: A New Look At Evolution*. New York: Basic Books.
+
+Maslow, A. H. (1971). *The farther reaches of human nature*. Arkana/Penguin Books.
+
+Maturana, H. R., & Varela, F. J. (1994). *L’arbre de la connaissance : Les bases biologiques de la compréhension humaine*. Trad. J.-P. Baquiast. Addison-Wesley.
+
+McCarthy, J., Minsky, M. L., Rochester, N., & Shannon, C. E. (2006). A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, August 31, 1955. *AI Magazine*, *27*(4), 12. https://doi.org/10.1609/aimag.v27i4.1904
+
+Militello, L. G., Gentner, F. C., Swindler, S. D. & Beisner, G. I. (2006). \"Conation: Its Historical Roots and Implications for Future Research,\" *International Symposium on Collaborative Technologies and Systems (CTS’06)*, Las Vegas, NV, USA, pp. 240-247. DOI: 10.1109/CTS.2006.31
+
+Mittelstadt, B. D., Allo, P., Taddeo, M., Wachter, S., & Floridi, L. (2016). The ethics of algorithms: Mapping the debate. **Big Data & Society**, **3**(2), DOI: 2053951716679679.
+
+Mongan, C. & Price, S. (2022). *Responsible AI by design: Building a framework of trust.* The Enterprisers Project. Consulté le 12 avril 2025, depuis https://*enterprisersproject.com/article/2022/12/responsible-ai-design-building-framework-trust*
+
+Mori, M. (1970). The uncanny valley. **Energy**, **7**(4), pp. 33-35. [*https://www.almendron.com/tribuna/wp-content/uploads/2018/01/morunc.pdf*](https://www.almendron.com/tribuna/wp-content/uploads/2018/01/morunc.pdf)
+
+Morin, E. (2014 \[1990\]). **Introduction à la pensée complexe**. Coll. Points, Seuil.
+
+Mucchielli, A. (2021). *L’identité en sciences humaines.* Dans : Alex Mucchielli éd., L’identité. Presses Universitaires de France, pp. 3-36.
+
+Netflix. (2018--2021). *Better than us* \[Série télévisée\]. Yellow, Black and White; Sputnik Vostok Production.
+
+Newell, A., & Simon, H. A. (1972). **Human Problem Solving**. Englewood Cliffs: Prentice-Hall.
+
+Newell, A., & Simon, H. A. (1976). Computer science as empirical inquiry: Symbols and search. **Communications of the ACM**, **19**(3), pp. 113-126. https://dl.acm.org/doi/10.1145/360018.360022
+
+Noë, A. (2005). **Action in perception**. MIT press.
+
+Nonaka, I., & Takeuchi, H. (1995). *The knowledge-creating company: How Japanese companies create the dynamics of innovation*. Oxford University Press.
+
+Pasquinelli, M., Joler, V. (2021). Le Nooscope manifesté : l’IA comme instrument d’extractivisme des connaissances. *AI & Soc *36, 1263--1280. [*https://doi.org/10.1007/s00146-020-01097-6*](https://doi.org/10.1007/s00146-020-01097-6)
+
+Piaget, J. (1954). *The construction of reality in the child*. Basic Books. [*https://doi.org/10.1037/11168-000*](https://doi.org/10.1037/11168-000)
+
+Pfeifer, R., Iida, F., & Bongard, J. (2005). New robotics: design principles for intelligent systems. **Artificial Life**, *11*(1-2), pp. 99--120. DOI:10.1162/1064546053279017
+
+Premack, D., & Woodruff, G. (1978). Does the chimpanzee have a theory of mind. *Behavioral and brain sciences*, *1*(4), pp. 515-526.
+
+Rabinowitz, N., Perbet, F., Song, F., Zhang, C., Eslami, S. A., & Botvinick, M. (2018, July). Machine theory of mind. In *International conference on machine learning* (pp. 4218-4227). PMLR. [https://proceedings.mlr.press/v80/rabinowitz18a.htm*l*](https://proceedings.mlr.press/v80/rabinowitz18a.html)
+
+Rizzolatti, G., & Craighero, L. (2004). The mirror-neuron system. *Annual Review of Neuroscience*, 27, pp. 169--192. DOI: 10.1146/annurev.neuro.27.070203.144230
+
+Rogers, C. R. (1966). *Le développement de la personne*. Dunod.
+
+Russell, S. J., & Norvig, P. (2021). **Artificial intelligence: A modern approach** (4th ed.). Pearson.
+
+Sanders, E. B. N., & Stappers, P. J. (2014). Probes, toolkits and prototypes: three approaches to making in codesigning. *CoDesign*, *10*(1), 5--14. https://doi.org/10.1080/15710882.2014.888183
+
+SAP. (2024). *What is responsible AI?* SAP. Consulté le 12 avril 2025, depuis [*https://www.sap.com/resources/what-is-responsible-ai*](https://www.sap.com/resources/what-is-responsible-ai)
+
+Sharkey, A. and Sharkey, N. (2012) Granny and the Robots: Ethical Issues in Robot Care for the Elderly. *Ethics and Information Technology*, *14*, 27-40. [*https://doi.org/10.1007/s10676-010-9234-6*](https://doi.org/10.1007/s10676-010-9234-6)
+
+Siemens, G. (2005). Connectivism: A learning theory for the digital age. **International Journal of Instructional Technology and Distance Learning**, **2**(1), pp. 3-10.
+
+Simon, H. A. (1996). **The sciences of the artificial** (3rd ed.). MIT Press.
+
+Smith, B. C. (2019). *The Promise of Artificial Intelligence*. MIT Press.
+
+Suchman, L. (2007). **Human-machine reconfigurations: Plans and situated actions** (2nd ed.). Cambridge University Press.
+
+Turing, A. M. (1950). Computing machinery and intelligence. **Mind**, **59**(236), pp. 433-460.
+
+UNESCO. (2021). **Recommandation de l’UNESCO sur l’éthique de l’intelligence artificielle**. Paris : UNESCO.
+
+Vallor, S. (2016). *Technology and the Virtues*. Oxford University Press.
+
+Varela, F. J., Thompson, E., & Rosch, E. (1993). **L’Inscription corporelle de l’esprit. Sciences cognitives et expérience humaine**. Seuil.
+
+Vidal, J. J. (1973). Toward direct brain-computer communication. **Annual review of biophysics and bioengineering**, **2**(1), pp. 157--180. https://doi.org/10.1146/annurev.bb.02.060173.001105
+
+de Visser, E. J., Pak, R., & Shaw, T. H. (2018). From 'automation' to 'autonomy': The importance of trust repair in human--machine interaction. *Ergonomics*, 61(10), 1409--1427. [*https://doi.org/10.1080/00140139.2018.1457725*](https://psycnet.apa.org/doi/10.1080/00140139.2018.1457725)
+
+Westphal, B. (2007). La transgressivité. *La Géocritique. Réel, fiction, espace*. Coll. Paradoxe, Éditions de Minuit, pp. 65-125.
+
+Wiener, N. (1948). **Cybernetics, or Control and Communication in the Animal and the Machine**. The M.I.T. Press.
+
+Winner, L. (1980). Do Artifacts Have Politics? *Daedalus,* 109(1), pp. 121-136.
+
+Yin, M. (2024). *CS59200 Human-AI Interaction*. Purdue university. Consulté le 12 avril 2025, depuis https://www.cs.purdue.edu/academic-programs/courses/VT%20course%20syllabi/Spring%202024/CS%2059200_Yin_Human%20AI.pdf
+
+[^02-1]: Représentation schématique, articulant concepts théoriques (cognition située, énaction, hybridation, etc.), dynamiques sociales et esthétiques (langages, usages, interactions...), et tensions productives qui modulent les formes d’intelligence distribuée.
+
+[^02-2]: Cela questionne le développement du contenu des IA, en témoigne ChatGPT le 22/07/2025 : « je peux propager une erreur bien formulée si elle est statistiquement dominante dans les sources, même si elle est fausse. C’est pourquoi la pensée critique humaine, la demande de nuance et la vigilance contextuelle restent essentielles. » Le fait que Chat GPT ne dispose ni de mémoire située (ancrée dans un contexte vécu ou stable) ni de mémoire incarnée (reliée à un corps, à des perceptions sensorielles ou à une expérience vécue) explique en grande partie ses limites épistémiques, notamment dans la compréhension du vrai, du fiable, ou du vécu. Et ChatGPT ajoute : « Le fait de ne pas avoir de mémoire située et incarnée limite profondément ma capacité à juger de la véracité, de la pertinence, ou même de la justesse éthique de ce que je dis. Je suis un système puissant de simulation du langage, mais je ne suis pas un sujet ancré dans le monde. Pour illustrer, si vous me demandiez : \"Dois-je pardonner à un ami qui m’a trahi ?\" je pourrais analyser des millions de textes sur le pardon, mais je ne ressentirais ni la douleur de la trahison, ni la complexité des liens d’amitié. Ma réponse serait logiquement construite, mais dépourvue de la sagesse émotionnelle qui guide une décision humaine. »
+
+[^02-3]: La conation réfère au domaine de l’impulsion vers l’action, de la volonté, de la motivation comportementale. C’est une notion développée dans la psychologie de l’action (Allport, 1961 ; Atkinson, 1964).
+
+[^02-4]: Représentation figurative, pensée comme espace dynamique d’intelligence incarnée, distribuée et relationnelle, où l’apprentissage se développe au fil d’interactions contingentes.
+
+[^02-5]: Ces cinq principes prolongent le cadre fondateur de l’éthique biomédicale proposé par Beauchamp et Childress (2019). Floridi et Cowls (2019) reprennent ce socle, en y ajoutant un cinquième principe propre au contexte des systèmes d’IA : l’explicabilité, qui vise à garantir la transparence et l’interprétabilité des décisions algorithmiques.
+
+[^02-6]: A noter l’utilisation par l’IA de la 1ère personne du pluriel « nos, nous » !

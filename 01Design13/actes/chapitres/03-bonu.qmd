@@ -1,0 +1,151 @@
+# Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne
+
+::: {.auteurs}
+Bruno BONU
+:::
+
+::: {.resume}
+**Résumé.** Le message de réception de l’appel d’urgence au SAMU est un objet interactionnel et organisationnel qui délègue le premier accueil du service à la technologie. Ainsi commence le processus de réception, évaluation et traitement de l’urgence médicale. Ce moment souvent négligé dans les recherches sur l’interaction, prend néanmoins une place importante dans la séquence d’ouverture de l’appel d’urgence. Nous l’examinons à partir de corpus enregistrés lors d’appels au SAMU de Saint-Étienne, dans le cadre d’une collaboration pluri annuelle avec les responsables et les équipes de ce service.
+
+L’annonce joue un rôle (entre autres) dans la constitution d’une « zone d’attente » des appels entrants, dans une double orientation temporelle du message, rétrospective et prospective. Cette communication veut examiner le déploiement, ainsi que l’établissement de cette entité structurante que notre proposition veut contribuer à définir. La perception de l’attente est asymétrique. Les appelants savent bien qu’ils sont dans une attente positionnelle et que des efforts sont annoncés pour prendre leur appel, mais ils ne connaissent à aucun moment leur position en relation aux autres appelants, sauf lors de la manifestation de la réception à l’autre bout de la ligne, par le primo-répondeur, l’Assistant de Régulation Médicale (ARM). En revanche, pour les opérateurs et praticiens l’annonce constitue la « file d’attente » comme une « entité organisationnelle concrète » (Goodwin & Goodwin 1997) ancrée matériellement (Hutchins 2005) dans l’activité professionnelle et dans l’environnement spatial du Centre 15, par le biais d’écrans dans la salle. De ce fait, la file produit des effets sur l’enquête téléphonique clinique du Médecin Régulateur (MR). Par ailleurs, l’annonce suit les transformations organisationnelles du SAMU, il s’adapte notamment à l’arrivée du Service d’Accès au Soin (SAS) destiné à prioriser les urgences vitales et à répondre aux autres demandes sanitaires.
+:::
+
+::: {.motscles}
+**Mots-clés.** SAMU, Interaction, Objets Sonores, Organisation, Écologie de l’action
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+## Introduction {.unnumbered}
+
+Cette recherche porte sur les toutes premières secondes du contact que l’appelant établi avec le Service d’Aide Médicale Urgente (SAMU). Ainsi commence le processus de réception, évaluation et traitement de l’urgence médicale. Ce moment parfois négligé dans les recherches sur l’interaction, prend néanmoins une place importante dans la séquence d’ouverture de l’appel d’urgence[^03-1]. Nous l’examinons à partir de corpus enregistrés lors d’appels au SAMU de Saint-Étienne, dans le cadre d’une collaboration pluri annuelle avec les responsables et les équipes de ce service[^03-2]. Dans nos entretiens avec les régulateurs et les assistants, nous avions déjà perçu une orientation de l’ensemble des agents vers une « file d’attente » constituée par l’arrivée des appels d’urgence. Elle est bien confirmée dans leurs pratiques professionnelles. Dans le cours de notre travail nous avons observé que praticiens et appelants n’ont pas la même possibilité de percevoir la dimension « matérielle » de cette file d’attente. En fait, les professionnels ont une série d’artefacts (*infra*) qui leur permettent d’objectiver les appels entrants. En revanche, du fait que l’appelant dispose d’une vision beaucoup plus limitée des professionnels des frontières de l’attente à laquelle il est soumis, il nous semble opportun de mettre en évidence cette asymétrie, sous l’expression de « zone d’attente » pour les appelants.
+
+Cette recherche se focalise sur « l’intelligence pratique » qui est cruciale dans le déploiement compétent des artefacts dans les circonstances de leurs usages. C’est donc une analyse détaillée et située des activités humaines « en-train-de-se-faire », dans le déroulement temporel de l’action qui permet de saisir les différentes intelligences (Gardner 1983 et 1993) à l'œuvre dans les environnements complexes de travail. Après avoir évoqué la méthodologie mobilisée et l’histoire pluridécennale des recherches sur les appels d’urgence, nous procéderons à la fois à l’analyse de l’annonce (enregistrée avant l’arrivée du Service d’Accès aux Soins, SAS) et son inscription dans l’écologie de la salle d’écoute du SAMU. Nous allons conclure en rappelant certains de nos résultats analytiques, ainsi que les perspectives de recherche et d’innovation que ce travail ouvre sur cet objet de « design sonore organisationnel ».
+
+## Méthodologie {.unnumbered}
+
+On sait depuis la thèse d’Emanuel Schegloff (1968), que la première paire d’actions conversationnelles dans une interaction téléphonique est formée par le couplage de la sonnerie avec la réception de la part de l’appelé, matérialisé souvent par le *âllo, *ou ses correspondants culturels. Cette observation inaugure une tradition de recherche qui prend en compte les enregistrements (avec la transcription détaillée) comme données de l’Analyse de Conversation (AC) d’inspiration Ethnométhodologique (EM). Les conversations téléphoniques jouent un rôle fondateur (Sacks 1972) dans l’établissement de la discipline (Sacks, Schegloff & Jefferson 1974) et continuent à être étudiées dans le développement de l’AC, notamment en ce qui concerne les appels d’urgence (Kevoe-Feldman, 2019).
+
+Certains critères régissent le choix de l’interaction téléphonique comme premier et principal terrain d’observation, puisque seul l’espace sonore est partagé entre l’appelant et son interlocuteur. Dans la téléphonie « classique », sans visiophonie, les participants ne partagent donc pas d’éléments visuels. Le son enregistré dans cet espace (le verbal avec le vocal) assure ainsi au chercheur une accessibilité potentiellement infinie. Néanmoins, il faut attendre les année 80 du siècle dernier pour que Robert Hopper (1992) s’intéresse aussi à la relation entretenue par l’usage interactionnel du dispositif et la technologie. Les appels étaient traités, avant cet auteur, comme un environnement « quasi expérimental » dans l’étude de l’interaction, puisqu’ils ne comportaient pas la dimension visuelle étudiée par la suite, sous l’angle de la multimodalité.
+
+L’attention pour les appels, justement motivée par la complexité de l’organisation de l’interaction ne doit pas faire oublier que la réception se produit dans une écologie humaine, matérielle et technologique (Whalen, & Vinkhuyzen, 2000). Or, le message jette un pont entre la « verticalité » de la représentation que nous adoptons, du déroulement temporel de l’interaction (graphiquement représentée du haut en bas et de gauche à droite, *via* la transcription des appels, voir *Figure 1*) d’une part ; et une double « horizontalité », de l’autre. Elle est tridimensionnelle, à la fois sonore et visuelle, dans l’espace de la salle d’écoute du SAMU. Elle est aussi « transversale » puisque le but du SAMU est d’apporter dans les meilleurs délais, la réponse médicale adaptée (conseil, hospitalisation, médecin de garde....).
+
+Pour cela l’orientation analytique de l’étude de l’interaction doit être mise en relation avec les *Work Place Studies* (*WPS,* Heath, & Luff, 2000) qui proposent une approche empirique du travail situé, en s’appuyant sur des ethnographies et des enregistrements de situations professionnelles. Ces études s’intéressent aux pratiques de communication et de coordination telles qu’elles se manifestent dans des environnements organisationnels complexes, comme les plateaux du SAMU, notamment en ce qui concerne l’examen des processus de modification, d’adaptation et d’élargissement de l’action humaine et des organisations au moyen des différentes formes de technologie. De ce fait, nous nous inscrivons dans cette approche *WPS* : « Le focus analytique délaisse la signification, la représentation et la construction sociale des instruments et des artefacts et se tourne vers l’accomplissement pratique des activités sur les lieux de travail et vers la manière dans laquelle les participants eux-mêmes constituent le sens ou l’intelligibilité des instruments et des technologies dans et par leur comportement et l’interaction... c’est une conception radicale de l’action située qui place le caractère émergent et réflexif de l’action pratique au premier plan de l’agenda analytique. » (Heath, Knoblauch & Luff 2000 : 308).
+
+## Analyse {.unnumbered}
+
+L’annonce est un objet interactionnel et organisationnel délégué à la technologie qui participe à la configuration de l’activité de réception, d’évaluation et de traitement de l’urgence médicale, dans l’écologie du centre d’écoute. Elle joue un rôle (entre autres) dans la constitution de différentes formes d’attentes, notamment temporelles. Elles sont asymétriques pour les participants, dans la double orientation temporelle du message. En fait, notre travail sur l’annonce enregistrée s’inscrit dans la longue lignée des recherches qui ont dialogué critiquement avec les orientations de l'*Human Computer Interaction* (HCI), du *Computer-Supported Cooperative Work* & *Social Computing* (CSCW), ou celles de l’Intelligence Artificielle (IA) : « Ces travaux représentent des bases pour l’examen de comment les artefacts caractérisent dans l’éventail qui part des instruments apparemment quotidiens comme le papier et le stylo, jusqu’à des systèmes hautement complexes, la production et la coordination des actions et activités sociales. Dans certains cas, elles sont utilisées pour aider la conception et le développement des nouvelles technologies et pour savoir comment des systèmes innovants doivent être déployés et exploités. » (Heath, Knoblauch & Luff 2000 : 306). Voici un exemple d’annonce :
+
+![Figure1 : Annonce au SAMU de Saint-Etienne enregistré en 2018 (avant le SAS, commencé en 2021)](images/03-bonu/Pictures/1000000100000567000002F0342FB3B1.png){width="100%" fig-align="center"}
+
+La « zone d’attente »
+
+La première partie de l’annonce au SAMU est rétrospective (jusqu’à la l.3). Le message traite de manière temporaire l’action que l’appelant accompli. Il constitue la paire avec l’interpellation constitué par la sonnerie (Schegloff 1988) : « An:{sonnerie +sigle} » (l.1). La prise en compte de l’appel par le serveur informatique constitue une pré-réponse organisationnelle. Les séquences d’ouverture téléphonique sont produites par les participants avec une orientation vers le principe de continuité. Il s’agit bien de Paires Adjacentes, des unités de deux tours, liés par une relation forte, en principe autonomes. Ils établissent ainsi un principe cognitif de base qui permet de produire et de reconnaître ces tours comme « appariés » et interdépendants. Dans l’échange téléphonique néanmoins, elles projettent obligatoirement une ou plusieurs autres séquences. De plus, c’est un élément appartenant à notre culture technologique qui nous signale que nous entrons dans une « zone d’attente » (souvent accompagnée de musique) avant de recevoir une réponse à une demande à une organisation, pour obtenir une information, un service ou un bien.
+
+Toujours sur la première ligne commence l’élément qui confirme (ou infirme) que le numéro composé est celui recherché et non pas celui d’un autre service d’appels d’urgence, comme la police ou les pompiers. Occasion est donnée à l’appelant de continuer ou de renoncer à l’appel, autrement dit, rester ou sortir de la zone d’attente. L’identification du service s’opère avec deux dénominations courantes, mais différentes (SAMU et Centre 15, l.2). De plus, le message localise géographiquement le service (l.3). Le segment suivant « (-) ne quittez pas » (toujours l.3) représente un outil de maintien de l’attention. Il a comme effet de consolider la perception de la part de l’appelant de l’existence d’une zone d’attente, certes non physique, mais « technologique », perçue, mais non tangible pour l’appelant. Dans une file d’attente en coprésence le participant a la possibilité de contrôler visuellement l’étendue de la file et faire des hypothèses sur le moment où il aura accès à l’information, au service ou au bien espéré, ou d’y renoncer, s’il estime le temps trop long. L’attente téléphonique au SAMU ne fait pas l’objet de cette évaluation de la part de l’appelant[^03-3]. Cela justifie pour nous l’usage analytique de l’expression « zone d’attente ». Nous verrons par la suite qu’elle est bien concrète pour le travail du Centre 15, les opérateurs la perçoivent en fait comme une vraie « file d’attente » marquant ainsi le flux (souvent continu) des appels.
+
+La seconde partie de la séquence (à partir de la l.4) projette en revanche le traitement prospectif de l’appel par un primo-décrocheur « un permanencier va prendre en charge votre appel (-) » qui n’est pas un médecin (permanencier, ou aujourd’hui plutôt Assistant de Régulation Médicale, ARM), ce qui devrait signifier pour la réception de l’appelant, que le répondeur ne sera, au moins pas tout de suite, un médecin. Cet énoncé préfigure néanmoins la sortie positive possible de la zone d’attente.
+
+![Figure 2 L’un des anciens écrans de la salle au SAMU 42](images/03-bonu/Pictures/1000000100000178000000C8EB1B4C5C.png){width="9.948cm" fig-align="center"}
+
+ Dans les l. de 5 à 6 « cette conversation sera enregistrée » est un énoncé que rend du point de vue du droit de l’appelant l’émission du message potentiellement obligatoire. Il doit être informé que les appels sont systématiquement enregistrés. C’est une des tâches qui sont déléguées à la machine. En fait, les SAMU sont aussi des gigantesques fabriques et dépôts d’enregistrements (les appels) et d’inscriptions (les dossiers médicaux, les comptes rendus d’intervention, etc.). Dans certains cas, ces enregistrements avec les autres formes d’inscription, peuvent être utilisés afin d’établir une preuve médico-légale, notamment pour la police, sur réquisition judiciaire.
+
+![Figure 3 Une des formes d’inscription au SAMU, l’enregistrement des appels](images/03-bonu/Pictures/1000000100000298000000560495D168.png){width="100%" fig-align="center"}
+
+En l. 7 la musique jazz apaisante (avec le sigle) marque socialement la zone d’attente et la rend typique, contribue au façonnement de l’espace de travail, pour les professionnels[^03-4] et participe à la production d’une écologie sonore dans un espace en 3D, comme dans l’image suivante[^03-5].
+
+![Figure 4 La Salle d’écoute du SAMU est un espace en 3D (Image de Louise Robert)](images/03-bonu/Pictures/100000010000026C000001388629DFE2.png){width="100%" fig-align="center"}
+
+Les lignes de 7 à 9 matérialisent l’attente potentielle avec une quantification générique de cette dernière pour les appelants : « veuillez patienter quelques instants ». En fait, ces derniers ont bien la perception qu’ils sont dans une zone intermédiaire. Des efforts sont annoncés pour écourter leur attente, avec une implication actionnelle et organisationnelle plus marquée qu’auparavant. Néanmoins, les appelants ne connaissent en aucun moment leur position, ni en relation au service demandé, ni en correspondance aux autres requérants présents dans la « zone » (non perceptibles pour l’appelant, *supra*). Cela se clarifie seulement lors de la prise en compte de leur appel (l. 10, ARM : « oui ::samu »).
+
+![Figure 5 Une ARM devant son environnement de travail](images/03-bonu/Pictures/100000010000018C000000DBAA4AFB59.png){width="10.478cm" fig-align="center"}
+
+Cette action indiquerait une potentielle « première position » pour l’appelant (qui pourrait signifier pour lui la sortie de la zone d’attente) ce qui sera confirmé (ou infirmé) par la suite de l’échange, puisque au moins un autre interlocuteur sera éventuellement sollicité, lors de l’enquête clinique téléphonique, soit le MR dans le cas d’urgences vitales, soit la Permanence De Soins (PDS) pour la médecine de ville.
+
+La « file d’attente »
+
+En revanche, pour les opérateurs et praticiens l’appariement entre la sonnerie et l’annonce contribue à constituer la file d’attente comme une « entité organisationnelle pertinente » (Goodwin & Goodwin 1997 : 132 et suiv.) ancrée cognitivement et matériellement (Hutchins 2005) dans l’activité professionnelle et dans l’environnement spatial du Centre 15. En fait l’annonce relie l’appel singulier à des schémas organisationnels plus larges, comme le fonctionnement du SAMU (Latour 1986). Cette matérialisation apparaît clairement sur les écrans disponibles dans la salle d’écoute. Sont affichées les différentes chronologies de réponse. De plus est proposée une quantification de certains aspects du service. En fait, l’écran montre différentes formes de mathématisation du flux continu de la « file d’attente » temporalisée et perçue par le personnel sanitaire, ainsi que celle plus générique de l’activité du Centre 15, dans ses différentes temporalités[^03-6]. Ces dernières sont organisées suivant deux formes principales concernant des périodes temporelles glissantes, partant donc du moment actuel de la vision de l’écran : les douze dernières heures (Image 6, les deux encadrés à gauche et au centre de l’écran), une forme intermédiaire (le tableau au centre droite) et la dernière heure (les deux bandeaux dans la partie haute)**.**
+
+### Les deux temporalités de l’écran {.unnumbered}
+
+![Figure 6 :  Différents aspects des appels affichés sur l’un des six écrans partagés](images/03-bonu/Pictures/1000000100000569000002E14B501F39.png){width="100%" fig-align="center"}
+
+Goodwin (2013) analyse à la fois la matérialité de l’espace signifiant pour les participants (dans le jeu de la marelle (2000), ou chez les archéologues (2010) avec des champs sémiotiques hétérogènes, mais fondamentaux dans la production et la compréhension de l’action et de l’interaction. Les champs sémiotiques peuvent ainsi être multiples et pertinents en même temps pour l’action en cours, dans les jeux d’enfants : « ... dans la structure sémiotique fournie par une grille de marelle, les seules actions pertinentes sont celles qui s’inscrivent dans un medium qui permet à des corps, réels, pesants, de sauter dans ses cases. Chacune des contextures de ces formes sémiotiques particulières (structure lexicale, prosodie, agencement des corps) organisées dans un medium spécifique peut être appelé un champ sémiotique, et l’ensemble des champs sémiotiques auxquels les participants ont visiblement recours pour élaborer leur action du moment peut être appelé une configuration contextuelle. Cette hétérogénéité productive, cette capacité à élaborer l’action par l’usage simultané de différents types de matériaux, est au cœur de l’action humaine ». Cela est vrai non seulement pour l’espace quadrillé d’un jeu d’enfants, mais aussi pour la chronologie « socialisée » des activités humaines et technologiques de réception d’appels (*infra*).
+
+En fait, la partie de l’écran concernant les douze dernières heures glissantes jettent la lumière sur celle que nous avons appelé la zone d’attente. Les abandons pointent justement les raccrochages qui surviennent avant la prise en charge par l’ARM.
+
+![](images/03-bonu/Pictures/10000001000004660000020D135E1812.png){width="100%" fig-align="center"}
+
+En revanche, l’évolution du nombre d’appels croise les deux périodes (les douze heures et l’heure) dans la quantification générale de l’ensemble du « flux » de tous les appels entrants. Un lien est ainsi établi entre les deux modalités de segmentation du temps et dans la perspective d’une quantification multidimensionnelle.
+
+![](images/03-bonu/Pictures/10000001000003F900000386F7159B31.png){width="100%" fig-align="center"}
+
+Les deux intervalles n’ont pas la même relation avec l’activité pratique du traitement de l’urgence médicale. Celle concernant « la dernière heure » est plus proche de la réception « en-train-de-se-faire » : « Situer un événement par une formulation temporelle revient à établir une relation intelligible entre la formulation et l’événement ; prévoir un intervalle de quatre ans revient à établir une relation intelligible entre cet intervalle et le temps ; ordonner méthodiquement les parties d’un récit revient à les présenter comme intelligiblement liées ; situer une rencontre avec quelqu’un ou une prise de poids lors d’un jour férié revient à présenter l’événement et le jour férié comme liés. » (Button 1990 : 179). En fait les deux bandeaux objectivent les activités des ARM, dans la dernière heure (appels reçus, temps d’attente, nombre et temps de traitement des dossiers médicaux).
+
+![](images/03-bonu/Pictures/1000000100000569000001B8DDEDA74C.png){width="100%" fig-align="center"}
+
+![](images/03-bonu/Pictures/1000000100000569000001E8F711B347.png){width="100%" fig-align="center"}
+
+Le déroulement des actions met en place des événements, des actions et des catégories : « Une méthode pour établir cette relation entre les actions et, par conséquent, pour assurer l’intelligibilité des actions est l’orientation temporelle ; une orientation temporelle peut servir à structurer et organiser les activités. Mais pas seulement dans le sens d’une sorte de temps d’horloge ; mais plutôt un temps situé et localement construit entre les parties pour l’occasion. C’est le temps des membres. Il s’agit d’une orientation vers un calendrier d’événements, invoqué et pertinent localement pour les parties, et construit pour l’occasion. Il peut s’agir d’échanger sur une relation entre les parties ou de s’orienter vers ce qui a été décrit ici comme le « temps fort », mais le temps des membres est une méthode disponible pour organiser la relation intelligible entre les actions. Et, puisque l’organisation de l’intelligibilité des relations entre les actions contribue en partie à la vie sociale, s’orienter vers le temps des membres est une méthode qui peut être utilisée pour constituer la compréhension même d’un monde social. » (Button 1990 : 179).
+
+## Conclusions et perspectives {.unnumbered}
+
+Ce travail s’inscrit à la fois dans l’orientation de la Sociologie de la connaissance scientifique (Lynch & Woolgar 1988) et dans celle des *WPS* (Heath, Knoblauch & Luff 2000 : 310). Les deux orientations contribuent à « La reconfiguration de la relation ou de la distinction entre le social et le technique...\[à\] 'regarder dans la boîte noire de la technologie' et montrer de manière appropriée comment les individus et même des groupes spécifiques, distribuent, défient, excluent et rendent cohérent le sens et la signification des objets et des artefacts » (Heath, Knoblauch & Luff 2000 : 305).
+
+Nous avons contribué à préciser la source d’une asymétrie attribuée à juste titre, à l’état émotionnel de l’appelant. Ce dernier est confronté souvent à un épisode dramatique en première personne ou pour un proche. Cet aspect émotionnel peut être amplifié par l’attente, puisque l’appelant n’a aucune anticipation sur sa sortie de la « zone d’attente », car aucun signal lui est fourni.
+
+Nous avons ainsi étudié la « ...'forme organisationnelle hybride' » (Heath, Knoblauch & Luff 2000 : 303) du message sonore et de ses implications dans l’espace de travail. Le principe cognitif de « premier arrivé, premier servi » est mobilisable à tout moment par le personnel, puisqu’il fait partie du « substrat » potentiel (Goodwin 2013) mobilisable dans les actions de régulation, comme l’enquête téléphonique clinique, inscrit dans la matérialité des écrans qui rend objectives les différentes temporalités de l’activité de l’urgence, dans le flux des appels.
+
+![Figure 7 Hutchins (2005) montre la matérialisation](images/03-bonu/Pictures/100000010000024500000182C7EFC9D5.png){width="100%" fig-align="center"}
+
+ *du principe de la \"file d’attente\" comme d’un \"blended space\"*
+
+Le message suit à la fois l’innovation technologique et le changement organisationnel. Il est ainsi destiné à s’adapter aux transformations inhérentes à l’arrivée du Service d’Accès aux Soins. Ainsi, il est nécessaire de continuer à examiner aussi bien les interactions, dans la prise en compte de l’attente, dans l’enquête téléphonique clinique que ces artefacts « destinés à fournir des informations pour les actions à venir en dirigeant l’attention vers le social, l’interactionnel et le contingent. » (Heath, Knoblauch & Luff 2000 : 303).
+## Bibliographie {.unnumbered .bibliographie}
+Button, G. (1990). On member’s time. *Réseaux. Communication-Technologie-Société*, *8*(1), 161-182.
+
+Gardner, H. (2015). The theory of multiple intelligences 1. In *Handbook of Educational Ideas and Practices (Routledge Revivals)* (pp. 930-938). Routledge.
+
+Gardner, H. (1993). *Multiple intelligences: The theory in practice*. Basic Books/Hachette Book Group.
+
+Goodwin, C. (2013). The co-operative, transformative organization of human action and knowledge. *Journal of pragmatics*, *46*(1), 8-23.
+
+Goodwin, C. (2010). Multimodality in human interaction. *Calidoscópio*, *8*(2), 85-98.
+
+Goodwin, C. (2009). Professional Vision. *Linguistic Anthropology: A Reader*, 452-478.
+
+Goodwin, C. (2000). Action and embodiment within situated human interaction. *Journal of pragmatics*, *32*(10), 1489-1522.
+
+Heath, C., & Luff, P. (2000). *Technology in action*. Cambridge University Press.
+
+Heath, Knoblauch & Luff (2000) Technology and social interaction : the emergence of 'workplace studies', British Journal of Sociology, Vol n° 51, issue n° 2, 299 -- 320.
+
+Kevoe-Feldman, H. (2019). Inside the emergency service call-center: Reviewing thirty years of language and social interaction research. *Research on language and social interaction*, *52*(3), 227-240.
+
+Latour, B. (1986). Visualization and cognition: Thinking with eyes and hands. *Knowledge and society: Studies in the sociology of culture past and present*, *6*(1), 1-40.
+
+Licoppe, C. (2010), [*\"What does answering the phone mean?: a sociology of the phone ring and musical ringtones\"*](https://journals.sagepub.com/doi/10.1177/1749975510378193), *Cultural Sociology*, vol. 5, no. 3, pp. 367--384. [*\[bibtex\]*](https://emcawiki.net/bibtex/browser.php?key=Licoppe2010b&bib=emca.bib) [*\[edit\]*](https://emcawiki.net/index.php?title=Licoppe2010b&action=formedit) [*\[pdf\]*](https://journals.sagepub.com/doi/10.1177/1749975510378193) [*\[doi\]*](http://dx.doi.org/10.1177/1749975510378193)
+
+Lynch, M. (1988). The externalized retina: Selection and mathematization in the visual documentation of objects in the life sciences. *Human studies*, 201-234.
+
+Lynch, M., & Woolgar, S. (1988). Introduction: Sociological orientations to representational practice in science. *Human studies*, 99-116.
+
+Whalen, J. Vinkhuyzen, E.(2000), [*\"Expert systems in (inter)action: diagnosing document machine problems over the telephone\"*](https://www.cambridge.org/nl/academic/subjects/sociology/organisational-sociology/workplace-studies-recovering-work-practice-and-informing-system-design?format=PB), *In Workplace Studies: Recovering Work Practice and Informing Systems Design (Paul Luff, Jon Hindmarsh, Christian Heath, eds.)*, Cambridge, Cambridge University Press, pp. 92--140. [*\[bibtex\]*](https://emcawiki.net/bibtex/browser.php?key=Whalen-Vinkhuyzen2000&bib=emca.bib) [*\[edit\]*](https://emcawiki.net/index.php?title=Whalen-Vinkhuyzen2000&action=formedit) [*\[pdf\]*](https://www.cambridge.org/nl/academic/subjects/sociology/organisational-sociology/workplace-studies-recovering-work-practice-and-informing-system-design?format=PB)
+
+[^03-1]: Une exception remarquable est constatée dans la thèse soutenue par Louis Robert (2022 : 517 et suiv.). Elle préconise une série d’adaptations qu’on pourrait envisager pour le message sonore dans le cadre du Service d’Accès aux Soins (SAS), à l’époque de la thèse, à ses débuts.
+
+[^03-2]: Ces recherches ont été rendues possibles par la collaboration active des Docteurs François Giraud et Nicolas Desseignes, responsables successifs du SAMU de Saint-Étienne. Ce dernier a en outre fourni les ressources iconographiques analysées ici.
+
+[^03-3]: Pour pallier à ce problème certains centres de réception téléphoniques annoncent vocalement le temps d’attente moyen du moment.
+
+[^03-4]: Dans un entretien mené par Louise Robert, lors de sa thèse, le Docteur Giraud avait expliqué que l’in(sonorisation) de la salle d’écoute du SAMU 42 avait fait l’objet d’un travail spécifique.
+
+[^03-5]: Dans son travail sur les choix des sonneries Licoppe (2010) affirme que « ...les sonneries musicales sont sélectionnées de manière à constituer une gratification personnelle que l’utilisateur s’adresse à lui-même (et parfois aussi à d’éventuels témoins). Elles deviennent un « plaisir » que l’utilisateur juxtapose et contraste avec l’obligation de répondre qu’incarne la sonnerie. Cela témoigne d’une « crise de l’appel » plus générale, effet collatéral des exigences accrues de disponibilité, qui remodèle nos manières de vivre et d’interpréter l’ordre social normatif qui sous-tend toute interaction sociale. ».
+
+[^03-6]: Lynch (1988) a montré la mathématisation de l’espace dans les pratiques de recherche scientifique, nous nous en inspirons ici en transposant sa recherche aux processus de quantification du temps.

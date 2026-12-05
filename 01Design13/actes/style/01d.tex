@@ -1,0 +1,40 @@
+% Gabarit inspiré des actes 01D.12 (InDesign) : 160 x 240 mm, Futura Light,
+% intertitres en petites capitales, numéros de page dans un cercle.
+\usepackage{xcolor}
+\definecolor{01D13cyan}{HTML}{00A6D6}
+\usepackage{tikz}
+\usepackage[headsepline=false]{scrlayer-scrpage}
+\clearpairofpagestyles
+\cfoot*{\tikz[baseline=(n.base)]\node[draw,circle,inner sep=1.2pt,minimum size=5mm,font=\scriptsize](n){\pagemark};}
+\setkomafont{disposition}{\normalfont}
+\setkomafont{chapter}{\bfseries\large\MakeUppercase}
+\setcounter{tocdepth}{0}
+\setkomafont{section}{\normalsize\scshape}
+\setkomafont{subsection}{\normalsize\scshape}
+\setkomafont{subsubsection}{\normalsize\itshape}
+\setkomafont{footnote}{\footnotesize}
+\setkomafont{caption}{\scriptsize}
+\renewcommand*{\chapterformat}{}
+\RedeclareSectionCommand[beforeskip=0.3\textheight,afterskip=1.5em,innerskip=0pt]{chapter}
+\renewcommand*{\chapterlinesformat}[3]{\centering #3\par}
+\renewcommand*{\raggedchapter}{\centering}
+\newcommand{\chapterauteurs}[1]{\begin{center}\scshape #1\end{center}\clearpage}
+\usepackage{imakeidx}
+\makeindex[intoc,title=Index,columns=2,options=-s style/index.ist]
+\AtEndDocument{\printindex}
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+\raggedbottom
+% listes profondément imbriquées issues des .odt
+\usepackage{enumitem}
+\setlistdepth{9}
+\renewlist{itemize}{itemize}{9}
+\setlist[itemize]{label=–}
+\renewlist{enumerate}{enumerate}{9}
+\setlist[enumerate]{label=\arabic*.}
+% pages de partie : « Partie I » puis titre, centrés, sans habillage
+\setkomafont{part}{\bfseries\large\MakeUppercase}
+\setkomafont{partnumber}{\normalsize\scshape}
+\renewcommand*{\partformat}{Partie~\thepart}
+\renewcommand*{\partpagestyle}{empty}
+\setcounter{tocdepth}{0}

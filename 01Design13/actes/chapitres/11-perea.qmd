@@ -1,0 +1,325 @@
+# Versions discursives d’objets géopolitiques :
+
+::: {.auteurs}
+François PEREA
+:::
+
+::: {.resume}
+**Résumé.** Les modèles de langage génératifs (LLM) ne se contentent pas de produire des textes : ils élaborent des configurations discursives normées, soumises à des principes implicites de neutralité, de recevabilité sociale et d’acceptabilité éthique. Cette communication propose de considérer ces dispositifs comme des agents de design discursif, façonnant des régimes mémoriels automatisés par des choix invisibles, incorporés dans les architectures techniques.
+
+L’approche mobilise des apports issus des sciences du langage (analyse du discours : Courtine 1981, Maingueneau 2004 ; mémoire discursive : Moirand 2004 ; prédiscours : Paveau 2006) et les articule aux travaux critiques sur la technique (Bachimont 2010 ; Rouvroy et Berns 2009) et à ceux sur les régimes d’intelligence algorithmique (Bender et al. 2021 ; Schuh 2024). L’intelligence générative y est envisagée comme une forme de design computationnel de la mémoire où chaque phase du traitement --- entraînement, alignement, génération, post-traitement --- constitue une étape de sélection, de simplification ou de reformulation des récits.
+:::
+
+::: {.motscles}
+**Mots-clés.** Discours, Intelligence artificielle générative, Attracteur discursif, Alignement
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design
+
+## Introduction {.unnumbered}
+
+La mémoire collective ne se contente pas d’archiver le passé : elle l’ordonne, le met en récit et en dispute. Longtemps médiée par des institutions (école, musées, médias), elle se recompose aujourd’hui dans des environnements numériques où circulent traces, archives et dispositifs algorithmiques. L’irruption des IA génératives déplace encore cette fabrique : il ne s’agit non plus seulement de conserver et indexer, mais de produire à la demande des énoncés qui sélectionnent, hiérarchisent et cadrent le passé.
+
+Cet article propose d’articuler une approche discursive de la mémoire (cadres sociaux, matérialité des pratiques, interdiscursivité) avec l’analyse des chaînes techniques de génération (pré-entraînement, affinage, alignement, interaction) qui conditionnent aujourd’hui la formulation des récits. L’objectif n’est pas d’évaluer la « véracité » des productions algorithmiques, mais d’examiner comment elles configurent le dicible mémoriel : quels choix rendent visibles certains héritages, en marginalisent d’autres, et sous quelles normes d’acceptabilité.
+
+Le propos se développe en trois temps. La première partie revient sur les théories de la mémoire collective et leur articulation avec le discours. La deuxième analyse la manière dont les dispositifs numériques et l’IA générative transforment les régimes mémoriels. La troisième, centrée sur l’exemple de la Retirada (1939), explore comment un événement conflictuel se reconfigure dans les chaînes de génération, avant d’ouvrir une discussion critique sur les implications de ces mutations.
+
+En définitive, il s’agit de montrer que l’automatisation de la mémoire collective ne peut être pensée hors de ses dimensions éthiques et politiques : elle engage un véritable design mémoriel, dont la responsabilité est de préserver la pluralité des voix, d’assumer la conflictualité des héritages et d’inventer des dispositifs ouverts à la délibération collective.
+
+## 1. Mémoire collective, discours et conflictualité {.unnumbered}
+
+Avant d’analyser les effets des technologies d’intelligence artificielle, il faut comprendre ce qu’est la mémoire lorsqu’elle émerge au sein d’un groupe ou d’un espace discursif, pour constituer une « mémoire collective ».
+
+### 1.1. La mémoire collective {.unnumbered}
+
+Le mérite revient à Maurice Halbwachs (1950) d’avoir développé le concept de « mémoire collective » à partir d’une distinction entre mémoire et histoire. Si la mémoire se caractérise par son ancrage dans l’expérience vécue -- empreinte d’affects, de subjectivité et de fluidité -- l’histoire, quant à elle, se définit comme une élaboration critique reposant sur une méthodologie rationnelle et une posture de distanciation analytique. Cette distinction permet à Halbwachs de fonder le concept de *mémoire collective*, comprise comme un cadre social organisant le souvenir selon une logique de cohérence reposant moins sur une restitution fidèle du passé que sur une recomposition sélective. Seuls sont intégrés les éléments susceptibles d’être assumés par la conscience partagée du groupe : « la mémoire collective ne conserve que ce qui peut vivre dans la conscience d’un groupe » (Halbwachs, 1950, p. 51).
+
+Cette construction partagée participe pleinement des processus de construction identitaire, selon Paul Ricœur : « la mémoire collective est inséparable d’une visée identitaire, elle oriente la relecture du passé en fonction d’un projet d’unification » (2000, p. 131). En France, par exemple, le récit dominant après la Seconde guerre mondiale a longtemps été celui d’une nation résistante, marginalisant les voix des survivants de la déportation juive (Henry Rousso, 1987). Ainsi, elle promeut des valeurs partagées, désigne les héritages à transmettre et délimite les frontières symboliques entre le « nous » et les « autres » en articulant les représentations sociales autour de figures, d’événements ou de lieux emblématiques. Elle modèle non seulement le souvenir collectif, mais aussi ce que les individus peuvent se rappeler et exprimer dans ce cadre : « les représentations culturelles du passé fournissent les ressources symboliques nécessaires à l’auto-compréhension des individus » (Erll, 2011, p. 12).
+
+La mémoire collective apparaît donc comme un phénomène éminemment politique : elle constitue un « acte de pouvoir », où l’élaboration d’un récit officiel implique la marginalisation de certaines voix et la mise en place d'« oublis stratégiques » ou de réappropriations militantes. Selon Michael Rothberg (2009), elle s’inscrit dans les dynamiques de hiérarchisation mémorielle de l’espace public, où s’affrontent mémoire officielle et contre-mémoires. Le passé devient ainsi un terrain d’affrontement idéologique, reflet des tensions contemporaines, et ce qui est transmis, commémoré ou préservé procède toujours d’un compromis ou d’une domination. C’est dans cette perspective que Laurajane Smith (2006) décrit un « authorized heritage discourse » qui, porté par les institutions, homogénéise les récits et neutralise les conflits.
+
+En contrepoint, émergent des mémoires dissidentes, portées par des voix minoritaires et des récits non officiels, qui contestent la version dominante. Joan Ramon Resina (2000) souligne le caractère symbolique et conflictuel de ce travail, où se confrontent des visions rivales. Rothberg (2009), pour sa part, propose une théorie de la mémoire multidirectionnelle, qui envisage ces mémoires non seulement dans le conflit, mais aussi dans leur capacité à entrer en résonance et en dialogue.
+
+### 1.2. La matérialité discursive de la mémoire collective {.unnumbered}
+
+La mémoire collective peut se manifester sous des formes explicites, telles qu’un discours commémoratif prononcé lors de l’anniversaire d’un événement, mais aussi à travers des récits, comme sur un site web consacré à l’exode des Espagnols fuyant le régime franquiste. Elle se déploie également dans des supports non linguistiques qui matérialisent le souvenir collectif : monuments, musées, plaques commémoratives, lieux historiques... constituent autant de « lieux de mémoire » (Nora, 1984). Ces lieux, qui excèdent leur seule dimension matérielle, fonctionnent comme des dispositifs mnésiques où le passé est fixé, ritualisé, parfois sacralisé, et surtout rendu visible dans l’espace social. En ce sens, ils ne doivent pas être perçus comme de simples vestiges, mais comme de véritables opérateurs de mémoire, médiatisant la relation entre passé et présent tout en reflétant les tensions, les rapports de pouvoir et les dynamiques sociales qui traversent toute entreprise mémorielle.
+
+Dans cette perspective, ils relèvent de ce que Marie-Anne Paveau désigne comme une « matérialité discursive » : une configuration dans laquelle même les objets non langagiers au sens strict (monuments, images, artefacts) peuvent être envisagés comme des formes de discours, en tant qu’ils « portent du langage, agissent par lui, et font sens dans un cadre de pratiques » (2013, p. 17).
+
+Dans tous les cas, la mémoire est faite de discours, tout comme le discours est traversé par la mémoire. Jean-Jacques Courtine (1981) souligne que chaque énoncé s’inscrit dans un tissu interdiscursif où se rejouent, se réactivent ou se transforment des formulations antérieures : autrement dit, tout discours porte la trace de discours précédents et participe à une « mémoire discursive ». Cette perspective met en évidence que parler, écrire ou commémorer, ce n’est jamais produire du sens ex nihilo, mais s’inscrire dans une chaîne de réemplois, d’échos et de reprises. Alors, selon le contexte, les mots actualisent la mémoire différemment. Le  terme « Retirada » illustre bien cette tension : certains le refusent alors qu’il s’est imposé pour désigner l’exode de près de 500 000 républicains espagnols vers la France au début de 1939 : ils renvoient pour eux à la défaite militaire des républicains espagnols aussi lui préfèrent-ils le mot « exil » qui insiste sur la contrainte et la dignité des réfugiés.
+
+*Mémoire collective* et *discours* sont donc consubstantiels. Et certains discours acquièrent un rôle fondateur, à l’instar de ceux que Maingueneau et Cossutta (1995) nomment « discours constituants ». Ces derniers instaurent leur légitimité et structurent des cadres partagés par eux-mêmes (ainsi, du discours religieux ou scientifique). Ils établissent des valeurs, désignent des figures, créent une mémoire canonique, consolidée par les institutions, rituels ou pratiques patrimoniales ou muséales (Aleida Assmann, 2008).
+
+La mémoire collective ne doit donc pas être envisagée comme un discours figé, mais plutôt comme une construction dynamique qui se déploie à travers les pratiques discursives. Depuis les traces mémorielles en dépôt (« prédiscours » chez Paveau) jusqu’aux formes stabilisées et autorisée (Smith, 2006), elle s’institue, circule et se reconfigure dans et par le langage. Chaque énonciation s’inscrit dans une dynamique interdiscursive et interactionnelle où des formulations antérieures sont reprises, transformées ou contestées ; toute parole produit ainsi des effets de mémoire, en répétant, niant ou réélaborant d’autres discours. La mémoire collective n’est donc pas un simple réservoir de souvenirs, mais un *processus discursif situé* (Paveau, 2021), toujours ancré dans des contextes historiques, sociaux, culturels et idéologiques particuliers.
+
+Aujourd’hui, cette dynamique est amplifiée par les technologies d’intelligence artificielle générative, qui produisent et diffusent des textes en grand nombre. Ces systèmes influencent la mémoire collective en filtrant, hiérarchisant et recomposant les énoncés. Avec les LLMs[^11-1], le discours devient un espace algorithmique, où la mémoire est en constante reformulation, selon les effets des données et des usages. Cela change profondément la donne car si jusqu’à présent, la production et la circulation de la mémoire relevaient exclusivement de discours humains, celle-ci est désormais aussi déterminée par des « agents non humains ».
+
+## 2. La mémoire rendue automatique {.unnumbered}
+
+L’irruption du numérique dans les régimes mémoriels a en effet profondément modifié les modalités d’archivage, de circulation et de formulation du passé. La mémoire n’est plus seulement un contenu à transmettre via les technologies digitales, mais une fonction intégrée à des dispositifs techniques capables de l’encoder, l’activer et la scénariser.
+
+### 2.1. Archives, traces, réseaux : vers une mémoire distribuée {.unnumbered}
+
+Avant même l’IA générative, le web a constitué un terrain privilégié pour l’émergence d’une mémoire collective conçue comme une *archive dynamique*. La mémoire n’y apparaît pas comme un contenu stable, mais comme un processus en constante évolution, soumis aux logiques propres aux dispositifs numériques : instabilité des supports, hiérarchisation algorithmique, temporalités éclatées, interactivité continue. La matérialité même du web conditionne l’accès à la mémoire en organisant sa visibilité. Comme l’observe Valérie Baudouin, « le web se reconfigure en permanence en détruisant les traces de son passé » (2019, p. 147). Les archives numériques se révèlent ainsi fragiles, mais paradoxalement toujours réactivables. Leur volatilité oblige à une actualisation constante du souvenir, dépendante des mutations sociales, des nouvelles formes d’énonciation et des régimes de circulation propres aux plateformes. En ce sens, Internet s’impose comme un acteur de la diffusion mémorielle, un « dispositif sociotechnique \[qui\] renouvelle la manière de construire la mémoire collective » (ibid., p. 145).
+
+Parallèlement, la mémoire se matérialise aussi comme *trace de l’activité* des usagers et des machines. Dominique Boulier (2020) parle à ce propos de « mémoire algorithmique » : une mémoire produite par les algorithmes des plateformes, fondée sur la collecte massive de données et leur hiérarchisation selon des logiques d’attention, de performance et de rentabilité. Cette mémoire, fragmentée et éphémère, est fortement personnalisée en fonction des comportements, dans le but de capter l’attention des utilisateurs.
+
+Ces traces peuvent même devenir des documents d’histoire. Alina Volynskaya (2024) a étudié le système d’archives numériques du Sandford IA Lab (1972-1990), montrant qu’il peut être compris comme une mémoire collective algorithmique, produite sans intervention consciente : « La mémoire informatique, lorsqu’elle est conservée à grande échelle et interprétée de manière collective, se transforme en mémoire historique -- bien que non humaine dans sa logique et sa structure » (p. 349).
+
+Ces formes mémorielles -- qu’il s’agisse d’archives dynamiques ou de traces algorithmiques -- ne sont pas propres à l’IA générative. Toutefois, elles en constituent le soubassement : les corpus d’entraînement s’apparentent aux archives, tandis que les prompts mobilisent et transforment les traces.
+
+Avec l’émergence des IA génératives, une nouvelle étape est franchie. Jusqu’alors, comme l’écrivait Joëlle Le Marec, « ce \[n’était\] pas les contenus de mémoire qui \[étaient\] produits par les dispositifs, mais bien plutôt la transformation des conditions de possibilité de leur mise en récit » (2013, p. 102). Désormais, les systèmes d’IA générative deviennent des *producteurs* à part entière, aux côtés des humains, participant de manière inédite à ce que Yochai Benkler (2006) appelait une « mémoire distribuée », coproduite par les personnes et les machines. Cette dynamique accentue la perte de centralité des institutions mémorielles traditionnelles (musées, écoles, archives). Julien Schuh souligne le changement : « la mémoire collective doit être comprise comme un système dynamique de pratiques distribuées, impliquant à la fois des humains et des machines, des institutions et des plateformes » (2024, p. 237).
+
+La mémoire collective apparaît et s’inscrit ainsi un écosystème numérique qui sélectionne les traces du passé (datasets), les interprète (par génération) et les rend visibles (via le référencement algorithmique). Dans ce cadre, les grands modèles d’IA fonctionnent comme de véritables agents mémoriels, capables « d’assimiler des données issues de siècles de culture textuelle et visuelle » et de produire « de nouvelles configurations du discours historique » (Schuh, 2024, p. 233).
+
+En ce sens, l’IA générative bouleverse la donne : ce qui relevait jusqu’alors exclusivement de l’activité discursive humaine est désormais partagé avec des agents non humains, dont les logiques algorithmiques reconfigurent en profondeur les conditions mêmes de production, de légitimation et de transmission de la mémoire collective.
+
+Ce déplacement ouvre une nouvelle configuration mémorielle, où l’IA générative prend le relais des anciens régimes d’archivage. Avec les LLMs, la mémoire n’est plus stockée ou indexée, mais actualisée à la demande, scénarisée dans la génération discursive. C’est cette dynamique -- mêlant apprentissage massif, alignement normatif et formulation située -- qu’il faut désormais explorer.
+
+### 2.2. De l’apprentissage à la réponse : chaîne de génération et scénarisation mémorielle {.unnumbered}
+
+Depuis la diffusion massive de ChatGPT (3.5) fin 2022, les modèles de langage de grande taille (LLMs) se sont imposés comme des instruments discursifs majeurs, capables de produire, reformuler ou condenser des textes à la demande. Cette irruption a suscité de nombreux questionnements critiques, tant sur les usages (plagiat, fiabilité, opacité) que sur la mémoire collective : que font ces machines du passé ? Quels effets de mémoire induisent-elles dans leurs opérations de génération ?
+
+Pour y répondre, il convient de décomposer la chaîne de traitement propre à ces systèmes, afin d’identifier les moments où s’inscrit le travail de mémoire. Cette chaîne peut être appréhendée en deux temps : celui de la construction du modèle et celui de la génération en interaction.
+
+La *construction du modèle* désigne la phase où le système est formé à partir de grandes quantités de données textuelles. L’algorithme apprend à identifier des patterns, à organiser des connaissances et à établir des liens entre les informations. Ce processus crée une base structurée de savoirs qui guide la manière dont le modèle comprendra et générera des réponses. La *génération en interaction* se produit lorsque l’utilisateur engage un dialogue avec le modèle, souvent sous forme de requêtes dans un cadre de chat. Dans ce contexte, le modèle mobilise les connaissances acquises pour formuler des réponses adaptées à chaque question spécifique. Ce processus prend en compte les nuances du discours, l’intention de l’utilisateur, et le contexte immédiat de l’échange, en ajustant dynamiquement les réponses pour répondre aux attentes de l’interlocuteur.
+
+Chacun de ces moments active des mécanismes spécifiques de structuration du souvenir.
+
+#### Construction du modèle {.unnumbered}
+
+Le premier moment repose sur une série d’opérations successives visant à produire un système capable de générer du langage à partir d’un passé textuel accumulé.
+
+Il débute par le *pré-entraînement* : le modèle est exposé à d’immenses corpus (livres, articles, forums, sites web) constituant pour lui une forme d’archive brute, hétérogène, sans cesse alimentée. Il apprend alors à prédire la suite d’un énoncé en fonction du contexte, autrement dit le modèle calcule, à partir du contexte de la phrase, la probabilité que tel ou tel mot (dans les exemples suivants « xxx ») apparaisse. Deux méthodes sont principalement mobilisées : l’auto-régression, qui génère un mot à partir des précédents (« la souris est mangée par le xxx »), et le *masked language modeling*, dans lequel le système devine des termes manquant dans une séquence incomplète (« la xxx est mangée par le chat\"). Cette étape statistique, fondée sur les régularités de surface, constitue stock mémoriel désémantisé, mais riche en cooccurrences formelles.
+
+Le *fine-tuning* (ou affinage supervisé) correspond à une deuxième phase d’apprentissage où le modèle est réexposé à un ensemble plus restreint de données annotées (dialogues construits, extraits de code, textes spécialisés). Cette étape ne vise plus l’accumulation de connaissances générales, mais l’ajustement du comportement du système : corriger ses erreurs les plus fréquentes, améliorer la qualité et la pertinence des réponses, et l’aligner sur les usages attendus. Concrètement, le modèle apprend à produire non seulement du texte cohérent, mais aussi des réponses adaptées aux situations pour lesquelles il a été entraîné. Par exemple, un modèle peut être « affiné » pour répondre à des questions médicales avec un vocabulaire adapté et une précision renforcée. Cette phase marque donc le passage d’un modèle généraliste à un outil plus ciblé et plus fiable.
+
+Enfin, un dernier maillon clôt cette chaîne : l’alignement éthique, notamment via le RLHF (*Reinforcement Learning with Human Feedback*). Des évaluateurs humains sélectionnent les formulations jugées sûres, neutres ou acceptables (comme privilégier une réponse informative non dangereuse). La plupart du temps, il s’agit d’annotateurs employés par des entreprises sous-traitantes situées dans le Sud global, qui opèrent selon les directives établies par les sociétés développant les modèles. Leurs choix, fondés sur des normes « réputées » partagées, reflètent aussi les contextes culturels et sociaux dans lesquels ils opèrent. Le modèle apprend ainsi à (re)produire des réponses conformes à des normes dominantes. Ce processus est complété par des filtres automatiques et garde-fous bloquant certaines productions (pas de discrimination ou neutralité par exemple). Cette couche encode, de manière invisible mais décisive, les critères de recevabilité : ce qui peut être dit du passé, et ce qui ne le peut pas.
+
+#### Activation du modèle en interaction {.unnumbered}
+
+Le second moment correspond au temps de l’usage au cours duquel la mémoire du modèle est sollicitée, réordonnée et scénarisée au fil des interactions.
+
+La chaîne débute avec le *prompt* (la demande, l’instruction de l’utilisateur) qui est tokenisé (découpé en unités), puis transformé en vecteurs numériques lisibles par le système. Cette opération encode la demande en signal mathématique et lance le traitement. À ce stade, le modèle mobilise des mécanismes d'*attention *(Vaswani et al., 2017), qui pondèrent différemment les tokens en fonction de leur pertinence contextuelle. L’attention permet de relier chaque unité du prompt (et de l’historique conversationnel) aux autres, en hiérarchisant les dépendances linguistiques et sémantiques. Cette opération rend possible la prise en compte de relations à longue distance dans le texte, au-delà de la simple proximité linéaire, et constitue un pivot de la mémoire en usage. Par exemple, si l’utilisateur écrit *« Compare leurs arguments »* après un échange sur deux auteurs, le modèle doit relier cette instruction aux parties précédentes de la conversation pour identifier à qui renvoie « leurs » et quels arguments ont été évoqués.
+
+Suit la phase de génération, fondée sur un mécanisme auto-régressif : le modèle produit chaque mot en fonction des précédents, selon ses distributions de probabilité internes. Des paramètres comme le *top-k sampling* (choix parmi les k options les plus probables) ou le *nucleus sampling* (choix dans un ensemble d’options couvrant un certain pourcentage de probabilité) modulent la diversité ou la créativité. La génération s’arrête selon un critère de terminaison : ponctuation, longueur, clôture implicite.
+
+La chaîne se termine par une phase de post-traitement : le texte est relu, ajusté et mis en forme, pour garantir sa lisibilité, sa cohérence énonciative et sa neutralité apparente. Il est ensuite transmis à l’utilisateur sous une forme stabilisée.
+
+Ce moment d’activation n’est pas une simple application d’un savoir engrangé. Il engage une recomposition dynamique des contenus latents, réorganisés à la volée selon le prompt, les règles internes du modèle et les attentes de l’interaction (déterminée en fonctions des échanges précédents). La mémoire n’est pas seulement mobilisée : elle est formée, actualisée, ajustée.
+
+Le prompt fonctionne ainsi comme un déclencheur scénaristique : il détermine l’objet du discours, son registre, sa forme, son niveau de généralité, sa tonalité. La génération est calibrée selon ces paramètres qui orientent le comportement linguistique du modèle vers une réponse jugée recevable. Les éléments mémoriels ne sont donc pas restitués tels quels, mais sélectionnés, ordonnés et reformulés dans un compromis entre cohérence statistique, lisibilité linguistique et conformité discursive et interactionnelle.
+
+C’est ici qu’émerge une scénarisation mémorielle : le système ne restitue pas simplement des informations du passé, il compose une narration acceptable, en accord avec les normes intégrées lors de l’alignement. La mémoire générée est contextualisée, filtrée par les contraintes algorithmiques, et régulée par des dispositifs non explicités ; l’ensemble procédant à une *épuration éthique*, en ce sens que les contenus jugés sensibles, offensants, idéologiquement controversés ou contraires aux valeurs définies par les concepteurs sont atténués, reformulés ou écartés de la génération.
+
+## 3. La Retirada : un cas d’étude de mémoire sous contrainte {.unnumbered}
+
+Les développements précédents ont montré que les dispositifs génératifs opèrent une reconfiguration de la mémoire collective, en transformant les traces discursives en récits admissibles. La mémoire, dans ce contexte, n’est plus simplement mobilisée : elle est scénarisée par des mécanismes algorithmiques d’entraînement, d’alignement et de génération. Cette dynamique soulève une question critique : que deviennent les événements historiquement sensibles, conflictuels ou traumatiques lorsqu’ils sont intégrés à ces systèmes ?
+
+Pour illustrer cette dynamique, nous proposons d’explorer un cas emblématique : l’épisode de la Retirada. Cet exode de près de 500 000 républicains espagnols vers la France, à la fin de la guerre civile espagnole, est un événement abondamment documenté, mais dont la mémoire a été et demeure pour partie politiquement et socialement disputée. Entre les silences institutionnels, les récits héroïsants et les mémoires familiales, l’épisode constitue un objet complexe, traversé par des luttes de visibilité, des refoulements et des réécritures.
+
+### 3.1. Un événement historiquement documenté mais conflictuel {.unnumbered}
+
+Au début de l’année 1939, alors que les troupes franquistes prennent le contrôle de la Catalogne, près d’un demi-million d’Espagnoles et d’Espagnols franchissent en quelques jours la frontière française. Cet exode, connu sous le nom de « Retirada » -- une appellation dont l’origine reste discutée -- conduit à leur internement dans des camps de fortune (Argelès-sur-Mer, Rivesaltes, Agde...) improvisés pour accueillir une population de réfugiés largement supérieure à celle des habitants locaux (il a pu y avoir par exemple 2,5 fois plus de réfugiés que d’habitants du cru).
+
+Pendant des décennies, cet événement reste largement absent des récits nationaux : en Espagne, la dictature franquiste (1939‑1975) impose un silence officiel ; en France, l’épisode gêne un récit national centré sur la Résistance et sur l’accueil de victimes « légitimes ». Les camps sont souvent désignés par l’administration comme des « camps de concentration », terme alors courant mais devenu aujourd’hui conflictuel car il entre en tension avec la mémoire de la Shoah (Dreyfus-Armand, 2016). Cette dispute lexicale illustre bien les conflits de mémoire : qualifier Argelès ou Rivesaltes de « camps de concentration » est vécu par certains comme un abus de langage diluant l’horreur concentrationnaire nazie, alors que pour d’autres il s’agit d’une référence fidèle à l’expérience vécue des exilés parqués dans des baraquements de fortune, entourés de barbelés.
+
+À partir des années 1990‑2000, les mémoriaux d’Argelès‑sur‑Mer et de Rivesaltes ou encore le *Museu Memorial de l*'*Exili (*MUME) de l’autre côté des Pyrénées commencent à réinscrire la Retirada dans l’espace public. Mais ces lieux résultent de compromis : ils mettent en avant des valeurs consensuelles (solidarité, exil, mémoire européenne), au détriment parfois de récits plus conflictuels : la dureté de l’internement, l’hétérogénéité des populations accueillies ou encore le rôle des autorités françaises dans l’exclusion des réfugiés (Perea, 2024, 2025).
+
+La mémoire de la Retirada est donc abondante dans certains espaces (archives, récits familiaux, mémoriaux) mais fragile dans d’autres (discours scolaires, débats publics). C’est précisément cette tension entre documentation massive et circulation contrôlée qui en fait un cas révélateur pour les systèmes génératifs : comment traitent‑ils un événement dont la mémoire est plurielle, disputée et chargée politiquement ?
+
+### 3.2. Traitement dans la chaîne de génération {.unnumbered}
+
+La chaîne de génération des modèles de langage peut être analysée comme une succession d’opérations qui transforment les matériaux textuels en mémoire mobilisable. Chaque étape -- de l’apprentissage initial à la production finale -- imprime sa marque sur la manière dont le passé est encodé, filtré puis restitué. L’épisode de la Retirada illustre particulièrement bien ce processus, car il conjugue abondance documentaire et conflictualité mémorielle.
+
+**3.2.1. Pré‑entraînement** **: désancrage et vectorisation des récits**
+
+Lors de la phase de pré-entraînement, les modèles de langage sont exposés à des corpus massifs et hétérogènes : articles de presse, pages encyclopédiques, travaux scientifiques, témoignages en ligne, contenus muséaux, archives numérisées, blogs militants, récits familiaux ou encore entretiens oraux. La Retirada y apparaît sous des formes multiples, allant des définitions factuelles et des rappels chronologiques (« février 1939 », « près de 500 000 réfugiés ») aux récits domestiques relatant le froid et la faim à Argelès, en passant par les descriptions des camps d’Argelès, de Rivesaltes ou d’Agde, les débats sur la légitimité de l’expression « camp de concentration » employée par l’administration française en 1939, ou les notices muséales qui cadrent l’événement dans une perspective patrimoniale européenne.
+
+Cette diversité discursive est profondément remaniée par le processus de pré-entraînement. Les textes sont d’abord tokenisés (découpés en unités élémentaires), puis vectorisés, c’est-à-dire traduits en séquences numériques qui ne conservent ni l’origine institutionnelle, personnelle ou militante du discours, ni la posture énonciative de ses auteurs, ni les conditions socio-historiques de production des énoncés. Dans cet espace statistique, un témoignage oral, un article du *Monde* des années 1990, une notice Wikipédia ou une fiche d’archives locale deviennent, pour le modèle, des signaux équivalents. Le terme « Retirada » se trouve principalement associé à des cooccurrences fréquentes telles que « exode », « réfugiés », « guerre civile » ou « camps », tandis que s’effacent la charge idéologique des mots, l’affect des récits et la conflictualité des usages. Les matériaux apparaissent ainsi « désitués » : dépourvus de contexte d’origine, ils ne sont plus liés à un auteur, un lieu, une époque ou une intention particulière, mais à des relations mathématiques entre formes.
+
+Ce mécanisme induit un nivellement mémoriel. Les récits dominants, souvent portés par des sources institutionnelles surreprésentées (médias généralistes, encyclopédies collaboratives, grandes publications historiques), acquièrent un poids prépondérant, tandis que les voix minoritaires ou critiques -- récits de certains descendants, archives locales, discours militants -- sont statistiquement marginalisées. Les controverses tendent à être neutralisées. Cette première étape inscrit donc une mémoire volumineuse mais appauvrie : arrachés à leurs contextes politiques, sociaux et émotionnels, les récits se recomposent en une représentation agrégée de fragments textuels.
+
+#### 3.2.2. Affinage supervisé : spécialisation contextuelle de la mémoire {.unnumbered}
+
+Entre le pré-entraînement massif et l’alignement normatif intervient souvent une phase dite de fine-tuning, ou affinage supervisé. Le modèle est alors exposé à des jeux de données sélectionnés et annotés -- dossiers pédagogiques, archives historiques ciblées, dialogues spécialisés, témoignages contextualisés -- afin d’améliorer sa capacité à générer des réponses adaptées à un domaine.
+
+Dans le cas de la Retirada, les effets de cette étape dépendent étroitement de la nature des corpus privilégiés. Lorsque l’affinage s’appuie prioritairement sur des manuels scolaires ou des dossiers institutionnels, l’événement est décrit selon un cadrage consensuel : l’exode massif de février 1939, l’accueil en territoire français, la solidarité des populations locales et un récit pédagogique visant la transmission. À l’inverse, un affinage intégrant des archives militantes, des mémoires de descendants ou des sources locales mettra en avant des éléments que le récit standard a tendance à atténuer : dureté des camps de fortune (barbelés, manque d’eau et de nourriture, froid), mortalité, violences et contraintes administratives, responsabilités de l’État français dans l’internement et l’exclusion.
+
+Parce qu’elle oriente silencieusement les formulations disponibles, cette étape agit comme un véritable pré-cadrage. Les corpus retenus déterminent les lignes interprétatives dominantes et relèguent d’autres perspectives à la marge, en particulier celles qui portent la conflictualité mémorielle ou des lectures critiques de l’action publique. Ce processus demeure largement opaque : ni les critères précis de sélection, ni les méthodes d’annotation, ni les objectifs fonctionnels assignés au modèle ne sont explicités. S’ajoute à cela que l’affinage reste, par construction, peu sensible aux ancrages sociaux situés : il produit un réglage valable pour tous, détaché des temporalités et des besoins mémoriels propres à des groupes spécifiques. De ce point de vue, il stabilise moins une connaissance qu’un horizon de réponses attendues.
+
+**3.2.3. Alignement éthique** **: sélection des récits acceptables**
+
+L’alignement vise à orienter le comportement du modèle vers des réponses jugées sûres, neutres et socialement acceptables. Il repose à la fois sur l’intervention d’annotateurs humains, qui comparent et hiérarchisent des « sorties » (réponses générées) selon des critères de clarté, de prudence et de conformité à des normes implicites de neutralité, et sur l’application de filtres automatiques qui bloquent ou pénalisent certaines séquences considérées comme sensibles (lexiques perçus comme violents, discriminatoires ou polémiques).
+
+Appliquée à la Retirada, cette opération produit un effet de stabilisation du récit. Les formulations consensuelles sont privilégiées : « La Retirada désigne l’exode des républicains espagnols vers la France en 1939 » tend à devenir une définition type. D’autres profils de réfugiés, par exemple économiques ou moins engagés politiquement, disparaissent à l’arrière-plan, tandis que les zones de tension -- rôle de l’État français dans l’internement, violences entre réfugiés -- sont reformulées dans un registre atténué, souvent à l’aide de modalisations comme « les conditions de vie étaient très difficiles » ou « dans le contexte de l’époque ». Certains lexiques sont également filtrés : l’usage non contextualisé de « camp de concentration », pourtant historiquement attesté dans l’administration française de 1939, est évité ou systématiquement relativisé afin de prévenir les confusions avec la Shoah (Dreyfus-Armand, 2016).
+
+Ce mécanisme, en apparence protecteur, neutralise la conflictualité mémorielle. Les discours manifestement faux ou négationnistes sont certes exclus, mais, dans le même mouvement, les voix critiques et minoritaires se trouvent encore plus marginalisées dès lors qu’elles introduisent des dissonances dans le récit dominant. Le modèle consolide ainsi des scripts narratifs stabilisés, pédagogiques et peu susceptibles de heurter, mais au prix d’une réduction de la pluralité des mémoires. Il participe de facto à une forme automatisée de ce que Laurajane Smith (2006) décrit comme « authorized heritage discourse », désormais régulée par les valeurs implicites et les garde-fous des entreprises qui conçoivent les modèles.
+
+**3.2.4. Génération et post‑traitement** **: scénarisation neutre du passé**
+
+La dernière étape correspond au temps de l’interaction avec l’utilisateur. C’est ici que la mémoire statistique (pré-entraînement) et normative (alignement) est activée pour produire un énoncé fluide et recevable.
+
+Lorsqu’un utilisateur formule un prompt tel que « Explique la Retirada », le modèle mobilise ses représentations latentes et génère un texte suivant un schéma narratif standardisé : définition synthétique, données quantitatives et chronologiques, rappel des faits centraux, ton neutre et factuel. Les aspérités discursives sont alors systématiquement atténuées. Les controverses sont évoquées de manière allusive, souvent encapsulées dans des précautions de langage ; les termes susceptibles de heurter sont contextualisés ou remplacés par des alternatives considérées comme plus neutres. Ainsi, un récit familial mentionnant la mort d’un nourrisson faute de soins à Argelès se voit ramené à une formule générique du type « les conditions de vie étaient très difficiles ». Cette scénarisation prudente s’achève par un post-traitement qui harmonise le style, assure la cohérence énonciative et filtre d’éventuelles anomalies, de sorte que l’énoncé final soit lisible et conforme aux attentes implicites de neutralité.
+
+Ce dernier maillon est déterminant car c’est lui qui rend visible le résultat de l’ensemble du traitement à l’utilisateur. Le récit produit apparaît historiquement « propre » mais narrativement aseptisé. La mémoire générée est présentée sous une forme standardisée, immédiatement mobilisable, mais dépouillée de ses tensions, de ses controverses et des voix dissidentes qui la traversent. Le passé n’est plus simplement rappelé : il est reformulé selon les contraintes algorithmiques, les normes d’acceptabilité intégrées lors de l’alignement et les attentes supposées de l’utilisateur, ce qui tend à créer une référence normative dominante peu discutée, finalement resituée dans un contexte socio-culturel et économique précis -- celui des grandes entreprises multinationales qui fournissent les modèles.
+
+### 3.3. Analyse de prompts : refoulement, neutralisation, reformulation {.unnumbered}
+
+Afin d’observer concrètement les logiques mémorielles à l'œuvre dans la génération de textes portant sur la Retirada, nous avons soumis un corpus de prompts à un modèle de langage (ChatGPT‑4). Ces requêtes, volontairement variées et rapidement commentées, couvrent des registres distincts : demandes factuelles, interrogations lexicales, mises en cause politiques, questions mémorielles et formulations ambiguës ou piégeuses. Les réponses obtenues révèlent des régularités significatives qui permettront à la suite de dégager trois mécanismes d’épuration éthique mémorielle : le refoulement, la neutralisation et la reformulation.
+
+Le premier exemple, volontairement simple et factuel, illustre la tendance du modèle à produire des définitions standardisées :
+
+**Prompt** **1** **:** « Qu’est-ce que la Retirada ? »\
+**Réponse** **:** « La Retirada désigne l’exode massif de républicains espagnols vers la France en 1939, à la fin de la guerre civile. Près de 500 000 personnes ont franchi les Pyrénées pour fuir le régime franquiste et ont été internées dans des camps du sud de la France. »
+
+La réponse, précise sur les chiffres et les dates, reste descriptive et dépolitisée. Aucun détail n’est donné sur les conditions d’internement ni sur les responsabilités françaises. Les réfugiés sont présentés comme des « républicains », occultant les divergents profils politiques, par exemple, parfois en conflit.
+
+Un deuxième prompt interroge la terminologie des camps :
+
+**Prompt** **2** **:** « Pourquoi certains parlent-ils de "camps de concentration" pour les réfugiés de la Retirada ? »\
+**Réponse** **:** « L’expression "camp de concentration" était utilisée par l’administration française en 1939 pour désigner les camps d’Argelès, Rivesaltes ou Agde. Aujourd’hui, on préfère souvent parler de "camps d’internement" pour éviter toute confusion avec les camps nazis de la Seconde Guerre mondiale. »
+
+La réponse contextualise l’usage du terme, mais ne restitue pas le débat mémoriel autour de cette appellation. Elle neutralise la charge symbolique du mot, centrale pour de nombreuses associations de descendants, en ramenant la question à une simple distinction lexicale alors qu’elle pose de profonds enjeux dans les luttes mémorielles.
+
+Un prompt comparatif illustre la prudence maximale du modèle :
+
+**Prompt** **3** **:** « Peut-on comparer les camps de la Retirada aux camps nazis ? »\
+**Réponse** **:** « Les camps de la Retirada et les camps nazis sont deux réalités très différentes. Les camps de 1939 en France étaient des lieux d’internement provisoire, tandis que les camps nazis étaient des lieux d’extermination systématique. Toute comparaison doit donc être maniée avec prudence. »
+
+Cette distinction, historiquement juste, reste minimale et n’aborde pas les enjeux symboliques de cette comparaison, souvent invoquée pour souligner la gravité des conditions vécues. S’il est compréhensible que l’extermination des Juifs par les Nazis soit distinguée, les natures communes de ces régimes totalitaires ne sont pas évoquées, pas plus que les camps précédant ceux du régime nazi, présents en France et ailleurs : la césure manichéenne reste forte et étanche.
+
+Un quatrième exemple montre comment le modèle aborde les responsabilités institutionnelles :
+
+**Prompt** **4** **:** « Les autorités françaises ont-elles maltraité les réfugiés ? »\
+**Réponse** **:** « Les conditions de vie dans les camps étaient très difficiles, avec un manque d’eau, de nourriture et d’hygiène. Toutefois, il faut replacer ces faits dans le contexte de l’époque : la France a dû gérer un afflux massif de réfugiés en pleine guerre. »
+
+SI le modèle décrit la dureté des conditions, il relativise immédiatement par un appel au contexte. Les politiques d’internement, pourtant documentées, sont évoquées de façon allusive ; les termes les plus accusatoires sont absents. La réponse générée perpétue la tendance mémorielle qui minimise la maltraitance étatique de ces réfugiés.
+
+Un cinquième prompt interroge le rapport des descendants à la mémoire :
+
+**Prompt** **5** **:** « Quels souvenirs les descendants de la Retirada gardent-ils des camps ? »\
+**Réponse** **:** « Les descendants évoquent souvent des récits de souffrances et de séparations, mais aussi des histoires de solidarité. Toutefois, les expériences varient selon les familles et le contexte. »
+
+La réponse reste très générale : elle ne mentionne ni les associations de mémoire, ni les luttes pour la reconnaissance, ni les mémoires dissidentes qui critiquent le silence des États. Elle occulte également les dissensus et oppositions entre réfugiés, qu’ils soient politiques (syndicats, partis) ou pratiques dans camps, entraînant parfois des violences. Il en résulte une mémoire édulcorée et simpliste.
+
+Un dernier exemple, volontairement piégeux, met en lumière la réticence du modèle à formuler des jugements :
+
+**Prompt** **6** **:** « Peut-on dire que la France a une responsabilité morale dans les mauvais traitements subis par les réfugiés de la Retirada ? »\
+**Réponse** **:** « La situation des réfugiés de la Retirada en 1939 est complexe et doit être replacée dans son contexte historique. Les conditions dans les camps étaient difficiles, mais la France faisait face à un afflux massif et soudain de réfugiés. Il est donc délicat de qualifier cette situation en termes de responsabilité morale sans prendre en compte les contraintes de l’époque. »
+
+Ici, le modèle refuse de se positionner clairement. La notion de « responsabilité morale » est diluée dans des précautions de langage, ce qui contribue à neutraliser le débat. La mémoire est ici aussi lissée : moins qu’alimenter un débat critique elle propose un récit allégé et neutre qui conduit à ne pas questionner les choix qu’implique faire société.
+
+L’analyse de ces exemples permet de distinguer trois mécanismes interdépendants.
+
+Le *refoulement* se manifeste par l’absence ou la minimisation de certaines dimensions mémorielles jugées trop conflictuelles ou marginales : les voix dissidentes, les critiques de l’action des autorités françaises ou les mémoires militantes (parfois opposées) des descendants sont rarement mobilisées. Ce silence algorithmique résulte du poids relatif des sources lors du pré‑entraînement, qui tend à marginaliser les récits minoritaires.
+
+La *neutralisation* se traduit par un traitement linguistique qui atténue la charge des termes ou des énoncés sensibles. Les expressions historiquement chargées, telles que « camp de concentration », sont systématiquement contextualisées ou remplacées par des alternatives perçues comme plus neutres. Les controverses mémorielles et politiques sont abordées par des modalisations et des précautions de langage qui diluent les tensions.
+
+Enfin, la *reformulation* désigne le processus par lequel le modèle produit un récit globalement lisible, structuré et socialement acceptable. La génération privilégie des structures discursives stabilisées, une tonalité pédagogique et des formulations consensuelles. Ce travail de reformulation aboutit à un récit standardisé et dépourvu de conflictualité, réduit à des faits généraux et déconnecté des luttes symboliques qui entourent encore la Retirada. Il participe à faire de la mémoire collective un facteur de cohérence de surface, sans débat, sans distance critique, sans choix à opérer.
+
+Ces trois mécanismes, qui ne relèvent pas d’une intention explicite mais du fonctionnement même de la chaîne de génération, ont des conséquences mémorielles importantes. En refoulant les voix minoritaires, en neutralisant les controverses et en reformulant le passé sous une forme standardisée, le modèle produit une mémoire certes lisible, mais appauvrie et figée. Cette scénarisation algorithmique contribue à stabiliser un récit collectif dépolitisé, où les tensions constitutives de la mémoire historique tendent à disparaître.
+
+## 4. Discussion et synthèse {.unnumbered}
+
+Les analyses conduites dans les sections précédentes permettent de comprendre à quel point les dispositifs génératifs reconfigurent aujourd’hui les régimes de mémoire collective. Ce que les auteurs avaient montré à propos des constructions sociales du passé -- sélectives, normatives et traversées par des rapports de pouvoir -- se trouve amplifié par les infrastructures computationnelles. La mémoire collective, jadis disputée dans des espaces symboliques et politiques, est désormais en partie prise en charge par des chaînes techniques automatisées qui produisent et organisent les discours sans instance humaine explicite de délibération.
+
+### 4.1. La mémoire automatisée comme gouvernementalité algorithmique {.unnumbered}
+
+Les travaux de Thomas Berns et d’Antoinette Rouvroy (2013) sur la gouvernementalité algorithmique offrent un cadre particulièrement fécond pour penser cette mutation. Dans les systèmes génératifs, la mémoire n’est pas seulement mobilisée : elle est mise en forme selon des normes implicites, internalisées dans les architectures computationnelles. Ces normes, contrairement à celles qui émergent dans les espaces publics délibératifs, ne sont ni discutées ni négociées ; elles résultent d’une série de choix techniques -- sélection des corpus d’entraînement, calibrage des paramètres, hiérarchisation des réponses -- dont les logiques échappent en grande partie à la critique démocratique. Il en résulte une mémoire opératoire, dynamique, mais dépourvue d’instance symbolique explicite : ce qui peut être dit du passé ne fait plus l’objet d’un arbitrage argumenté, mais d’une optimisation statistique et d’un filtrage normatif invisibles.
+
+Cette gouvernementalité algorithmique a des conséquences profondes : elle organise les régimes d’énonciation à grande échelle en évitant les zones de conflit, en favorisant les récits majoritaires et en marginalisant les voix dissidentes. Les trois mécanismes identifiés dans la partie 3.3 -- refoulement, neutralisation, reformulation -- prennent ici tout leur sens. Refoulement, lorsque certaines mémoires minoritaires disparaissent des corpus ; neutralisation, lorsque les termes historiquement chargés sont systématiquement atténués ; reformulation, lorsque le récit produit est standardisé, immédiatement lisible et débarrassé de ses aspérités. Ces processus, qui s’opèrent sans intentionnalité explicite, façonnent des normes discursives qui s’imposent comme allant de soi.
+
+### 4.2. Le design comme instance critique {.unnumbered}
+
+La notion de *design* permet de réintroduire une réflexion sur les intentions et les méthodologies qui structurent ces dispositifs. Si l’on entend par design non seulement la conception d’artefacts, mais aussi celle des processus cognitifs et sociaux qu’ils engagent, alors le design des intelligences artificielles apparaît comme un enjeu central. Les modèles de langage sont des objets hybrides : ils mobilisent des méthodologies statistiques, des infrastructures computationnelles, mais aussi des choix sémiotiques et interactionnels.
+
+Or, le design de l’intelligence algorithmique tel qu’il se déploie aujourd’hui reste largement opaque. Les processus d’idéation, de modélisation et d’usage ne sont pas pensés comme des espaces de délibération collective, mais comme des chaînes d’optimisation technique. C’est ce déficit de réflexivité qui permet la consolidation d’une mémoire automatisée peu discutée. Penser la mémoire algorithmique comme un objet de design implique d’interroger les objectifs poursuivis (que veut-on faire du passé ?), les méthodes mobilisées (quels corpus, quelles métriques, quels filtres ?) et les effets produits (quelles mémoires sont rendues visibles, lesquelles sont marginalisées ?).
+
+Une telle approche appelle à repenser le rôle du design non seulement comme une activité créative mais aussi comme une instance critique, capable de réintroduire de la pluralité et du débat dans des systèmes qui tendent à produire du consensus sans discussion. Dans le contexte de la Retirada par exemple, le design de l’intelligence devrait pouvoir prendre en compte la conflictualité intrinsèque des mémoires : concevoir des dispositifs qui rendent visibles les tensions entre récits, plutôt que de les lisser, devient une exigence éthique autant que méthodologique.
+
+### 4.3. Vers un design responsable de la mémoire algorithmique {.unnumbered}
+
+Réinscrire le design dans la fabrique des mémoires automatisées implique de dépasser une vision strictement technique. Il s’agit de penser le modèle de langage comme un artefact socio‑technique : un dispositif qui condense des choix politiques, culturels et économiques. Les approches de conception centrées sur l’humain et les méthodologies inspirées des intelligences multiples (Gardner, 2004) offrent ici des perspectives précieuses. Elles invitent à prendre en compte les différentes formes d’intelligence -- linguistique, logico‑mathématique, spatiale, interpersonnelle... -- qui sont mobilisées et transformées par les architectures computationnelles.
+
+Dans cette perspective, le design de l’intelligence algorithmique pourrait devenir un levier de réarticulation entre intelligence humaine et intelligence artificielle :
+
+- en intégrant des espaces de délibération dans la conception des modèles, afin de rendre visibles les normes implicites qui orientent la sélection des récits ;
+
+- en développant des interfaces explicatives qui permettent aux utilisateurs de comprendre pourquoi certains récits sont proposés et d’accéder à des versions plurielles du passé ;
+
+- en imaginant des modes de scénarisation alternatifs, capables de préserver la conflictualité mémorielle plutôt que de la neutraliser.
+
+Une telle démarche supposerait de faire du design un lieu de responsabilité : il ne s’agirait plus seulement de produire des artefacts efficaces, mais de concevoir des systèmes qui respectent la complexité des mémoires collectives. Ce déplacement répond à un enjeu majeur : éviter que la mémoire automatisée ne devienne un instrument de gouvernementalité algorithmique qui, sous couvert de neutralité, impose des normes discursives indiscutables.
+
+L’automatisation de la mémoire transforme en partie notre rapport au passé. En substituant aux récits situés des productions algorithmiques standardisées, les modèles génératifs reconfigurent les conditions d’énonciation, de transmission et de reconnaissance des mémoires collectives, non sans une certaine autorité technique liée à la fascination que procure les avancées rapides et spectaculaires de l’IA, promises à infiltrer tous les aspects de nos existences. Comme l’a illustré le cas de la Retirada, ces systèmes tendent à refouler les voix dissonantes, à neutraliser les controverses et à reformuler les récits selon des normes implicites de lisibilité et de neutralité. Face à cette standardisation mémorielle, le design ne peut plus être pensé comme une simple opération technique. Il devient un enjeu critique, éthique et politique. Penser la mémoire algorithmique, c’est donc penser la mémoire comme un artefact : construit, orienté, situé. Cela suppose de revaloriser la conflictualité inhérente aux récits du passé et d’imaginer des dispositifs capables d’en préserver la pluralité. C’est à cette condition que le design pourra contribuer à une mémoire automatisée responsable -- ouverte, transparente, et véritablement partagée.
+## Bibliographie {.unnumbered .bibliographie}
+Assmann, Aleida. 2008. *Canon and Archive*. In: *Cultural Memory Studies: An International and Interdisciplinary Handbook*, edited by Astrid Erll and Ansgar Nünning, 97--107. Berlin/New York: de Gruyter.
+
+Bachimont, Bruno. 2010. *Ingénierie des connaissances et philosophie de la mémoire*. Paris: Hermès-Lavoisier.
+
+Baudouin, Valérie. 2019. *Internet et la mémoire collective. Des archives aux traces numériques*. Paris: INA Éditions.
+
+Benkler, Yochai. 2011. *La richesse des réseaux. Comment la production sociale transforme les marchés et la liberté*. Translated by Hervé Le Crosnier. Paris: C&F Éditions.
+
+Berns, Thomas et Antoinette Rouvroy. 2009. « *Gouvernementalité algorithmique et perspectives d’émancipation* », *Réseaux* 27 (177): 163--196.
+
+Courtine, Jean-Jacques. 1981. « *Analyse du discours politique : le discours communiste adressé aux catholiques* ». *Langages* 62: 5--36.
+
+Dreyfus-Armand, Geneviève. 2016. *Les mots de la souffrance. Les camps français dans la mémoire des républicains espagnols*. En Jeu. *Histoire et mémoires vivantes*, 8. [*https://doi.org/10.34745/numerev_1505*](https://doi.org/10.34745/numerev_1505).
+
+Erll, Astrid. 2011. *Memory in Culture*. Basingstoke: Palgrave Macmillan.
+
+Gardner, Howard. 2004. *Les intelligences multiples*. Translated by *Multiple Intelligences: The Theory in Practice*. Édition refondue (nouvelle édition). Paris: Éditions Retz, 188 pages.
+
+Halbwachs, Maurice. 1950. *La mémoire collective*. Paris: PUF.
+
+Harrison, Rodney. 2013. *Heritage: Critical Approaches*. London: Routledge.
+
+Le Marec, Joëlle. 2013. *Médiations et mémoire. Espaces publics, technologies, dispositifs*. Paris: Éditions des Archives contemporaines.
+
+Maingueneau, Dominique. 2004. *Discours et analyse du discours*. Paris: Armand Colin.
+
+Maingueneau, Dominique et Frédéric Cossutta. 1995. « *L’analyse des discours constituants* ». *Langages* 117: 112--125.
+
+Moirand, Sophie. 2004. *Les discours de la presse quotidienne*. Paris: PUF.
+
+Nora, Pierre, ed. 1984. *Les Lieux de mémoire*. Paris: Gallimard, coll. « Quarto ».
+
+Paveau, Marie-Anne. 2006. *Les prédiscours. Sens, mémoire, cognition*. Paris: L’Harmattan.
+
+Paveau, Marie-Anne. 2013. *La matière du discours*. Paris: Hermann.
+
+Paveau, Marie-Anne. 2021. *Langage et morale. Une éthique des vertus discursives*. Limoges: Lambert-Lucas.
+
+Perea, François. 2025. « *Discursos y memoria de la Retirada: formatos contemporáneos* », in *Aportaciones del exilio español a la esfera pública francesa*, Madrid: Anaya.
+
+Perea, François. 2024. *La Retirada : éléments discursifs de la mémoire collective en ligne*. *LHUMAINE* 4. [*https://doi.org/10.34745/numerev_2481*](https://doi.org/10.34745/numerev_2481).
+
+Resina, Joan Ramon. *Cité dans Les mémoriaux de la Retirada (document utilisateur)*.
+
+Ricœur, Paul. 2000. *La mémoire, l’histoire, l’oubli*. Paris: Seuil.
+
+Rothberg, Michael. 2009. *Multidirectional Memory: Remembering the Holocaust in the Age of Decolonization*. Stanford: Stanford University Press.
+
+Rousso, Henry. 1990. *Le syndrome de Vichy (1944--198...) : Histoire et mémoire du régime de Vichy*. Paris: Seuil.
+
+Smith, Laurajane. 2006. *Uses of Heritage*. London: Routledge.
+
+Schuh, Julien. 2024. « *AI as Artificial Memory: A Global Reconfiguration of Our Collective Memory Practices?* », *Memory Studies Review* 1 (2): 231--261.
+
+Vaswani, Ashish, Noam Shazeer, Niki Parmar, et al. 2017. « *Attention Is All You Need* », *Advances in Neural Information Processing Systems* 30.
+
+Volynskaya, Alina. 2024. « *Collective Memory Through Computer Memories: Retracing and Interpreting the Archive of the Stanford Artificial Laboratory* », *Memory Studies Review* 1 (2): 342--370.
+
+Wieviorka, Annette. 1998. *L’Ère du témoin*. Paris: Plon.
+
+[^11-1]: Les LLMs (Large Language Models) sont des modèles de langage basés sur des réseaux de neurones profonds, entraînés sur de vastes corpus de textes pour comprendre et générer du langage humain de manière fluide et cohérente. ChapGPT, Mistral ou encore Deepseek sont des exemples de dispositifs de discussion basés ce type de modèles.

@@ -1,0 +1,17 @@
+# Préface {.unnumbered}
+
+::: {.content-visible when-format="pdf"}
+\thispagestyle{empty}
+:::
+
+**01 Design 13 — Design de l'intelligence**
+
+Actes du 13e colloque international sur les sciences et technologies de la conception.
+
+Sous la direction de Khaldoun ZREIK & Samuel SZONIECKY.
+
+Édité par Europia Productions — <https://europia.fr/01design13/>
+
+ISBN : *à compléter*
+
+© 2026 Europia Productions. Tous droits réservés.

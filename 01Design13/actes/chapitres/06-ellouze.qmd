@@ -1,0 +1,185 @@
+# Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique
+
+::: {.auteurs}
+Balkis ELLOUZE
+:::
+
+::: {.resume}
+**Résumé.** Face à l’essor des technologies dites « intelligentes » dans le secteur de la santé (dispositifs connectés, plateformes de télésurveillance, IA médicale) le design est souvent convoqué pour faciliter l’appropriation de ces innovations. Pourtant, ces systèmes sont bien souvent pensés « sur » les patients plutôt qu’avec eux. Cette communication propose de réinterroger la notion d’intelligence non pas comme une propriété technologique autonome, mais comme le résultat d’un processus collectif de conception, où les savoirs expérientiels des usagers (patients, aidants, professionnels de santé) sont pleinement intégrés.
+
+À travers l’analyse de projets de design participatif menés dans le champ de la santé numérique, nous explorerons comment la co-conception permet de faire émerger une intelligence située, distribuée entre acteurs humains et non humains. Ces démarches, ancrées dans des logiques d’empathie, d’écoute et de négociation, permettent de concevoir des artefacts encapacitants, plus proches des besoins réels et des contextes d’usage.
+
+Nous interrogerons également les limites et les tensions de ces processus : comment articuler les temporalités du design et celles du soin ? Comment faire dialoguer expertise médicale, technique et vécus subjectifs ? Enfin, nous discuterons en quoi ces démarches peuvent contribuer à redéfinir l’intelligence dans les technologies de santé, non comme une simple optimisation fonctionnelle, mais comme une capacité à relier, à inclure et à prendre soin.
+:::
+
+::: {.motscles}
+**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+## 1. Introduction {.unnumbered}
+
+Les technologies intelligentes transforment les pratiques de soin et la relation entre patients et professionnels. Ces innovations sont souvent conçues dans une logique descendante, privilégiant l’amélioration technique au détriment des conditions réelles d’appropriation par les usagers (Dumez et al., 2015; Farrington, 2016; Pedell et al., 2023). Ce décalage s’explique en partie par un usage superficiel du design, mobilisé plus pour légitimer l’innovation que pour impliquer les acteurs concernés (Farrington, 2016; Hamzah & Wahid, 2016). Dans de nombreux projets, les dispositifs sont ainsi pensés « sur » les patients plutôt qu’avec eux, négligeant les savoirs expérientiels portés par les patients, les aidants et les professionnels de santé. Or, ces savoirs sont essentiels pour concevoir des solutions pertinentes et encapacitantes (Akrich & Méadel, 2009; Pedell et al., 2023). Cela conduit à réinterroger la notion même d'« intelligence » : au-delà d’une propriété des systèmes techniques, elle peut être comprise comme un processus collectif et situé, distribué entre acteurs humains et non humains. Pour éclairer cette perspective, nous mobiliserons la sociologie de l’innovation, et en particulier les travaux de (Akrich, 1991, 2006b) sur les « scripts » inscrits dans les objets techniques. Ces scripts, qui traduisent les anticipations et représentations des concepteurs, orientent et parfois contraignent l’action. L’approche de co-conception permet de les rendre visibles, discutables et reconfigurables à partir des situations concrètes d’usage. Notre analyse repose sur une étude de cas en santé numérique, documentée par un travail d’observation et d’analyse participative. Ce matériau permet d’examiner comment le design participatif favorise l’émergence d’une intelligence collective adaptée aux contextes, et quelles tensions persistent entre logiques techniques, médicales et expérientielles. À partir de ce constat, il est nécessaire de préciser le cadre conceptuel dans lequel s’inscrit notre démarche. Celui-ci articule trois ensembles théoriques : la sociologie de l’innovation et la notion de script développée par (Akrich, 1991), les approches du design participatif en santé numérique (Hamzah & Wahid, 2016), et les travaux sur l'« intelligence » comme processus collectif et situé (Manzini, 2015).
+
+## 2. Cadre théorique {.unnumbered}
+
+-    **Design participatif et santé numérique**
+
+Le design participatif désigne un ensemble de méthodes visant à impliquer activement les usagers finaux dans la conception des produits et services. Dans le champ de la santé numérique, il s’inscrit dans une volonté de dépasser la simple « centration utilisateur » pour co-produire des solutions adaptées aux contextes réels d’usage (Hamzah & Wahid, 2016 ; Pedell et al., 2023). Cette approche est particulièrement pertinente face aux limites des démarches descendantes, qui tendent à imposer aux patients et aux professionnels des outils conformes à la vision des concepteurs mais déconnectés des pratiques effectives (Allemand, 2021; Pascal, 2020). Le design participatif ne se limite pas à la collecte de besoins exprimés : il engage les participants dans des situations de création collective, où l’observation in situ, le prototypage itératif et la discussion critique permettent de révéler les contraintes matérielles, les savoirs tacites et les arbitrages propres aux environnements de soin (Farrington, 2016). Dans ce contexte, la co-conception devient un espace de négociation, capable de faire émerger des solutions plus pertinentes et mieux appropriées.
+
+-   **Les scripts et la sociologie de l’innovation**
+
+La notion de script, formulée par (Akrich, 1991), ainsi que ses contributions à la sociologie de la traduction (Akrich, 2006d), offrent des repères théoriques essentiels pour comprendre la manière dont les technologies de santé numérique inscrivent et organisent les usages. Akrich montre que les concepteurs inscrivent dans les objets techniques des scénarios implicites d’usage, des « scripts », qui anticipent les comportements, les rôles et les relations entre acteurs. Ces scripts peuvent reproduire des rapports de pouvoir ou exclure certaines pratiques, et ils ne deviennent visibles qu’à travers l’observation et l’expérience d’usage. Dans le domaine médical, ces scripts traduisent souvent une vision normative de la relation patient--soignant : qui contrôle l’information, qui prend la décision, qui exécute l’action. Les dispositifs peuvent ainsi cadrer fortement l’autonomie des patients ou, au contraire, ouvrir des possibilités d’action. Le design participatif offre ici un outil critique : en rendant visibles ces scripts, il permet de les discuter, de les adapter ou de les réécrire à partir des savoirs expérientiels des patients, des aidants et des professionnels.
+
+-   **Innovation située et artefacts encapacitants**
+
+L’innovation située renvoie à la conception de solutions ancrées dans un contexte social, matériel et culturel particulier  (Akrich, 2006a, 2006b; Gaglio, 2012; Star & Ruhleder, 1996; Suchman, 1985). En santé numérique, cette approche suppose de considérer les fonctions techniques, les usages réels, les environnements de soin, les trajectoires de vie des patients et les contraintes organisationnelles et institutionnelles. Dans cette perspective, nous mobilisons la notion d’artefacts encapacitants, entendus comme des dispositifs qui augmentent la capacité d’agir des usagers qu’ils soient patients, aidants ou professionnels (Loute, 2019; Pedell et al., 2023), en soutenant leur autonomie, leur prise de décision et leur participation active aux situations de soin. Cette approche, en résonance avec les travaux sur l’autonomisation des patients et la co-conception (Manzini, 2015; Pontillo, 2023), permet d’évaluer la performance technique des solutions, leur potentiel à renforcer les compétences et les marges de manœuvre des acteurs impliqués. Un artefact encapacitant ne se contente pas de délivrer un service : il soutient l’autonomie, renforce la confiance, facilite la coordination et intègre la diversité des situations d’usage.
+
+-   **Articulation des concepts**
+
+En combinant ces approches, les technologies de santé apparaissent comme des constructions hybrides où se rencontrent des scripts préfigurés par les concepteurs, des ajustements opérés par les usagers en situation, des cadres institutionnels qui influencent les marges de manœuvre (Akrich, 2006c).  Le design participatif, lorsqu’il est mené dans une perspective d’innovation située, devient un levier stratégique pour transformer ces objets techniques en artefacts encapacitants, capables de relier, d’inclure et de prendre soin, tout en respectant les contraintes et les rythmes propres aux environnements de santé (Pedell et al., 2023). Dans notre étude, ces concepts guideront l’analyse des données recueillies par observation et participation dans un projet de santé numérique. Ils permettront d’examiner comment la co-conception modifie les scripts, favorise l’émergence d’une intelligence collective et contribue à la création de dispositifs véritablement encapacitants. À partir des trois apports théoriques présentés, le design participatif, la notion de script et l’innovation située appliquée aux artefacts encapacitants, nous avons construit un cadre analytique permettant d’examiner, de manière systématique, les dimensions clés de la co-conception et des usages en santé numérique. La section suivante précise l’approche méthodologique adoptée et présente la grille d’analyse qui en découle.
+
+## 3. Méthodologie {.unnumbered}
+
+Cette recherche adopte une approche qualitative fondée sur l’étude de cas, visant à analyser en profondeur les interactions entre acteurs, technologies et contextes d’usage. Elle s’attache à comprendre comment un dispositif de santé numérique conçu dans une démarche participative intègre les scripts, mobilise les savoirs expérientiels et s’inscrit dans une logique d’innovation située pour devenir un artefact encapacitant. L’étude porte sur Keesense de Chronolife ; un système de télésurveillance associant un t-shirt connecté doté de capteurs biométriques, une application mobile et une plateforme de suivi médical (Chronolife, s. d.; *Keesense*, s. d.). Dédié à la surveillance continue de patients atteints de pathologies chroniques, ce dispositif constitue un cas particulièrement pertinent pour examiner les enjeux socio-techniques de la santé numérique.
+
+![Figure 1 : le Tee Shirt Keesense, (R, 2019)](images/06-ellouze/Pictures/100000000000041A00000249DCD8B9A4.jpg){width="100%" fig-align="center"}
+
+Le choix d’un cas unique permet une application fine et contextualisée de la grille d’analyse, privilégiant la profondeur analytique et offrant un cadre transférable pour de futures comparaisons. Pour structurer l’analyse de notre étude de cas, nous avons élaboré une grille d’analyse fondée sur les trois axes théoriques présentés précédemment : les scripts inscrits dans les dispositifs et leur transformation, l’intégration des savoirs expérientiels, et les effets encapacitants des technologies conçues. Cette grille d’analyse, détaillée dans le tableau 1, se compose de critères permettant d’examiner de manière systématique les dimensions clés de la co-conception et des usages des dispositifs de santé numérique.
+
+Tableau 1 : Grille d’analyse des dispositifs de santé numérique selon les axes théoriques
+
+<table>
+<tbody>
+<tr class="odd">
+<td>Axe théorique</td>
+<td>Concepts clés</td>
+<td>Questions analytiques</td>
+<td>Indicateurs / éléments observables</td>
+</tr>
+<tr class="even">
+<td>Sociologie de l’innovation et notion de <em>script</em></td>
+<td><p>– Scripts inscrits dans les artefacts</p>
+<p>– Anticipations et représentations des concepteurs</p>
+<p>– Marges de négociation des usages</p></td>
+<td><p>– Quels usages sont anticipés par les concepteurs ?</p>
+<p>– Comment ces scripts cadrent-ils ou contraignent-ils les pratiques ?</p>
+<p>– Quels ajustements apparaissent en contexte ?</p></td>
+<td><p>– Fonctionnalités prévues vs usages réels</p>
+<p>– Langage et représentations dans la documentation, interfaces, communications</p>
+<p>– Modifications ou bricolages opérés par les usagers</p></td>
+</tr>
+<tr class="odd">
+<td>Design participatif en santé numérique</td>
+<td><p>– Co-création</p>
+<p>– Intégration des savoirs expérientiels</p>
+<p>– Profondeur de la participation</p></td>
+<td><p>– Comment les usagers ont-ils été impliqués dans la conception ?</p>
+<p>– Quelles connaissances issues de l’expérience sont mobilisées et reconnues ?</p>
+<p>– La participation a-t-elle un effet réel sur les choix techniques ?</p></td>
+<td><p>– Étapes de participation (co-définition, prototypage, test, itération)</p>
+<p>– Traces d’intégration des retours utilisateurs dans le design final</p>
+<p>– Acteurs présents et absents dans les ateliers</p></td>
+</tr>
+<tr class="even">
+<td>Intelligence collective et innovation située</td>
+<td><p>– Intelligence distribuée</p>
+<p>– Réseaux socio-techniques</p>
+<p>– Adaptation aux contextes d’usage</p></td>
+<td><p>– Comment l’« intelligence » émerge-t-elle de l’interaction entre humains et systèmes techniques ?</p>
+<p>– Quelles ressources, compétences et contraintes influencent l’appropriation ?</p>
+<p>– Le dispositif s’adapte-t-il aux variations contextuelles ?</p></td>
+<td><p>– Coopérations entre usagers, aidants, professionnels, dispositifs</p>
+<p>– Ajustements en fonction des situations cliniques ou organisationnelles</p>
+<p>– Échanges d’informations et apprentissages collectifs</p></td>
+</tr>
+<tr class="odd">
+<td>Artefacts encapacitants</td>
+<td><p>– Capacité d’action des utilisateurs</p>
+<p>– Marges de manœuvre</p>
+<p>– Appropriation active</p></td>
+<td><p>– Le dispositif permet-il aux usagers d’agir, d’adapter ou de détourner son usage ?</p>
+<p>– Soutient-il l’apprentissage et l’autonomie ?</p></td>
+<td><p>– Possibilités de configuration ou personnalisation</p>
+<p>– Usages créatifs ou imprévus observés</p>
+<p>– Sentiment de contrôle et de compétence exprimé par les usagers</p></td>
+</tr>
+</tbody>
+</table>
+
+La grille structure notre analyse, en orientant l’attention vers les dimensions clés de la co-conception et des usages, et permet d’identifier convergences, tensions et transformations dans le processus d’appropriation des technologies. L’analyse s’appuie sur l’examen documentaire des supports de conception, des spécifications fonctionnelles, des prototypes et des communications de projet relatifs à Keesense®. Le codage thématique est guidé par la grille d’analyse élaborée à partir du cadre théorique, permettant d’examiner de manière systématique les dimensions clés de la co-conception et des usages en santé numérique. Cette approche met également en évidence les convergences, tensions et arbitrages survenus tout au long du processus de conception et d’appropriation du dispositif, offrant ainsi une lecture structurée et rigoureuse des matériaux étudiés.
+
+## 4. Résultats {.unnumbered}
+
+L’application de la grille d’analyse au dispositif Keesense permet de mettre au jour la manière dont ses dimensions socio-techniques, ses choix de conception et ses usages s’articulent dans le cadre d’une démarche participative en santé numérique. Cette analyse repose sur une mise en correspondance systématique des matériaux recueillis (documents de conception, spécifications fonctionnelles, prototypes et communications de projet) avec les quatre axes théoriques du cadre retenu. Pour chacun de ces axes, les résultats mettent en évidence les principaux enseignements de l’étude, en les éclairant par des exemples concrets issus du dispositif étudié. Ils permettent ainsi de rendre visibles les scripts intégrés au dispositif, le degré d’intégration des savoirs expérientiels, les formes d’adaptation aux contextes d’usage et les effets encapacitants observés. Le tableau qui suit présente, pour chaque axe théorique, une synthèse structurée des constats et illustre, par des cas précis, la manière dont la conception, les usages et les contextes d’appropriation interagissent au sein du dispositif Keesense.
+
+|                                                |                                                                                                                                                                                                                          |                                                                                                                                                                                           |
+|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Axe théorique                                  | Constats / Résultats                                                                                                                                                                                                     | Exemples tirés du dispositif Keesense                                                                                                                                                     |
+| Sociologie de l’innovation et notion de script | Les concepteurs anticipent un usage quotidien autonome par le patient, en autonomie, avec transfert automatique des données aux soignants. Les scripts sont centrés sur la fiabilité technique et la simplicité d’usage. | Fonctionnalité de transmission automatique via Bluetooth et 4G ; absence de saisie manuelle ; interface minimaliste pour le patient.                                                      |
+| Design participatif en santé numérique         | Implication limitée des patients finaux dans la conception initiale ; retours principalement recueillis lors d’essais cliniques et phases pilotes. Ajustements réalisés après retours des utilisateurs.                  | Intégration d’ajustements (ex. confort du t-shirt) après retour de tests utilisateurs ; adaptation de l’interface pour simplifier la lecture des données par les professionnels de santé. |
+| Intelligence collective et innovation située   | Adaptations réalisées selon les contextes cliniques : intégration avec plateformes hospitalières et ajustement des paramètres de suivi selon la pathologie.                                                              | Coopération entre ingénieurs, médecins et infirmiers ; configuration spécifique pour insuffisance cardiaque vs pathologies respiratoires.                                                 |
+| Artefacts encapacitants                        | Le dispositif augmente la capacité de suivi et l’autonomie du patient, mais reste dépendant de la connectivité réseau et du confort de port.                                                                             | Alertes automatiques en cas de variation anormale ; possibilité pour le patient de consulter ses données via l’application ; ajustements de l’habillement pour port prolongé.             |
+
+Ces résultats, organisés selon les quatre axes théoriques de la grille d’analyse montre que le dispositif de santé numérique Keesense est conçu dans une démarche participative qui articule innovations techniques, contraintes contextuelles et dynamiques d’appropriation. Ils ouvrent ainsi la voie à une interprétation plus large des implications socio-techniques de Keesense, que nous développons dans la section suivante. L’application de la grille d’analyse au dispositif Keesense a permis de révéler comment ses dimensions socio-techniques, ses choix de conception et ses usages s’articulent dans le cadre d’une démarche participative en santé numérique. L’analyse s’appuie sur la mise en correspondance entre les documents de conception (spécifications fonctionnelles, prototypes, communications de projet) et les quatre axes théoriques retenus. Pour chacun de ces axes, les résultats mettent en évidence les principaux enseignements, illustrés par des exemples concrets, permettant de rendre visibles les scripts intégrés, le degré d’intégration des savoirs expérientiels, les adaptations contextuelles et les effets encapacitants observés.
+
+## 5. Discussion {.unnumbered}
+
+L’analyse du dispositif Keesense met en évidence plusieurs enseignements majeurs pour la recherche sur les technologies de santé numériques et les démarches participatives. Premièrement, l’étude confirme la pertinence de la sociologie de l’innovation et de la notion de script pour comprendre comment les concepteurs anticipent l’usage et incorporent des contraintes techniques et organisationnelles dans le dispositif. Les scripts intégrés, centrés sur la fiabilité et la simplicité d’usage, permettent de stabiliser l’interaction entre patients professionnels de santé et dispositif médical, tout en assurant une collecte continue et sécurisée des données. Deuxièmement, l’examen des pratiques de design participatif révèle des tensions classiques entre les exigences techniques, les contraintes institutionnelles et l’implication effective des patients. Si l’intégration des retours usagers se fait principalement lors des phases pilotes et des essais cliniques, elle reste fondamentale pour ajuster le confort, l’interface et la lisibilité des données. Cela illustre le caractère souvent itératif de la co-conception en santé, où les patients finaux participent davantage à l’appropriation qu’à la conception initiale. Troisièmement, l’étude met en lumière le rôle de l’intelligence collective et de l’innovation située. L’adaptation aux contextes cliniques spécifiques, comme la configuration différenciée selon les pathologies, montre que la réussite des dispositifs numériques dépend autant de leur conception technique que de la collaboration entre ingénieurs, médecins et soignants. Ces interactions soulignent l’importance d’un environnement socio-technique flexible, capable de s’ajuster aux besoins et aux contraintes locales. Enfin, l’analyse des artefacts encapacitants confirme que Keesense renforce l’autonomie et la capacité d’action des patients, en leur offrant un suivi continu et des informations accessibles sur leur santé. Toutefois, cette capacité est conditionnée par des facteurs matériels et contextuels, tels que le confort du port, la connectivité réseau et la compréhension de l’interface par les utilisateurs. Cette observation illustre le double rôle des dispositifs numériques : ils peuvent à la fois habiliter les patients et générer de nouvelles dépendances ou contraintes.
+
+## 6. Conclusion {.unnumbered}
+
+Cette étude de cas sur le dispositif Keesense met en évidence l’importance d’une approche socio-technique intégrée pour le développement et l’appropriation des technologies de santé numériques. L’analyse révèle que la combinaison des scripts, des savoirs expérientiels et des adaptations contextuelles permet de produire des artefacts réellement encapacitants, capables d’améliorer l’autonomie et le suivi des patients tout en répondant aux contraintes cliniques et techniques. Les résultats montrent également que la co-conception, même partielle, contribue à ajuster le dispositif aux besoins réels des utilisateurs et à favoriser son appropriation. Cependant, l’efficacité et l’encapacitation restent dépendantes du confort, de la connectivité et de la lisibilité des données, soulignant la nécessité d’un accompagnement attentif des patients et des professionnels de santé. Enfin, cette recherche fournit un cadre méthodologique transférable, permettant d’étudier d’autres dispositifs numériques en santé et d’éclairer les choix de conception pour maximiser l’autonomie et l’intégration contextuelle. Ces résultats ouvrent des perspectives pour des études futures sur l’impact à long terme des artefacts encapacitants et sur les stratégies de co-conception plus participatives dès les phases initiales de développement.
+## Bibliographie {.unnumbered .bibliographie}
+121---Le codesign des technologies numériques de santé \| Acfas. (2023). https://www.acfas.ca/archives/evenements/congres/activites/71881
+
+Akrich, M. (1991). L’analyse socio-technique. La gestion de la recherche, 339. https://shs.hal.science/halshs-00081727
+
+Akrich, M. (2006a). La construction d’un système socio-technique. Esquisse pour une anthropologie des techniques. In M. Callon & B. Latour (Éds.), Sociologie de la traduction : Textes fondateurs (p. 109‑134). Presses des Mines. https://doi.org/10.4000/books.pressesmines.1195
+
+Akrich, M. (2006b). La description des objets techniques. In M. Callon & B. Latour (Éds.), Sociologie de la traduction : Textes fondateurs (p. 159‑178). Presses des Mines. https://doi.org/10.4000/books.pressesmines.1197
+
+Akrich, M. (2006c). Les objets techniques et leurs utilisateurs. De la conception à l’action. In M. Akrich, M. Callon, & B. Latour (Éds.), Sociologie de la traduction (p. 179‑199). Presses des Mines. https://doi.org/10.4000/books.pressesmines.1198
+
+Akrich, M. (2006d). Les utilisateurs, acteurs de l’innovation. In M. Callon & B. Latour (Éds.), Sociologie de la traduction : Textes fondateurs (p. 253‑265). Presses des Mines. https://doi.org/10.4000/books.pressesmines.1200
+
+Akrich, M., & Méadel, C. (2009). Les échanges entre patients sur internet. La Presse Médicale. https://shs.hal.science/halshs-00397215v1/document
+
+Allemand, S. (2021). Pour une santé numérique responsable. https://epa-paris-saclay.fr/actualites-et-decryptages/toutes-nos-publications/pour-une-sante-numerique-responsable-rencontre-avec-eduardo-bonnefemne/
+
+Bardini, T. (1996). Changement et réseaux socio-techniques : De l’inscription à l’affordance. https://doi.org/10.3406/reso.1996.3715
+
+Courie-Lemeur, A. (2023). Innovation, intelligence collective et résilience des organisations de santé. ISTE Group. https://www.istegroup.com/fr/produit/innovation-intelligence-collective-et-resilience-des-organisations-de-sante/
+
+Dumez, H., Minvielle, E., & Marrauld, L. (2015). États des lieux de l’innovation en santé numérique. https://hal.science/hal-01483000
+
+Farrington, C. J. (2016). Co-designing healthcare systems : Between transformation and tokenism. Journal of the Royal Society of Medicine, 109(10), 368‑371. https://doi.org/10.1177/0141076816658789
+
+Gaglio, G. (2012). Du lien entre l’analyse sociologique de l’innovation et la sociologie : Une lecture simmelienne. Cahiers de recherche sociologique, 53, 49‑72. https://doi.org/10.7202/1023191ar
+
+Hamzah, A., & Wahid, F. (2016). Participatory design in the development of healthcare systems : A literature review. Proceedings of the 2nd International Conference on Communication and Information Processing, 60‑64. https://doi.org/10.1145/3018009.3018010
+
+Loute, A. (2019). Santé numérique et promesse d’autonomisation du patient. Fédération des maisons médicales. https://www.maisonmedicale.org/sante-numerique-et-promesse-d-autonomisation-du-patient/
+
+Manzini, E. (2015). Design, When Everybody Designs : An Introduction to Design for Social Innovation. The MIT Press. https://doi.org/10.7551/mitpress/9873.001.0001
+
+Pascal, C. (2020). Le coût des innovations numériques : L’impossible évaluation. Ethics, Medicine and Public Health, 15, 100595. https://doi.org/10.1016/j.jemep.2020.100595
+
+Pedell, S., Sterling, L., Aimers, N., & Muñoz, D. (2023). A Co-design Approach for Developing and Implementing Smart Health Technologies and Services. In H. Kwaśnicka, N. Jain, U. Markowska-Kaczmar, C. P. Lim, & L. C. Jain (Éds.), Advances in Smart Healthcare Paradigms and Applications : Outstanding Women in Healthcare---Volume 1 (p. 153‑171). Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-37306-0_8
+
+Perego, P., Scagnoli, M., & Sironi, R. (2022). Co-design the Acceptability of Wearables in the Healthcare Field. In S. Spinsante, B. Silva, & R. Goleva (Éds.), IoT Technologies for Health Care (p. 21‑32). Springer International Publishing. https://doi.org/10.1007/978-3-030-99197-5_2
+
+Peyrard, E., & Chamaret, C. (2020). Concevoir pour tous, mais avec qui ? Trois cas de co-conception avec des personnes en situation de handicap: Annales des Mines - Gérer et comprendre, N° 141(3), 57‑70. https://doi.org/10.3917/geco1.141.0057
+
+Pierre, M. (2015). Chapitre 3. Script technique et prescriptions organisationnelles:Utiliser un véhicule hybride rechargeable en milieu professionnel. In Énergie et transformations sociales (p. 51‑67). Lavoisier. https://doi.org/10.3917/lav.cihue.2015.01.0051
+
+Pontillo, G. (2022). Digital Medical Design : How New Technologies and Approaches Can Empower Healthcare for Society. In N. Martins & D. Brandão (Éds.), Advances in Design and Digital Communication III (p. 255‑269). Springer Nature Switzerland. <https://doi.org/10.1007/978-3-031-20364-0_23>
+
+R, G. (2019). *Chronolife associe une IA et un t-shirt connecté pour suivre les patients*. OBJETCONNECTE.COM. <https://www.objetconnecte.com/chronolife-t-shirt-ia/>

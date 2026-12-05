@@ -1,0 +1,254 @@
+# Une méthode de design de l’intelligence collective
+
+::: {.auteurs}
+Eric LACOMBE
+:::
+
+::: {.resume}
+**Résumé.** Le  Centre National du Microfilm et de la Numérisation (CNMN) est la première institution culturelle à avoir signé, en 2022, une convention d’Obligation Réelle Environnementale (ORE), dispositif foncier de protection de l’environnement qui l’engage pour 50 ans à prendre en compte le vivant dans chacune de ses actions.  Le CNMN est un site patrimonial qui comporte en plus du silo de conservation des microfilms et d’un laboratoire photographique, un musée, constitué par le château et ses dépendances, dont une **réserve archéologique**.
+
+Un premier travail collaboratif, initié en 2023 et mobilisant plus de 60 personnes, a permis de réaliser le **Cadre de Gestion de l’ORE**. Parmi les 39 actions, 2 projets : 1. La conception et mise en œuvre d’un **archéo-jardin** pour transmettre des savoirs sur les vestiges archéologiques enfouis et sensibiliser les visiteurs à la protection de la biodiversité, 2. le prototypage d’un **Laboratoire d’Espeyrance**, au fonctionnement pluridisciplinaire pour accélérer les projets, expérimenter des solutions et essaimer.
+:::
+
+::: {.motscles}
+**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+:::
+
+::: {.abstract lang="en"}
+**Abstract.** [To be provided by the authors]{.a-completer}
+:::
+
+::: {.keywords lang="en"}
+**Keywords.** [To be provided by the authors]{.a-completer}
+:::
+
+Le Centre National du Microfilm et de la Numérisation (CNMN-Château d’Espeyran) est la première institution culturelle à avoir signé, en 2022, une convention d’Obligation Réelle Environnementale (ORE), dispositif foncier de protection de l’environnement qui l’engage pour 50 ans à prendre en compte le vivant dans chacune de ses actions, en intégrant le questionnement du rapport nature-culture (Descola, 2005) et en mobilisant l’intelligence collective. Le CNMN-Château d’Espeyran est un site patrimonial qui comporte en plus du silo de conservation des microfilms et d’un laboratoire photographique, un musée, constitué par le château et ses dépendances, dont une *réserve archéologique*.
+
+Un premier travail collaboratif, initié en 2023 et mobilisant plus de 60 personnes, a permis de réaliser le *Cadre de Gestion de l’ORE*. Parmi les 39 actions, 2 projets, financés par des crédits *recherche-action* obtenus en 2024 : le premier, de prototypage d’un *Laboratoire d’Espeyrance*, au fonctionnement pluridisciplinaire pour accélérer les projets, expérimenter des solutions et essaimer; le second centré sur la conception et mise en œuvre d’un *archéo-jardin* pour transmettre des savoirs sur les vestiges archéologiques enfouis et sensibiliser les visiteurs à la protection de la biodiversité. Privilégiant une innovation responsable et inclusive qui favorise la collaboration interdisciplinaire, une question s’est alors posée, celle d’un langage commun pour accompagner archéologues, écologues, artistes, responsables d’association, citoyens et élus, dans un processus de co-création, entre le sensible et l’intelligible. L’enjeu était de structurer les savoirs dans une logique de science ouverte, en intégrant de multiples formes du design, en particulier design social, d’espace, d’objet, d’interaction, et de service. L’article présente la première phase de ce projet, la réalisation du Cahier des Charges de l'*archéo-jardin*.
+
+Une première partie aborde la problématique du projet, le contexte et ses enjeux, sous l’angle du rapport entre design et intelligence, à l’heure du numérique et de l’intelligence artificielle (Frechin, 2024). La deuxième partie présente succinctement la méthode utilisée, T!O, pour Transformation information Organisation. La troisième partie résume la mise en œuvre de T!O dans ce projet, lors de 4 ateliers, qui explorent aussi bien le besoin de reconnection à la matière (Browayes, 2019) que de nouvelles formes cartographiques du sensible (Aït Touati *et al.*, 2019) ou d’organisation des données (Guillaud, 2025). Elle présente également les résultats obtenus. La quatrième partie questionne cette approche par rapport à un modèle de design de l’intelligence collective. Elle analyse le rapport entre les différentes formes d’intelligences convoquées et les propositions retenues, dans un processus d’innovation sociale ouverte et de design génératif (Alexander, 2002). Elle questionne également l’inscription de T!O dans les nouveaux paradigmes de la conception (Bertrand & Favard, 2014) et de la robustesse (Hamant, 2022). « Il s’agit d’interroger les enjeux du processus complet depuis l’idéation jusqu’à la création et leurs incidences sur les écosystèmes. »
+
+## Contexte et enjeux {.unnumbered}
+
+### Le design d’un jardin du XXIe siècle... {.unnumbered}
+
+Le château d’Espeyran se pare d’un parc paysager de plus de 13 hectares aménagé à l’anglaise au milieu du XIXe siècle. Ce jardin d’agrément est un témoignage de la vie et des réalités d’une riche famille bourgeoise dans son siècle. Il est aujourd’hui un témoignage historique, un conservatoire naturel, réserve ornithologique qui s’inscrit dans le grand paysage de la Camargue gardoise. Il accueille des visites scolaires et extra-scolaires en particulier de Saint-Gilles, ainsi que des groupes sur demande. En écho à ce patrimoine, l’intention du directeur est de concevoir un jardin du XXIe siècle qui intègre les problématiques actuelles, d’une part la contrainte de conservation de la réserve archéologique de 7 hectares du lieu-dit l’Argentière, uniquement explorée par sondages stratigraphiques (Barruol & Py, 1978), et, d’autre part, les enjeux environnementaux de la protection de la biodiversité au XIXe siècle. Reliés par un chemin d’accès, ces deux jardins viendront dialoguer du point de vue de ces nouveaux enjeux. S’agissant de la création d’un commun via une commande publique, l’intelligence collective est logiquement mobilisée, sa mise en œuvre étant accompagnée par un cabinet de conseil spécialisé, retenu lors d’un précédent appel d’offre. Un binôme expérimenté a piloté ce projet sous la direction du directeur, accompagné d’un chercheur, auteur de T!O, la méthode d’intelligence collective utilisée.
+
+### ... en sollicitant l’intelligence collective... {.unnumbered}
+
+D’après la définition des Nations Unies, « dans sa forme la plus simple, l’intelligence collective peut être comprise comme la capacité accrue qui se crée lorsque des personnes travaillent ensemble, souvent à l’aide de la technologie, pour mobiliser un éventail plus large d’informations, d’idées et de perspectives. L’intelligence collective émerge lorsque ces contributions sont combinées pour devenir plus que la somme de leurs parties. »[^07-1] Par conséquent, « l’intelligence collective existe depuis au moins aussi longtemps que l’humanité, car les familles, les armées, les pays et les entreprises ont tous, au moins parfois, agi collectivement d’une manière qui semble intelligente. » (Malone & Bernstein, 2015). Cependant, depuis la fin du XXe siècle, un nouveau type d’intelligence collective a vu le jour avec des groupes interconnectés de personnes et d’ordinateurs qui accomplissent collectivement des tâches intelligentes. (Lévy, 1990). Ainsi, différentes formes d’intelligence collective sont à considérer, de par la variété des intelligences utilisées, la diversité des problèmes et champs d’application, la taille des groupes, ou les finalités recherchées. Avec une intention de diffusion de la méthode utilisée, nous suivons en cela celle du *laboratoire de design d’intelligence collective* (CIDL) : « nous ne nous concentrons pas uniquement sur la recherche de solutions aux problèmes, mais aussi sur la conception de nouveaux systèmes intelligents collectifs \[\...\] capables de continuer à résoudre des problèmes similaires. »[^07-2] Précisons que l’objectif du CIDL est de « fournir des outils précis pouvant être utilisés pour réfléchir à de nouvelles façons de combiner les ressources humaines et informatiques afin d’accomplir des tâches importantes plus rapidement, à moindre coût ou avec une meilleure qualité. »[^07-3] Si nous partageons partiellement cet objectif, nous montrerons en partie 4 pourquoi nous y ajoutons d’autres intentions. Rappelons également que le collectif peut conduire à des *décisions absurdes* (Morel, 2002) et que ce risque est amplifié par un usage inapproprié de la technologie. Les formes d’intelligence collective dans lesquelles la technologie joue un rôle central présentent en effet un risque de manipulations à grande échelle, les intelligences artificielles étant aujourd’hui massivement déployées dans une intention de contrôle et de défense des intérêts d’une minorité (Da Empoli, 2019). Pilotées « hors-sol », elles ne tiennent pas réellement compte des limites à la croissance (Meadows et al., 2017).
+
+### ... au service du vivant {.unnumbered}
+
+En mettant la biodiversité au cœur du projet, ORE oblige, deux enjeux émergent : établir un lien au terrain et intégrer une diversité de profils. Dans ce contexte, l’intelligence collective est considérée comme « la fertilisation croisée de multiples intelligences d’un groupe, où chacun manifeste la volonté de contribuer et de coopérer équitablement au service du vivant » (Marsan et al., 2014). Pour faciliter l’intelligence collective, il existe une large palette d’outils -- forum ouvert, world café, design thinking, co-développement, théâtre forum, débats mouvants... -- qui se distinguent en fonction des échelles participatives (consultation, codécision) et géographiques (local, national), de la visée (politique, organisation des échanges), du public, de la durée et du coût, comme ceux présentés dans le guide de la *démocratie participative* (FNH, 2015). Notre cas se distingue cependant de celui de la démocratie participative par l’appel à un nombre réduit de participants, l’intervention de spécialistes de différentes disciplines et de représentants des citoyens. Deux leviers principaux ont été actionnés pour mener à bien cette consultation, l'*animation de groupe* pour maximiser l’implication des acteurs et l'*architecture de l’information* pour assurer une collecte d’unités d’information issues de différentes disciplines mais surtout leur mise en relation. Tous les objectifs de ce projet n’étaient pas entièrement définis à l’avance, mais les idées devaient être générées collectivement, suivant en cela le paradigme du *design communautique* (Harvey, 2006). Nous nous en distinguons cependant car la communauté ne s’est pas constituée en ligne mais ses membres ont été invités à participer par le directeur (cf. infra). Mais avant d’aborder la démarche suivie, présentons la méthode utilisée.
+
+## T!O, Transformation information Organisation {.unnumbered}
+
+T!O est issue d’une recherche sur l'*organisation de l’information* pour accompagner la *transformation des organisations *(Lacombe, 2021), qui a pris la forme d’une langue minimaliste pour gérer la complexité (Lacombe, 2023). Utilisée comme nouvelle méthode d’intelligence collective, elle s’inscrit dans le paradigme de la *robustesse *(Hamant, 2022), étant au service d’une *santé commune* -- naturelle, sociale, humaine, en interdépendance (Collard Dutilleul *et al.*, 2023) -- pour un bien vivre, *Buen Vivir* (Acosta, 2014). L’encadré 1 en donne une présentation succincte.
+
+**Encadré 1.** *Présentation succincte de T!O*
+
+T!O s’appuie sur la logique de l’énergie (Lupasco, 1951) qui considère un antagonisme entre actualisation et potentialisation, ainsi que leur intégration dans un équilibre dynamique instable (tiers inclus). T!O traduit cette logique en termes d'*attracteurs de forme*, modélisés par des opérateurs mathématiques, 3 attracteurs associés au processus de transformation et, symétriquement, 3 attracteurs associés à celui d’organisation. L’information est définie au croisement de ces deux processus, en s’appuyant sur le concept de *graine d’information*, unité élémentaire de sens, dont seulement 10 espèces (3x3+1) sont nécessaires et suffisantes pour construire toute représentation. La mise en œuvre des graines est résumée sur la figure 1 : T!O permet d’exprimer (informer !), construire ou co-construire (Organiser), puis partager et aligner des représentations, prenant en compte d’éventuelles divergences. Cette mise en commun enrichit en retour notre point de vue personnel (Transformer).
+
+![Figure 1. Principe de mise en œuvre de T!O](images/07-lacombe/Pictures/100000010000043800000224EF5CE468.png){width="100%" fig-align="center"}
+
+Les graines sont reliées par 6 types d'*interactions organiques*, dérivées des *interactions biotiques*, décrivant des relations entre des individus ou espèces dans un écosystème ou entre des individus d’une même population (relations inter et intra spécifiques). La relation de *corrélation *(neutralisme) est utilisée par défaut, la relation d'*opposition* est introduite en cas de divergence de points de vue.
+
+Si T!O dispose d’un système d’écriture à base de 60 logogrammes, 34 *percepts *et 26 *concepts*[^07-4], l’usage d’une partie des *percepts*, les *graines d’information*, est suffisant au démarrage, pour co-construire des représentations concrètes et opérationnelles. Utilisées pour organiser des connaissances, par exemple pour de la veille collaborative, de la gestion de projet, ou la co-construction de référentiels de bonnes pratiques, les graines ont trouvé des premières applications en tourisme (Lacombe, 2016), puis en pédagogie de l’orientation (Pélissier *et al.*, 2023; De Ceglie *et al.*, 2024) ainsi qu’en archéologie (Lacombe *et al.*, 2024).
+
+Rappelons en quelques points clés.
+
+-   T!O se distingue par la *concision *extrême de son vocabulaire puisque seuls dix termes appelés *graines d’information*, codées de 0 à 9, sont nécessaires pour décrire toute situation. Leur logique est illustrée dans la figure 2
+
+![Figure 2. Logique des 10 espèces de graines](images/07-lacombe/Pictures/100000010000041600000348BC506AC6.png){width="100%" fig-align="center"}
+
+-   Pour contextualiser cette abstraction, une étape préliminaire à son utilisation est la *traduction *des 10 codes dans le contexte d’usage. Le contexte général de l’archéo-jardin étant celui de la gestion de projet nous avons par exemple utilisé les termes et synonymes du tableau 1.
+
+|        |                            |                                                                |
+|--------|----------------------------|----------------------------------------------------------------|
+| Espèce | Termes & Synonymes         | Exemples                                                       |
+| 1      | individu, être vivant...   | chacun des intervenants                                        |
+| 2      | moment vécu                | chaque réunion de l’équipe interne, chaque atelier             |
+| 3      | ressource, ingrédient      | le site de la réserve archéologique, le cahier des charges     |
+| 4      | service, recette, méthode  | le futur service de gestion de l’archéo-jardin, T!O            |
+| 5      | projet                     | le projet d’archéo-jardin                                      |
+| 6      | équipe, groupe, communauté | l’équipe d’animation du projet, un groupe d’oiseaux migrateurs |
+| 7      | rôle, capacité, aptitude   | directeur actuel du CNMN-Château d’Espeyran                    |
+| 8      | déclencheur, décision      | signature de l’ORE                                             |
+| 9      | objectif, intention, but   | accueillir les vivants                                         |
+| 0      | concept, thème             | la biodiversité, le design, l’intelligence collective          |
+
+-   
+
+**Tableau 1.** *Traduction des codes des 10 espèces de graines et exemples*
+
+-   S’il n’existe pas de graine de lieu ni de temps, chacune des graines peut être contextualisée spatio-temporellement, ce qui peut amener à créer par exemple plusieurs graines semblables avec des périmètres et temporalités différentes (Exemple : rôle animateur).
+-   Les graines servent à construire des *graphes*, produisant un *langage non linéaire* puisqu’il n’existe pas d’ordre imposé dans la lecture d’un graphe.
+-   Ainsi, les graines offrent une *diversité de points d’entrées* dans la représentation. Une lecture par espèce de graines est également facilitée par la coloration. Les parcours des graphes sont multiples, fonction des intérêts des participants.
+-   L’enjeu est de produire des schémas de synthèse, qui ne contiennent que les informations utiles et servent de support à un *processus d’actualisation* itératif.
+
+Plusieurs points de vigilance sont à prendre en compte.
+
+-   Une graine représente une *unité sémantique* : un ET dans la formulation invite à un découpage en plusieurs graines
+-   Une *différence d’interprétation* de l’espèce ne constitue pas une erreur mais un point de vue différent qui peut converger en précisant le vocabulaire ou donner lieu à une divergence de représentations qui s’éclairent en développant un graphe à partir de cette opposition. La représentation accepte et respecte les différences, même si un choix doit être fait au final. L’exemple souvent donné est celui de l’arbre, codé 3 s’il est uniquement considéré comme une ressource (bois utilisé en combustion ou en construction) mais codé 1 s’il est perçu comme l’agent d’un service écosystémique.
+
+Le processus se découpe en différentes phases :
+
+-   Collecte de graines individuelle (pendant les séances, voire après à partir d’enregistrements)
+-   Groupement en ensembles logiques, avec fusion des éventuels doublons
+-   Construction du graphe, schéma organisé qui crée du sens, faisant émerger des primitives comme la séquence, l’arborescence, le cycle (Estivals, 2003).
+-   Présentation du résultat pour validation.
+-   Actualisation du schéma.
+
+Enfin, signalons quelques bonnes pratiques.
+
+-   Une gestion fine des *rôles* (graine 7) est primordiale pour le bon fonctionnement de l’organisation. Le parallèle avec le fonctionnement des équipes sportives est pertinent : les rôles sont divers, définis (objectif à atteindre, moyens, périmètre, temporalité, protocoles d’interactions), connus, confiés à des personnes aptes à les tenir (c’est-à-dire formées), les rôles critiques ont des remplaçants.
+-   Les *objectifs* (graines 9) apportent du sens au projet. Le sens étant personnel et construit, il doit faire l’objet d’une attention particulière et être régulièrement rappelé afin de capter d’éventuels changements.
+-   Il est recommandé de garder l'*historique* de construction des schémas pour tracer la progression de la transformation, même si seule la synthèse est présentée aux participants de la session suivante.
+-   La vérification de l’homogénéité de la répartition des espèces présentes sur le schéma permet de s’assurer de ne pas oublier des points essentiels. C’est une dimension heuristique de T!O.
+
+## Mise en œuvre et résultats {.unnumbered}
+
+Le projet s’est déroulé en trois phases : préparation, production, synthèse.
+
+### Préparation {.unnumbered}
+
+La préparation s’est faite suite à une présentation de T!O au directeur puis au prestataire, principalement réalisée sous la forme d’un cas d’application. Après présentation de la logique (cf. figure 1), elle a consisté à co-décrire le projet avec des graines d’information. Cette première prise de contact a mis en évidence l’importance des rôles dans l’organisation des ateliers. La caractérisation de ces graines a facilité l’identification des participants, renforcé leur légitimité et légitimé la rotation : en fonction de leur disponibilité, certains ont suivi les 4 ateliers, d’autres ne sont intervenus que partiellement.
+
+Les consultantes animatrices se sont appropriées la première ébauche produite lors de la formation, la synthétisant pour produire la figure 3. Ce schéma de présentation du projet sous forme de *graines d’information* a servi de support introductif à chacun des ateliers de production.
+
+![Figure 3. Présentation du projet à son démarrage](images/07-lacombe/Pictures/100000010000080000000374FEF1F9D5.png){width="100%" fig-align="center"}
+
+### Production {.unnumbered}
+
+La production s’est déroulée sous la forme de 4 ateliers mensuels d’une demi-journée, en présentiel. La figure 4 illustre la synthèse issue du premier atelier, porteur d’un triple objectif : se connaître, partager la méthode, initier des premiers échanges sur l’archéo-jardin.
+
+![Figure 4. Synthèse du premier atelier](images/07-lacombe/Pictures/1000000100000322000004740C319CA9.png){width="8.467cm" fig-align="center"}
+
+Après chaque atelier, deux à trois séances intermédiaires en ligne avec l’équipe de pilotage avaient pour objectif de produire la synthèse de l’atelier passé, de préciser l’objectif du suivant, et de préparer son organisation pratique. Un élément important dans la réussite du projet a sans doute été le déroulement sur site. Si pour le premier atelier, la visite de la réserve n’a constitué qu’une séquence de la matinée, les trois suivants se sont principalement déroulés sur site, l’occasion de s’imprégner de l’ambiance (activités humaines voisines, passage d’oiseaux migrateurs), des variations météorologiques (forte présence du vent, ensoleillement) et de l’évolution du couvert végétal.
+
+Autre point important, deux temps conviviaux d’échanges informels encadraient chaque atelier, un petit-déjeuner d’accueil et un buffet léger le midi, tous deux debout. De même les déplacement du site à la réserve, distante d’environ 500 m, se sont fait en marchant, donnant l’occasion de poursuivre les échanges.
+
+Le principal outil informatique utilisé fut un tableau blanc (Miro), en parallèle au logiciel de visioconférence. Quelques feuilles imprimées, des carnets et crayons étaient proposés aux participants pour noter ou dessiner leurs idées. Une captation audio des synthèses complétait les prises de notes de l’équipe de pilotage. Notons également qu’un axe low-tech dans la gestion du site a émergé du premier atelier.
+
+Le second atelier combinait l’usage de supports cartographiques représentant le terrain et la vue archéologique du site, avec des calques pour déployer des propositions mixant dessins et graines d’information. Ses objectifs étaient d’aborder les activités possibles sur le site, en s’appuyant sur les lignes directrices identifiées lors du premier. Les propositions collectées ont surtout permis de relever la nature cyclique du projet, comme l’illustre la figure 5.
+
+![Figure 5. Synthèse du second atelier](images/07-lacombe/Pictures/10000001000008000000034616F1ACEF.png){width="100%" fig-align="center"}
+
+Le troisième atelier s’est focalisé sur la spatialisation des activités, proposant plusieurs alternatives complémentaires. Ces propositions étaient compatibles avec la nature expérimentale du projet et son phasage, tel qu’identifié précédemment. La figure 6 présente la synthèse de l’atelier. On notera l’adjonction d’une carte et d’un schéma réalisées par deux participants.
+
+![Figure 6. Synthèse du troisième atelier](images/07-lacombe/Pictures/1000000100000590000003308D268576.png){width="100%" fig-align="center"}
+
+Le quatrième atelier avait pour objectif d’approfondir les propositions les plus pertinentes précédemment proposées. Il s’est tenu sur un espace aménagé sur un point d’intérêt présumé, à l’orée de la ripisylve, accessible par un chemin spécialement prototypé pour l’atelier 4, qui serpentait dans le champ. Un nom potentiel a été proposé par le collectif d’artistes, inspiré par un échange avec l’archéologue présent : « Saltus, le jardin du temps profond ». *Saltus *est l’un des trois grands modes d’occupation de l’espace hérités de la culture romaine. Désignant les landes, parcours et espaces du pastoralisme, il correspond à l’état actuel du terrain, succédant à l'*ager*, le champ cultivé, et précédent *silva*, la forêt[^07-5]. Ce nom fait par ailleurs écho à « Hortus, jardin d’inspiration romaine » du musée Arles Antique, dans la ville voisine.
+
+Parmi les points marquant de l’animation nous avons relevé ces qualités des animatrices :
+
+-   une agilité, illustrée par la capacité de réorganiser un atelier à son démarrage, en fonction de la disponibilité réduite de participants clés
+-   une distance adéquate entre cadrage (maîtrise du temps) et espace de liberté propice à la créativité des participants
+-   l’écoute, la bienveillance, sources d’une ambiance sereine et constructive
+
+### Synthèse {.unnumbered}
+
+La synthèse consiste en la rédaction du Cahier des charges, en cours de finalisation. Celui-ci sera présenté pour validation à l’ensemble des participants, puis servira de guide à la phase deux du projet. Celle-ci est déjà enclenchée suite aux bons retours des premiers ateliers. En effet, les traces laissées par les graines ont permis d’accélérer le processus de financement avec l’obtention de nouveaux crédits *recherche-action* pour travailler en 2026 sur, d’une part, de nouveaux outils de l'*Enseignement Artistique, Culturel et Écologique* (EACE) et, d’autre part, de commencer une phase opérationnelle pour débuter l’implémentation d’une haie forestière, premier élément de l’archéo-jardin. Après définition du profil de l’archéo-jardin, vient la définition des usages, via l’EACE et toujours avec T!O, qui se présente donc comme un nouveau paradigme de conception.
+
+## Vers un nouveau paradigme de conception {.unnumbered}
+
+Si les racines de T!O sont à chercher du côté du pragmatisme de Dewey et du constructivisme de Piaget et Vygotsky, ce langage s’inscrit pleinement dans les nouveaux courants de la systémique, qui intègre des notions comme l’ago-antagonisme de Bernard-Weil et d’autopoïèse de Varela. Mixant sensibilité et intelligibilité, le projet a fait sens. Il a permis la satisfaction des participants et a conduit à une production structurée et modulaire, qui garde ouverte des options, s’inscrivant ainsi dans le paradigme de la *robustesse*. Afin de renforcer ce positionnement et sécuriser de futurs déploiements, nous appliquons un *test de robustesse*. Pour cela nous proposons une analyse plus poussée des conditions initiales ainsi qu’une confrontation aux travaux d’experts en design de l’intelligence collective.
+
+### Conditions initiales {.unnumbered}
+
+La réussite[^07-6] de ce projet est évidemment multifactorielle. L’équipe projet considère que T!O a apporté, en plus d’une dimension ludique et heuristique, un guidage structurant, en particulier avec les notions centrales de *rôles *et d'*objectifs*. Précisons ce point précédemment évoqué. La distinction franche entre le rôle et la personne qui l’incarne offre plusieurs avantages. Les personnes invitées le sont d’après leur rôle, et acquièrent ainsi une légitimité dans leur domaine. Cela permet de pallier une faible disponibilité des participants. Ce renouvellement offre aussi une variété de points de vue pour un même rôle. L’équipe de pilotage peut s’appuyer sur les rôles, recadrer les rôles au lieu des personnes, en identifiant trois formes d’incarnation, trois des interactions organiques de T!O : la *corrélation* (\--), relation neutre recherchée, l'*unisson* (\<\>) également bénéfique si elle ne conduit pas à un surinvestissement qui peut conduire à un détachement douloureux lorsque la mission s’achève, l'*opposition* (\>\<) qui peut être lié à un manque de formation ou à une surcharge.
+
+### Design de l’intelligence collective {.unnumbered}
+
+Sur ce second point, nous faisons référence aux travaux du *Laboratoire de Design de l’Intelligence Collective* (CIDL) de l'*Institut de technologie du Massachusetts* (MIT), institut de recherche américain et université[^07-7]. Spécialisé dans les domaines de la science et de la technologie, il intègre la dimension humaine tant au niveau social que psychologique. La figure 7 représente ainsi les 5 processus cognitifs à l’œuvre dans un comportement dit intelligent, qu’ils soient individuels ou collectifs. (Malone, 2018:82)
+
+![Figure 7. Processus cognitifs supports de l’intelligence (traduction de l’auteur)](images/07-lacombe/Pictures/10000001000004B30000021FDA3D5687.png){width="100%" fig-align="center"}
+
+Notons que ce schéma est en mesure de représenter plusieurs formes d’intelligence selon les prédominances de l’un ou l’autre de ces processus. Pour modéliser le design de l’intelligence collective, le CIDL s’appuie sur un enchaînement de « dynamiques de conception » (*design moves*) dont l’ordre dépend du problème à résoudre. Il en distingue trois basiques que nous traduisons par le focus (*zoom-in*), la perspective (*zoom-out*), et l’analogie. Signalons qu’ils correspondent aux effets des trois *attracteurs de transformation* de T!O, respectivement le *réducteur *(-), le *multiplicateur *(×) et l'*intégrateur* (∫). Ce dernier établit un équilibre dynamique instable (comme une analogie), en intégrant les deux précédents, sources de dynamiques centripètes, homogénéisantes, et centrifuges, hétérogénéisantes. Le CIDL considère également trois « dynamiques de conception » de niveau *supermind*. Ce terme, difficilement traduisible en français, qualifie un groupe d’individus agissant ensemble d’une manière qui semble intelligente. Le design de ces collectifs s’appuie sur trois stratégies complémentaires : "groupifier" (*groupify*), "cognifier" (*cognify*), "technifier" (*technify*) (MIT CCI, 2021). "Groupifier" répond à la question « Quels types de groupes pourraient atteindre l’objectif ? ». Cela consiste à faire appel à un groupe dont le mode de décision prendra différentes formes selon sa structure : hiérarchie, démocratie, marché, communauté, écosystème. Par exemple, les décisions de la communauté sont prises par une sorte de consensus informel fondé sur des normes et des réputations communes. Notons que l’évolution des groupes a permis d’élargir et d’ajuster les contributions, même si le mode de gouvernance était invariant. "Cognifier" répond à la question « Quels processus cognitifs sont nécessaires pour atteindre l’objectif ? ». Cela consiste à se concentrer sur l’un des 5 processus cognitifs, supports de l’intelligence (cf. supra). Notons que le déroulement des ateliers *in situ* a permis de solliciter différents sens, et que l’historique des schémas, conservant la trace des apports successifs, facilite l’apprentissage. "Technifier" répond à la question « Comment les technologies pourraient-elles aider à atteindre l’objectif ? ». Cela consiste par exemple à utiliser des capteurs de sensibilité plus fine que celle de l’humain, des mémoires de plus grande capacité et fidélité que la mémoire humaine, et des capacités de calculs supérieures, servant à analyser les nombreuses données (*big data*) des interconnexions numériques (*Réseaux Sociaux* pour les liens entre individus et *Objets Connectés* pour les liens à l’environnement). Cette sixième dynamique a volontairement très peu été sollicitée dans le projet, qui donnait la priorité à l’humain. Rappelons que les effets des approches techniques sur la gestion de groupes sont bien documentés aujourd’hui. Le champ d’application économique a ainsi donné lieu à l’économie de l’attention, qui évolue vers une économie de l’intention (Chaudhary et Penn, 2024). Dans les années 2010, ce champ s’est étendu au politique, déployé par les ingénieurs du chaos (Da Empoli, 2019). Pour atteindre les objectifs associés, maximiser les gains ou se faire élire, les méthodes employées s’appuient sur les biais cognitifs, afin d’obtenir un engagement dans le sens souhaité. Or l’engagement se produit autant sur un accord qu’un désaccord. Or comme ce dernier accélère la diffusion, il est favorisé par les algorithmes, rendant ce techno système toxique. De plus, la direction induite sera profitable à un individu ou à un groupe, de taille variable. C’est là que le contradictoire entre en jeu, générant des interactions organiques, relations que T!O modélise : l'*appropriation* (\<\<) par les uns conduit à la *privation *(\<\<) pour les autres, elle appelle un comportement de *domination *(-\<) des premiers, intrinsèquement liée à la *soumission* (\>-) des derniers. De tout cela, nous retenons deux effets. Celui de l’intelligence en général, qui peut être autant constructif que destructif. Celui de l’intelligence collective en particulier qui émerge par alignement des intentions d’un accord, tout autant implicite qu’explicite, favorisant le collectif à la source de ces interactions, au détriment des autres.
+
+C’est pourquoi il est semble pertinent d’adopter le point de vue des neurosciences : « En neuroscience, on parle d’ailleurs plutôt d’aptitudes que d’intelligence. » (Karaki, 2025). Et celles-ci sont multiples (Bridle, 2023). Le design de l’intelligence consiste alors à *architecturer des aptitudes*, qui se traduit par *organiser des graines d’information* dans la langue T!O.
+
+### Architecturer des aptitudes {.unnumbered}
+
+C’est là que nous retrouvons les 3 composantes principales du processus : la sélection des *graines d’information* pertinentes pour construire les représentations des participants, l’identification des *interactions organiques* associées permettant de caractériser d’éventuels conflits (usage très limité sur ce projet), puis tester la robustesse des représentations sous l’influence des *attracteurs de forme*. Le *test de robustesse* a pour objectif de s’adapter à un monde fluctuant, ces attracteurs sont générateurs des dynamiques organisationnelles (recherche de stabilité) et transformationnelles (déstabilisation). Notons la neutralité axiologique du dispositif, qui peut être utilisé avec différentes intentions. Si nous avons poursuivi celle de bienveillance, nous manquons de recul pour mesurer la pertinence de nos actions, et les effets systémiques, surtout ceux à long terme. T!O codifie ce rapport par deux *interactions organiques* antagonistes, l'*effection* (-\>) et l'*affection* (\<-). La première correspond à la relation causale. La seconde est propre au fonctionnement interne du vivant, et généralement occultée par les intermédiations techniques. Refaire le bilan de l’intelligence (Valéry, 2011) à l’heure de la prédominance des algorithmes nous donnerait une vision contrastée du rôle des codes (Lacombe, 2024) et des bienfaits de la technologie. Une piste d’amélioration consiste à alors à travailler explicitement la composante affective. Les acquis des mouvements féministes non violents (Starhawk, 2015) et de l’écologie profonde (Macy, 2021) sont de potentielles sources d’inspiration.
+
+## Conclusion {.unnumbered}
+
+L’expérimentation conduite au château d’Espeyran dans le cadre de son *Obligation Réelle Environnementale* a posé la question de l’opérationnalité d’un nouveau langage organisationnel qui s’inscrit dans le paradigme de la robustesse. Cet article expose la méthode T!O, rend compte d’un cas d’application, à la croisée de l’archéologie, de la biodiversité et de la gestion d’un site patrimonial, et questionne le design de l’intelligence collective au regard de cette nouvelle méthode.
+
+La première étape de ce projet exploratoire s’achève dans les délais, avec l’obtention d’un cahier des charges porté par un collectif enthousiaste. Le Ministère de la Culture a renouvelé son soutien en finançant une première phase opérationnelle. Ce projet a également vocation à essaimer dans le réseau des sites archéologiques de la région, voire d’autres sites culturels. La licence creative commons CC-BY-SA 4.0 de T!O et la production d’un livrable au statut de commun devraient faciliter cette diffusion.
+
+Malgré l’apparent succès de cette expérimentation, dont nous avons noté des causes multifactorielles, il pourrait être tentant d’associer à ce projet une réflexion sur l’apport conjoint des humains et des ordinateurs pour améliorer le design de l’intelligence collective (Malone, 2018). La reformulation des intelligences en aptitudes conduit cependant à être prudent sur les transferts opérés entre celles de l’humain et celles de la machine. Une aptitude ne s’acquiert et se développe que si elle est sollicitée. Cette approche pose également la question du coût environnemental et financier, et de la compatibilité avec le contexte de l’ORE. Les gains de temps sont liés à la perte d’autonomie, il s’agit d’équilibrer performance et robustesse. L’IA nous donne accès à une mémoire, mais la fiabilité de celle-ci dépend de la qualité de ses sources, et la construction de sens à partir de cette mémoire restent à la charge de l’humain.
+
+## Bibliographie {.unnumbered .bibliographie}
+
+-   Acosta, A. (2014). *Le Buen Vivir*. Utopia.
+-   Aït-Touati F., Arènes A., Grégoire A. (2019). *Terra Forma, Manuel de cartographies potentielles*. B42.
+-   Alexander C. (2002). *The Nature of Order, The Phenomenon of Life*. CFES.
+-   Barruol G., Py M. (1978). « Recherches récentes sur la ville antique d’Espeyran à Saint-Gilles-du-Gard ». *Revue archéologique de Narbonnaise*. Tome 11, p. 19-100.\
+    [*https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023*](https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023)
+-   Bertrand G., Favard M., dir. (2014). *Poïetique du design, Vers des nouveaux paradigmes de la conception ?* L’Harmattan.
+-   Bridle J. (2023), *Toutes les intelligences du monde*. Seuil.
+-   Browayes C. (2019). *La matérialité à l’ère digitale. L’humain connecté à la matière*. PUG.
+-   Chaudhary Y., Penn J. (2024). « Beware the Intention Economy: Collection and Commodification of Intent via Large Language Models ». *HDSR, Harvard Data Science Review*. MIT Press.\
+    [*https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1*](https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1)
+-   CIDL, Collective Intelligence Design Lab (2021). *Supermind Design Primer*. MIT CCI, Center for Collective Intelligence.
+-   Collard Dutilleul F., Negrutiu, I., Hamant, O. (2023). *Manifeste pour une santé commune.* Utopia.
+-   Da Empoli G. (2019). *Les ingénieurs du chaos*. Gallimard.
+-   De Ceglie, A. , Pelissier, C., Moutouh J.-A. (2024). *Quand le numérique amène l’apprenant à se construire une orientation au quotidien : un modèle théorique, des cartes heuristiques et des graphes pour aider à s’orienter.* Ludovia 21, Ax-les-Thermes.
+-   Descola P. (2005). *Par-delà nature et culture*. Gallimard.
+-   Estivals R. (2003). *Théorie générale de la schématisation, tome 2. Sémiotique du schéma*. L’Harmattan.
+-   FNH, Fondation pour la Nature et l’Homme (2015). *Démocratie Participative : guide des outils pour agir*. [*https://www.fnh.org/guide-democratie-participative/*](https://www.fnh.org/guide-democratie-participative/)
+-   Frechin J.-L. (2024). *Le design des choses à l’heure du numérique et de l’intelligence artificielle*. Fyp.
+-   Guillaud H. (2025). « De la matérialisation des données ». Blog *Dans les Algorithmes*. [*https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/*](https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/)
+-   Guillaud H. (2025). « Design vs IA, la grande rivalité »*.* Blog *Dans les algorithmes*.\
+    [*https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/*](https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/)
+-   Hamant O. (2022). *La Troisième Voie du vivant*. Odile Jacob.
+-   Harvey P.L. (2006). « Design communautique et coopération organisationnelle », *Intelligence collective*. Presses des Mines. p.81-107.
+-   Karaki S. (2025) « Le social est incalculable », interview de H. Guillaud. Blog *Dans les algorithmes*.\
+    [*https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/*](https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/)
+-   Lacombe, E. (2016). Sous les algorithmes, des « Graines d’Information » : ouvrir le design numérique à un réseau d’acteurs du tourisme, *Sciences du Design*, n° 4, p.51-62.
+-   Lacombe, E. (2021). Transformation numérique des organisations en réseau : les potentiels d’une schématisation dynamique de l’information. *Thèse*. Université Bordeaux-Montaigne.
+-   Lacombe, E. (2023). « Vers un langage pour exprimer la complexité, Exemple d’usage, l’analyse des relations entre l’individu et le groupe », *Langage et pensée complexe*, *LHUMAINE*, n°2.
+-   Lacombe, E., Lukas, D., Durost, S. (2024). « The transformation of an archaeological community and its resulting representations in the context of the co-development of open Archaeological Information Systems ». *Peer Community In Archeology*, CAA 50, Amsterdam.
+-   Lacombe E. (2024). « Les sens du code. La formidable métamorphose numérique ». *Engagement(s) et citoyenneté(s) numériques*. Presses des Mines. p.131-150.
+-   Lévy P. (1990). *Les technologies de l’intelligence. L’avenir de la pensée à l’ère informatique*. Seuil.
+-   Lupasco, S. (1951). *Le principe d’antagonisme et la logique de l’énergie.* Hermann.
+-   Macy J. (2021). Ecopsychologie pratique et rituels pour la Terre. Revenir à la vie. Souffle d’Or.
+-   Malone T. , Bernstein M. (2015). *Handbook of Collective Intelligence*. MIT Press.
+-   Malone T. (2018). *Superminds*. *The Surprising Power of People and Computers Thinking Together.* MIT Press.
+-   Meadows D., Meadows D., Randers J. (2017). *Les limites à la croissance (dans un monde fini)*. Rue de l’échiquier.
+-   Marsan C., Simon M., Lavens J., Chapelle G., Saint Girons S., Gérard T. E. Julien E (2014). *L’intelligence collective. Co-créons en conscience le monde de demain*. Yves Michel.
+-   Morel C. (2002). *Les décisions absurdes*. Gallimard.
+-   Pélissier, C. , Lacombe, E. , Moutouh, J.-A. (2023). Comment accompagner l’individu dans une démarche réflexive pour un choix de parcours de formation ? Colloque individu et formation, une relation en complexité, INSPE Bourgogne, Dijon.
+-   Starhawk (2015). *Rêver l’obscur. Femmes, magie et politique*. Cambourakis.
+-   Valéry P. (2011). *Le bilan de l’intelligence*. Allia.
+
+[*https://cci.mit.edu/research/cidesignlab/*](https://cci.mit.edu/research/cidesignlab/)
+
+*ibid*.
+
+[*https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence*](https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence)
+
+Si ce découpage évoque la théorie CK de l’équipe d’Armand Hatchuel, sa genèse et son usage s’en différencient.
+
+[*https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva*](https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva)
+
+Critères : projet terminé dans les délais, les budgets et avec les résultats escomptés.
+
+Considérée comme une des meilleures du monde : https://www.topuniversities.com/world-university-rankings/2024
+
+[^07-1]:
+
+[^07-2]:
+
+[^07-3]:
+
+[^07-4]:
+
+[^07-5]:
+
+[^07-6]:
+
+[^07-7]:

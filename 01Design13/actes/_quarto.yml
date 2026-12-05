@@ -1,0 +1,77 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Design de l'intelligence"
+  subtitle: "Actes de 01D.13 — 13e colloque international sur les sciences et technologies de la conception"
+  author:
+    - "Sous la direction de Khaldoun ZREIK & Samuel SZONIECKY"
+  publisher: "Europia Productions"
+  date: "2026"
+  chapters:
+    - index.qmd
+    - chapitres/00-introduction.qmd
+    - part: "Penser l'intelligence : cognition, abduction, épistémologie"
+      chapters:
+        - chapitres/02-blanes.qmd
+        - chapitres/10-pequignot.qmd
+        - chapitres/12-sauvage.qmd
+    - part: "IA générative : discours, apprentissages et métiers"
+      chapters:
+        - chapitres/01-ben-amor.qmd
+        - chapitres/08-mace.qmd
+        - chapitres/09-noy.qmd
+        - chapitres/11-perea.qmd
+    - part: "Co-concevoir avec les acteurs : éthique, organisations, soin"
+      chapters:
+        - chapitres/03-bonu.qmd
+        - chapitres/04-choquet.qmd
+        - chapitres/05-duque-buitrago.qmd
+        - chapitres/06-ellouze.qmd
+    - part: "Intelligences collectives et écosystèmes hybrides"
+      chapters:
+        - chapitres/07-lacombe.qmd
+        - chapitres/13-szoniecky.qmd
+
+lang: fr
+bibliography: references.bib
+csl: style/apa-fr.csl
+number-sections: false
+toc: true
+toc-depth: 1
+toc-title: "Table des matières"
+crossref:
+  fig-prefix: Figure
+  tbl-prefix: Tableau
+filters:
+  - style/auteurs.lua
+  - style/index.lua
+
+format:
+  pdf:
+    documentclass: scrbook
+    classoption: [twoside, openright, fontsize=10pt]
+    pdf-engine: xelatex
+    # Futura est la police des actes 01D.12. Sur Mac, remplacer par « Futura » ;
+    # TeX Gyre Adventor est l'équivalent libre utilisé par défaut.
+    mainfont: "TeX Gyre Adventor"
+    linestretch: 1.15
+    geometry:
+      - paperwidth=160mm
+      - paperheight=240mm
+      - inner=20mm
+      - outer=18mm
+      - top=22mm
+      - bottom=25mm
+    colorlinks: true
+    linkcolor: black
+    urlcolor: "01D13cyan"
+    include-in-header: style/01d.tex
+    mermaid-format: png
+    fig-width: 4.5
+    fig-height: 5
+    keep-tex: true
+  docx:
+    reference-doc: style/reference.docx
+    toc: true

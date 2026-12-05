@@ -1,0 +1,209 @@
+
+::: {#fig-RaisonTrajectiveEcrireArticleScientifique}
+```{mermaid}
+flowchart TD
+
+    raisonTrajective64547["Ecrire un article scientifique"];
+
+    subgraph sgphysiques[Dimensions physiques];
+    physiques64694("Ordinateur de bureau")
+        physiques64693("Document texte")
+        physiques65095("Paroles")
+        
+    subgraph sgcribles[cribles];
+    criblestxt_64696_0[["Traitement de texte"]]
+        criblestxt_64696_1[["Moteur de recherche Web"]]
+        criblestxt_64721_0[["Visual Studio Code"]]
+        criblestxt_64721_1[["Copilot"]]
+        cribles66461[["Conférence scientifique"]]
+        end
+            end
+        
+    subgraph sgactants[Dimensions actants];
+    actants64692{{"Gemini"}}
+        actants64691{{"Auteur d'un article scientifique"}}
+        actants64722{{"Visual Studio - Copilot"}}
+        actants65094{{"Communauté scientifique"}}
+        end
+        
+    subgraph sgconcepts[Dimensions concepts];
+    conceptstxt_64696_0(("ecrire"))
+        conceptstxt_64696_1(("lire"))
+        conceptstxt_64696_2(("analyser"))
+        conceptstxt_66463_0(("IA générative"))
+        conceptstxt_66463_1(("propose"))
+        conceptstxt_66463_2(("texte"))
+        concepts2805(("informer"))
+        end
+        sgphysiques --> sgactants
+    sgactants --> sgconcepts
+    raisonTrajective64547-->|10|PE_64549[Rédiger une proposition d'article] 
+    
+    PE_64549 PE_64549_PO_Agir_64@==> PO_Agir@{icon: "fa:bolt", form: "square", label: "Agir", pos: "t", h: 60 }
+                PE_64549_PO_Agir_64@{ animate: true }
+                
+    PO_Agir AgirPO_64696@==> PO_64696@{shape: paper-tape, label: "Définir un contexte avec Gemini"} 
+                AgirPO_64696@{ animate: true }
+                
+    PO_64696 linkPO_64696_64696_txt_64696_0@==> conceptstxt_64696_0
+linkPO_64696_64696_txt_64696_0@{ animate: true }
+
+    PO_64696 linkPO_64696_64696_txt_64696_1@==> conceptstxt_64696_1
+linkPO_64696_64696_txt_64696_1@{ animate: true }
+
+    PO_64696 linkPO_64696_64696_txt_64696_2@==> conceptstxt_64696_2
+linkPO_64696_64696_txt_64696_2@{ animate: true }
+
+    PO_64696 linkPO_64696_64696_64692@==> actants64692
+linkPO_64696_64696_64692@{ animate: true }
+
+    actants64692 linkPO_64696_64692_txt_64696_0@==> criblestxt_64696_0
+linkPO_64696_64692_txt_64696_0@{ animate: true }
+
+    actants64692 linkPO_64696_64692_txt_64696_1@==> criblestxt_64696_1
+linkPO_64696_64692_txt_64696_1@{ animate: true }
+
+    criblestxt_64696_0 linkPO_64696_txt_64696_0_64694@==> physiques64694
+linkPO_64696_txt_64696_0_64694@{ animate: true }
+
+    criblestxt_64696_0 linkPO_64696_txt_64696_0_64693@==> physiques64693
+linkPO_64696_txt_64696_0_64693@{ animate: true }
+
+    criblestxt_64696_1 linkPO_64696_txt_64696_1_64694@==> physiques64694
+linkPO_64696_txt_64696_1_64694@{ animate: true }
+
+    criblestxt_64696_1 linkPO_64696_txt_64696_1_64693@==> physiques64693
+linkPO_64696_txt_64696_1_64693@{ animate: true }
+
+    PE_64549 PE_64549_PO_Agir_50@==> PO_Agir
+                PE_64549_PO_Agir_50@{ animate: true }
+                
+    PO_Agir AgirPO_64686@==> PO_64686@{shape: paper-tape, label: "Définir un contexte manuellement"} 
+                AgirPO_64686@{ animate: true }
+                
+    PO_64686 linkPO_64686_64686_txt_64696_0@==> conceptstxt_64696_0
+linkPO_64686_64686_txt_64696_0@{ animate: true }
+
+    PO_64686 linkPO_64686_64686_txt_64696_1@==> conceptstxt_64696_1
+linkPO_64686_64686_txt_64696_1@{ animate: true }
+
+    PO_64686 linkPO_64686_64686_txt_64696_2@==> conceptstxt_64696_2
+linkPO_64686_64686_txt_64696_2@{ animate: true }
+
+    PO_64686 linkPO_64686_64686_64691@==> actants64691
+linkPO_64686_64686_64691@{ animate: true }
+
+    actants64691 linkPO_64686_64691_txt_64696_0@==> criblestxt_64696_0
+linkPO_64686_64691_txt_64696_0@{ animate: true }
+
+    actants64691 linkPO_64686_64691_txt_64696_1@==> criblestxt_64696_1
+linkPO_64686_64691_txt_64696_1@{ animate: true }
+
+    criblestxt_64696_0 linkPO_64686_txt_64696_0_64694@==> physiques64694
+linkPO_64686_txt_64696_0_64694@{ animate: true }
+
+    criblestxt_64696_0 linkPO_64686_txt_64696_0_64693@==> physiques64693
+linkPO_64686_txt_64696_0_64693@{ animate: true }
+
+    criblestxt_64696_1 linkPO_64686_txt_64696_1_64694@==> physiques64694
+linkPO_64686_txt_64696_1_64694@{ animate: true }
+
+    criblestxt_64696_1 linkPO_64686_txt_64696_1_64693@==> physiques64693
+linkPO_64686_txt_64696_1_64693@{ animate: true }
+
+    PE_64549 PE_64549_PO_Agir_100@==> PO_Agir
+                PE_64549_PO_Agir_100@{ animate: true }
+                
+    PO_Agir AgirPO_64721@==> PO_64721@{shape: paper-tape, label: "Définir un contexte avec Gemini - Visual Studio - Copilot"} 
+                AgirPO_64721@{ animate: true }
+                
+    PO_64721 linkPO_64721_64721_txt_64696_0@==> conceptstxt_64696_0
+linkPO_64721_64721_txt_64696_0@{ animate: true }
+
+    PO_64721 linkPO_64721_64721_txt_64696_1@==> conceptstxt_64696_1
+linkPO_64721_64721_txt_64696_1@{ animate: true }
+
+    PO_64721 linkPO_64721_64721_txt_64696_2@==> conceptstxt_64696_2
+linkPO_64721_64721_txt_64696_2@{ animate: true }
+
+    PO_64721 linkPO_64721_64721_64692@==> actants64692
+linkPO_64721_64721_64692@{ animate: true }
+
+    PO_64721 linkPO_64721_64721_64722@==> actants64722
+linkPO_64721_64721_64722@{ animate: true }
+
+    actants64692 linkPO_64721_64692_txt_64721_0@==> criblestxt_64721_0
+linkPO_64721_64692_txt_64721_0@{ animate: true }
+
+    actants64692 linkPO_64721_64692_txt_64721_1@==> criblestxt_64721_1
+linkPO_64721_64692_txt_64721_1@{ animate: true }
+
+    criblestxt_64721_0 linkPO_64721_txt_64721_0_64694@==> physiques64694
+linkPO_64721_txt_64721_0_64694@{ animate: true }
+
+    criblestxt_64721_0 linkPO_64721_txt_64721_0_64693@==> physiques64693
+linkPO_64721_txt_64721_0_64693@{ animate: true }
+
+    criblestxt_64721_1 linkPO_64721_txt_64721_1_64694@==> physiques64694
+linkPO_64721_txt_64721_1_64694@{ animate: true }
+
+    criblestxt_64721_1 linkPO_64721_txt_64721_1_64693@==> physiques64693
+linkPO_64721_txt_64721_1_64693@{ animate: true }
+
+    actants64722 linkPO_64721_64722_txt_64721_0@==> criblestxt_64721_0
+linkPO_64721_64722_txt_64721_0@{ animate: true }
+
+    actants64722 linkPO_64721_64722_txt_64721_1@==> criblestxt_64721_1
+linkPO_64721_64722_txt_64721_1@{ animate: true }
+
+    PE_64549 PE_64549_PO_Raisonner_64@==> PO_Raisonner@{icon: "fa:bolt", form: "square", label: "Raisonner", pos: "t", h: 60 }
+                PE_64549_PO_Raisonner_64@{ animate: true }
+                
+    PO_Raisonner RaisonnerPO_66463@==> PO_66463@{shape: paper-tape, label: "Gemini propose un texte"} 
+                RaisonnerPO_66463@{ animate: true }
+                
+    PE_64549-->|Avant|PE_65096[Etre informé d'un appel à communication] 
+    
+    PE_65096 PE_65096_PO_Discerner_90@==> PO_Discerner@{icon: "fa:bolt", form: "square", label: "Discerner", pos: "t", h: 60 }
+                PE_65096_PO_Discerner_90@{ animate: true }
+                
+    PO_Discerner DiscernerPO_65093@==> PO_65093@{shape: paper-tape, label: "Etre informer par sa communauté"} 
+                DiscernerPO_65093@{ animate: true }
+                
+    PO_65093 linkPO_65093_65093_65095@==> physiques65095
+linkPO_65093_65093_65095@{ animate: true }
+
+    physiques65095 linkPO_65093_65095_66461@==> cribles66461
+linkPO_65093_65095_66461@{ animate: true }
+
+    cribles66461 linkPO_65093_66461_65094@==> actants65094
+linkPO_65093_66461_65094@{ animate: true }
+
+    cribles66461 linkPO_65093_66461_64691@==> actants64691
+linkPO_65093_66461_64691@{ animate: true }
+
+    actants65094 linkPO_65093_65094_2805@==> concepts2805
+linkPO_65093_65094_2805@{ animate: true }
+
+    actants64691 linkPO_65093_64691_2805@==> concepts2805
+linkPO_65093_64691_2805@{ animate: true }
+
+    raisonTrajective64547-->|20|PE_64548[Répondre à un appel à proposition] 
+    
+    raisonTrajective64547-->|30|PE_64677[Ecrire un article scientifique] 
+    
+    raisonTrajective64547-->|40|PE_64678[Publier un document] 
+    
+    
+    linkStyle 3,4,5,6,7,8,9,10,11,12,13,14,42,43 stroke:#f4c92b,stroke-width:4px;    
+    
+    linkStyle 15,16,17,18,19,20,21,22,23,24,25,26 stroke:#95fb51,stroke-width:4px;    
+    
+    linkStyle 27,28,29,30,31,32,33,34,35,36,37,38,39,40,41 stroke:#900c00,stroke-width:4px;    
+    
+    linkStyle 45,46,47,48,49,50,51,52 stroke:#ba2208,stroke-width:4px;    
+```
+
+Diagramme des pulsations existentielles pour la raison trajective : Ecrire un article scientifique
+:::
+                    
