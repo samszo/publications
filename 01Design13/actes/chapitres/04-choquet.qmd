@@ -4,8 +4,8 @@
 Isabelle CHOQUET (1) et Anne ROUSSEAU (2)
 
 1 Ichec Management School Bruxelles
-2 UCLouvain & Ichec Management School Bruxelles.
 
+2 UCLouvain & Ichec Management School Bruxelles.
 :::
 
 ::: {.resume}
@@ -58,7 +58,7 @@ Ce management responsable constitue donc une logique managériale alternative fa
 
 Josserand et Perret (2000) soulignent quant à eux, la diversité des « réponses » apportées aux paradoxes organisationnels. Ces auteurs cherchent à comprendre comment les organisations naviguent à travers les paradoxes inhérents à la vie organisationnelle et leurs implications en termes de pratiques managériales. En ce sens, ils rappellent que les paradoxes sont des éléments contradictoires mais interconnectés, qui existent simultanément et persistent dans le temps (Smith et al., 2017). Il n’y a donc pas lieu de les supprimer mais de « vivre avec » et d’y « faire face ». Ils identifient ainsi plusieurs réponses possibles telles que la différenciation qui consiste à séparer les éléments contradictoires temporellement ou spatialement pour gérer les tensions ou encore l’oscillation, qui consiste à alterner entre les éléments contradictoires au fil du temps pour répondre aux différents besoins. Leurs travaux sont synthétisés dans le tableau ci-dessous :
 
-![](images/04-choquet/figure-1.png){width="100%" fig-align="center"}
+![](images/04-choquet/Pictures/10000000000003B10000015FB8A9FF48.png){width="100%" fig-align="center"}
 
 *Source : Josserand et Perret, 2000*
 
@@ -66,7 +66,7 @@ Dès lors une des traductions concrètes de ce management responsable tient en l
 
 Au vu de sa définition et de ses caractéristiques, les intelligences multiples sont partie intégrante du management responsable ce qui pourrait laisser à penser un lien évident avec l’intelligence artificielle (IA). Toutefois il nous semble opportun de soulever la question des compatibilités considérant les avancées du mouvement dit de l’IA responsable dont les principales productions ont été synthétisées par Jeannin (2020). L’auteure met en exergue le fait que : « *Les années 2015-2016 apparaissent comme des années charnières en matière d’éthique et d’IA, sonnant le point de départ d’une série d’initiatives concrètes et foisonnantes de la part d’acteurs multiples* » (Jeannin, 2020, p. 116) qu’elle synthétise dans le tableau repris ci-dessous :
 
-![](images/04-choquet/figure-2.png){width="100%" fig-align="center"}
+![](images/04-choquet/Pictures/1000000100000422000002B7F6FDB5EB.png){width="100%" fig-align="center"}
 
 *Source : Jeannin H., 2020, p. 116*
 
@@ -288,7 +288,7 @@ Josserand, E., & Perret, V. (2000). Logiques et enjeux des pratiques organisatio
 
 Kemp, R., & Loorbach, D. (2006). Transition management: a reflexive governance approach. In *Reflexive governance for sustainable development*. Edward Elgar Publishing.
 
-Koenig G., Vandangeon-Derumez I., Marty M-C., Auroy Y., Dumond J-P. (2016) Le respect des règles élémentaires : enjeu d’un management dialogique, habilitant et disciplinant, Revue *M@n@gement*/1 (Vol. 19), pages 1 à 45
+Koenig G., Vandangeon-Derumez I., Marty M-C., Auroy Y., Dumond J-P. (2016) Le respect des règles élémentaires : enjeu d’un management dialogique, habilitant et disciplinant, Revue *M\@n\@gement*/1 (Vol. 19), pages 1 à 45
 
 Laasch, O., & Conaway, R. N. (2015). *Principles of responsible management:: glocal sustainability, responsibility, ethics*. Cengage.
 

@@ -1,0 +1,15 @@
+/* Version html du livre : reprend les codes des actes 01D (petites capitales, cyan). */
+:root { --cyan-01d: #00A6D6; }
+a { color: var(--cyan-01d); }
+h1.title, h2, h3 { font-variant: small-caps; }
+.auteurs { text-align: center; margin: 1.5em 0 2em; }
+.auteurs > p { font-variant: small-caps; font-size: 1.15em; margin-bottom: .3em; }
+.auteurs .affiliation p { font-size: .85em; color: #555; margin: 0; }
+.resume, .motscles, .abstract, .keywords { font-size: .92em; margin: 1em 0; }
+.a-completer { background: #fff36b; }
+.idx:target { background: #cdeffa; outline: 2px solid var(--cyan-01d); }
+#index-ouvrage .lettre { margin-top: 1.2em; border-bottom: 1px solid #ccc; color: var(--cyan-01d); }
+#index-ouvrage dt { font-weight: 600; margin-top: .5em; }
+#index-ouvrage dd { margin: 0 0 0 1.2em; font-size: .92em; }
+#index-ouvrage .sous { display: block; font-style: italic; margin-top: .2em; }
+#index-ouvrage .sous + .ref, #index-ouvrage .sous ~ .ref { margin-left: 1.2em; }

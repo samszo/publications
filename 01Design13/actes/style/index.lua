@@ -2,7 +2,10 @@
 -- reçoit une marque \index{Entrée}. Les titres, légendes, notes et bibliographies sont exclus.
 local terms = {}
 local function load()
-  local f = io.open("index_termes.yml"); if not f then return end
+  -- le html est rendu depuis le dossier du chapitre, le pdf depuis la racine du projet
+  local dir = quarto and quarto.project and quarto.project.directory
+  local f = io.open("index_termes.yml") or (dir and io.open(dir .. "/index_termes.yml")) or io.open("../index_termes.yml")
+  if not f then return end
   for line in f:lines() do
     local key, vals = line:match('^"(.-)":%s*%[(.*)%]')
     if key then
@@ -53,8 +56,16 @@ local function mark(inlines)
           end
         end
         if ok then
-          for x = i, last do out:insert(inlines[x]) end
-          out:insert(pandoc.RawInline("latex", "\\index{" .. escape(t.key) .. "}"))
+          if FORMAT:match("html") then
+            -- html : le terme est entouré d'un span repéré par outils/index_html.py
+            nidx = nidx + 1
+            local mots = pandoc.List()
+            for x = i, last do mots:insert(inlines[x]) end
+            out:insert(pandoc.Span(mots, pandoc.Attr("idx-" .. nidx, {"idx"}, {entree = t.key})))
+          else
+            for x = i, last do out:insert(inlines[x]) end
+            out:insert(pandoc.RawInline("latex", "\\index{" .. escape(t.key) .. "}"))
+          end
           i = last + 1; done = true; break
         end
       end
@@ -64,9 +75,10 @@ local function mark(inlines)
   return out
 end
 local skip = false
+nidx = 0
 return {{
   Pandoc = function(doc)
-    if not FORMAT:match("latex") or #terms == 0 then return nil end
+    if not (FORMAT:match("latex") or FORMAT:match("html")) or #terms == 0 then return nil end
     local blocks = pandoc.List()
     for _, b in ipairs(doc.blocks) do
       if b.t == "Header" then skip = b.classes:includes("bibliographie") or b.level == 1 and false end

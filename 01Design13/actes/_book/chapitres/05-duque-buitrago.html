@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Éthique située pour le co-design d’algorithmes – Design de l'intelligence</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapitres/06-ellouze.html" rel="next">
+<link href="../chapitres/04-choquet.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
+  }
+}</script>
+<script type="application/json" class="js-hypothesis-config">
+{
+  "theme": "clean"
+}
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    document.body.classList.add('hypothesis-enabled');
+  });
+</script>
+
+
+<link rel="stylesheet" href="../style/01d.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/03-bonu.html">Co-concevoir avec les acteurs : éthique, organisations, soin</a></li><li class="breadcrumb-item"><a href="../chapitres/05-duque-buitrago.html"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Design de l’intelligence</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Recherche"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Préface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/00-introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Penser l’intelligence : cognition, abduction, épistémologie</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/02-blanes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/10-pequignot.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">« Cueillir entre » : discrimination abductive, esthétique et intelligence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">IA générative : discours, apprentissages et métiers</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/01-ben-amor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Du génératif à l’agentique dans un contexte d’accélération : effets sur les métiers de la communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/08-mace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Les 3 C : Création, connexion, cognition ou comment rêver une hybridité éthique en didactique des langues</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/09-noy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">L’intelligence artificielle et la temporalité de la recherche doctorale : Entre processus de réflexion et immédiateté algorithmique</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/11-perea.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Co-concevoir avec les acteurs : éthique, organisations, soin</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/03-bonu.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/04-choquet.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/05-duque-buitrago.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/06-ellouze.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Intelligences collectives et écosystèmes hybrides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/07-lacombe.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/12-szoniecky.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Habiter les écosystèmes hybrides : design des intelligences collectives, artificielles et environnementales</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Sur cette page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#problématique" id="toc-problématique" class="nav-link active" data-scroll-target="#problématique">Problématique</a></li>
+  <li><a href="#méthodologie" id="toc-méthodologie" class="nav-link" data-scroll-target="#méthodologie">Méthodologie</a></li>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#code-technique-pourquoi-nous-devons-évaluer-critiquement-les-stratégies-de-visualisation" id="toc-code-technique-pourquoi-nous-devons-évaluer-critiquement-les-stratégies-de-visualisation" class="nav-link" data-scroll-target="#code-technique-pourquoi-nous-devons-évaluer-critiquement-les-stratégies-de-visualisation">Code technique : pourquoi nous devons évaluer critiquement les stratégies de visualisation</a></li>
+  <li><a href="#des-langages-qui-médiatisent-des-mondes" id="toc-des-langages-qui-médiatisent-des-mondes" class="nav-link" data-scroll-target="#des-langages-qui-médiatisent-des-mondes">Des langages qui médiatisent des mondes</a></li>
+  <li><a href="#méthodologies-pour-le-co-design-dalgorithmes" id="toc-méthodologies-pour-le-co-design-dalgorithmes" class="nav-link" data-scroll-target="#méthodologies-pour-le-co-design-dalgorithmes">Méthodologies pour le co-design d’algorithmes</a></li>
+  <li><a href="#un-exemple-de-supports-cognitifs-les-ethics-cards" id="toc-un-exemple-de-supports-cognitifs-les-ethics-cards" class="nav-link" data-scroll-target="#un-exemple-de-supports-cognitifs-les-ethics-cards">Un exemple de supports Cognitifs : Les Ethics cards</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
+  <li><a href="#bibliographie" id="toc-bibliographie" class="nav-link" data-scroll-target="#bibliographie">Bibliographie</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/03-bonu.html">Co-concevoir avec les acteurs : éthique, organisations, soin</a></li><li class="breadcrumb-item"><a href="../chapitres/05-duque-buitrago.html"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="auteurs">
+<p>Nicolas DUQUE-BUITRAGO (1,2) et Jose Oviedo JOSE FABIAN (1,2)</p>
+<div class="affiliation">
+<p>1 Département de Philosophie de l’Universidad de Caldas (Manizales, Colombie)</p>
+</div>
+<div class="affiliation">
+<p>2 LHUMAIN, Université Paul-Valéry Montpellier 3</p>
+</div>
+</div>
+<div class="resume">
+<p><strong>Résumé.</strong> <span id="idx-1" class="idx" data-entree="Éthique">L’éthique</span> de <span id="idx-2" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> (IA) est un domaine relativement récent, comparé à des champs qui la précèdent comme <span id="idx-3" class="idx" data-entree="Éthique">l’éthique</span> des données et de l’information (Floridi, 2013, 2023 ; Floridi &amp; Illari, 2014). Cependant, les «&nbsp;éthiciens de l’IA&nbsp;» sont de plus en plus intégrés dans des projets de développement technologique (notamment en raison des exigences réglementaires) (Duque-Buitrago, 2022). Leur rôle ne consiste pas en une réflexion philosophique centrale sur la morale, mais plutôt en une «&nbsp;opérationnalisation&nbsp;» de certaines garanties de droits et principes associées aux projets technologiques (Reijers et al., 2018).</p>
+<p>En effet, comme l’ont montré Reijers et al.&nbsp;(2018), les projets d’innovation et de développement&nbsp; ont répondu à la demande d’intégrer <span id="idx-4" class="idx" data-entree="Éthique">l’éthique</span> à certaines étapes de la mise en œuvre des technologies. Les éthiciens ont proposé ainsi des modèles et des méthodes qui peuvent être classés, selon leur apparition dans le processus, en méthodes <em>ex ante</em> (avant le développement), méthodes <em>intra</em> (pendant le développement) ou méthodes <em>ex post</em> (après le développement).</p>
+</div>
+<div class="motscles genere">
+<p><strong>Mots-clés.</strong> <span id="idx-5" class="idx" data-entree="Éthique">éthique</span> de l’IA, <span id="idx-6" class="idx" data-entree="Éthique!située">éthique située,</span> <span id="idx-7" class="idx" data-entree="Co-conception">co-design,</span> <span id="idx-8" class="idx" data-entree="Algorithme">algorithmes,</span> design conceptuel</p>
+</div>
+<div class="abstract genere" lang="en">
+<p><strong>Abstract.</strong> The ethics of artificial intelligence (AI) is a relatively recent field compared with the fields that preceded it, such as data and information ethics (Floridi, 2013, 2023; Floridi &amp; Illari, 2014). Yet “AI ethicists” are increasingly involved in technology development projects, notably because of regulatory requirements (Duque-Buitrago, 2022). Their role does not consist in central philosophical reflection on morality, but rather in the “operationalisation” of certain guarantees of rights and principles associated with technology projects (Reijers et al., 2018).</p>
+<p>Indeed, as Reijers et al.&nbsp;(2018) have shown, innovation and development projects have responded to the demand to integrate ethics at certain stages of technology implementation. Ethicists have thus proposed models and methods that can be classified, according to when they occur in the process, as <em>ex ante</em> methods (before development), <em>intra</em> methods (during development) or <em>ex post</em> methods (after development).</p>
+</div>
+<div class="keywords genere" lang="en">
+<p><strong>Keywords.</strong> AI ethics, situated ethics, <span id="idx-9" class="idx" data-entree="Co-conception">co-design,</span> algorithms, conceptual design</p>
+</div>
+<section id="problématique" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="problématique">Problématique</h2>
+<p>À partir de l’année 2016, environ, diverses entreprises, institutions gouvernementales, non gouvernementales et États ont commencé à formuler différentes déclarations de principes relatifs aux technologies d’IA. Deux synthèses conceptuelles bien connues sont <em>Principled Artificial Intelligence: Mapping Consensus in Ethical and Rights-based Approaches to Principles for AI</em> (2020) du Berkman Klein Center for Internet &amp; Society de l’Université de Harvard, et les LAIP (<em>Linking Artificial Intelligence Principle</em>s) de l’Institute of Automation de la Chinese Academy of Sciences.</p>
+<p>Cependant, la question de savoir comment réaliser une meilleur synthèse de ces principes, comment les opérationnaliser et les rendre applicables, n’a pas tardé à émerger. L’article « Designing AI for Social Good: Seven Essential Factors » de Cowls et al.&nbsp;(2019) a marqué un début dans le lien entre <span id="idx-10" class="idx" data-entree="Éthique">l’éthique</span> de l’IA et le design conceptuel, une tendance qui n’a fait que s’approfondir ces dernières années.</p>
+<p>Dans ce travail, nous attirerons l’attention sur la rencontre entre une critique classique, née des études sociales de la technologie dans les années 80, concernant la non-neutralité des technologies, et le rôle que la visualisation a commencé à jouer dans <span id="idx-11" class="idx" data-entree="Éthique">l’éthique</span> appliquée à l’IA et dans la réflexions sur les <span id="idx-12" class="idx" data-entree="Algorithme">algorithmes.</span> Notre réflexion demeure spéculative et constitue une méta-synthèse préliminaire, dans la mesure où il n’existe pas encore d’observations ni de données détaillées décrivant l’application de ces outils. Ce constat persiste malgré leur utilisation croissante et le fait que l’un des auteurs de cet article ait participé à un <span id="idx-13" class="idx" data-entree="Atelier">atelier</span> sur l’IA où les facilitateurs ont eu recours à un « framework ».</p>
+</section>
+<section id="méthodologie" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="méthodologie">Méthodologie</h2>
+<p>À partir d’une analyse de contenu d’articles questionnant la neutralité valorative des artefacts technologiques, nous identifions <span id="idx-14" class="idx" data-entree="Émergence">l’émergence</span> d’une posture assimilant l’activité philosophique, et notamment <span id="idx-15" class="idx" data-entree="Éthique">l’éthique,</span> à un « design conceptuel ». Nous démontrons comment l’application de ces approches dans le domaine de la conception technologique, par exemple en <span id="idx-16" class="idx" data-entree="Éthique">éthique</span> de l’IA, bouleverse les pratiques traditionnelles de <span id="idx-17" class="idx" data-entree="Éthique">l’éthique</span> appliquée. Cette transformation se manifeste par l’introduction de supports cognitifs – diagrammes, images, représentations de scénarios – dans une discipline historiquement iconoclaste. Nous concluons en exposant les principaux avantages et risques associés à l’utilisation de « frameworks » et de « toolkits » et attirant l’attention sur l’importance de réfléchir sur le nouveau rôle de ce design visuel dans la réflexion <span id="idx-18" class="idx" data-entree="Éthique">éthique.</span></p>
+</section>
+<section id="introduction" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Les <span id="idx-19" class="idx" data-entree="Algorithme">algorithmes</span> sont souvent présentés comme des technologies objectives fondées sur la certitude numérique, mais cette apparence est trompeuse. En pratique, ils se nourrissent de données incertaines, non contextuelles et personnelles qui, une fois traduites en chiffres, prennent la forme de prédictions statistiques. Leur caractère insondable — comme le soulignent Burrell (2016) et Seaver (2019) — fait que même les experts ont des difficultés à les comprendre pleinement, ce qui transforme leur étude en un défi à la fois technique et philosophique. Ces artefacts abstraits s’insèrent en silence entre des dispositifs et des plateformes qui acquièrent souvent une sorte de neutralité. C’est pourquoi nous cessons de les prendre au sérieux, car ils mutent en réponses rapides et automatiques qui répondent à des besoins fonctionnels. Celles-ci ne se réservent pas seulement aux <span id="idx-20" class="idx" data-entree="Discours">discours</span> sur le technique, mais aussi à la possibilité de garantir ce qui est dit vrai et neutre (Sadin, 2022).</p>
+<p>De manière générale, la thèse de la neutralité soutient que ce sont les « usages », et non les artefacts eux-mêmes, qui sont moralement bons ou mauvais ; cela peut s’exprimer ainsi : les artefacts, pris seuls, sont neutres ; l’incarnation de la valeur obéit au contexte d’usage et non au design en soi (Klenk, 2021 ; Pitt, 2014 ; Van de Poel &amp; Kroes, 2014). Selon cette perspective, les <span id="idx-21" class="idx" data-entree="Algorithme">algorithmes</span> ne peuvent posséder de charges valoratives par eux-mêmes. La critique historique de la neutralité des technologies a montré que l’espace de la conception (design) n’est pas un espace dépourvu de conditionnements, mais un espace traversé par des dynamiques de domination et de contrôle.</p>
+<p>Dans «&nbsp;Subversive Rationalization: Technology, Power and Democracy&nbsp;» (1992), Feenberg soutient que toute technologie incarne un « code technique », c’est-à-dire un ensemble de décisions qui, loin d’être strictement fonctionnelles, expriment des normes et des valeurs inscrites dans leur configuration. C’est pourquoi les acteurs sociaux doivent affronter le réductionnisme et le déterminisme technologique, en intervenant dans ces codes, reconfigurant les technologies qui impactent le monde et devenant des sujets « rationnellement subversifs » (Feenberg, 1992).</p>
+<p>Dans la même ligne, Winner (1980) nous expose dans «&nbsp;Do Artifacts Have Politics?&nbsp;» que toute conception technologique s’inscrit dans des contextes traversés par des relations de pouvoir. Un exemple illustratif est celui exposé par Buolamwini et Gebru (2018), qui ont démontré que les systèmes de reconnaissance faciale présentaient un taux d’erreur beaucoup plus élevé dans l’identification des femmes à la peau foncée, face à un pourcentage beaucoup plus faible chez les hommes à la peau blanche. Cette découverte a mis en évidence que les <span id="idx-22" class="idx" data-entree="Algorithme">algorithmes</span> incarnent des valeurs et des <span id="idx-23" class="idx" data-entree="Biais">biais</span> au-delà des intentions explicites de leurs concepteurs. Toute technologie étant inscrite dans un contexte social traversé par des relations de pouvoir (Escobar, 1994), les <span id="idx-24" class="idx" data-entree="Algorithme">algorithmes</span> cessent d’être impartiaux car ils classent, recommandent et excluent.</p>
+<p>Cependant, les considérer comme des objets de recherche philosophique nous permet de briser la fiction de leur neutralité, de les sortir de l’invisibilité fonctionnelle et de les situer comme des artefacts qui créent des réalités et distribuent des valeurs. Il s’ensuit qu’ils requièrent des limites <span id="idx-25" class="idx" data-entree="Éthique">éthiques</span> et politiques dans leur conception et leur mise en œuvre. Si nous identifions les <span id="idx-26" class="idx" data-entree="Algorithme">algorithmes</span> comme des artefacts conçus et, par conséquent, susceptibles d’être compris, il est également nécessaire de regarder au-delà de leurs limites techniques et d’examiner les autres composantes qui configurent les systèmes qui les utilisent. D’où la nécessité de révéler le caractère caché du code technique <span id="idx-27" class="idx" data-entree="Algorithme">(algorithme),</span> de redistribuer le pouvoir dans l’exercice de la conception et de transformer les supports cognitifs (dans le cas particulier que nous analysons, les frameworks-toolkits) en espaces de délibération inter-épistémiques et <span id="idx-28" class="idx" data-entree="Éthique!située">d’éthique située.</span></p>
+</section>
+<section id="code-technique-pourquoi-nous-devons-évaluer-critiquement-les-stratégies-de-visualisation" class="level2">
+<h2 class="anchored" data-anchor-id="code-technique-pourquoi-nous-devons-évaluer-critiquement-les-stratégies-de-visualisation">Code technique : pourquoi nous devons évaluer critiquement les stratégies de visualisation</h2>
+<p>Tout <span id="idx-29" class="idx" data-entree="Algorithme">algorithme</span> porte avec lui une promesse de vérité dans le sens logique et opérationnel. Cependant, dans le cœur de ces artefacts, bat quelque chose de plus qu’une itération numérique : une force qui oriente nos actions, lève ou retire le voile, exauce des désirs et, en dernière instance, crée ou détruit des mondes. <span id="idx-30" class="idx" data-entree="Algorithme">L’algorithme</span> oscille entre sa formalité (Knuth, 1997 ; Rapaport, 2012 ; Hill, 2016) — contrôle, finitude, abstraction, efficacité, caractère impératif — et sa sémantique (Uspensky et Semenov, 1981) — exécuteur, signifiant, performatif —. Cette dualité révèle que les <span id="idx-31" class="idx" data-entree="Algorithme">algorithmes</span> dépassent la simple opération technique pour s’inscrire dans le monde des significations. Cette caractérisation, bien que nécessaire, s’avère insuffisante pour comprendre la <span id="idx-32" class="idx" data-entree="Complexité">complexité</span> des <span id="idx-33" class="idx" data-entree="Algorithme">algorithmes.</span> Comme le soulignent Rakova et Dobbe (2023), ceux-ci opèrent dans le monde matériel de manière relationnelle : des systèmes qui interagissent avec des dimensions sociales, écologiques et politiques. L’écologique expose leurs coûts (énergie, émissions) ; le social, leur incidence sur les dynamiques quotidiennes ; et le politique, leur incarnation valorative. D’où Jasanoff (2004) parle de coproduction, indiquant comment le technique et le social configurent des imaginaires collectifs et des futurs possibles, ou Suchman (2007) montre que l’agence humain-machine se négocie dans des pratiques situées.</p>
+<p>Des technologies comme les <span id="idx-34" class="idx" data-entree="Algorithme">algorithmes</span> matérialisent des décisions sociales qui, en restant invisibles, modèlent silencieusement notre interaction avec le monde. Ainsi, leur opacité dissocie la participation collective qui est reléguée des processus de conception, ce qui non seulement reproduit des inégalités, mais renforce aussi l’idée que seuls quelques-uns — les concepteurs — peuvent décider de ce qui est « <span id="idx-35" class="idx" data-entree="Éthique">éthique</span> » (Winner, 1980).</p>
+<p>Face aux inconvénients de l’absence d’implication de la société lors de la conception des technologies, et pour reconnaître que celles-ci ne sont pas neutres et ont un impact sur les personnes et les groupes sociaux, une nouvelle forme de réflexion <span id="idx-36" class="idx" data-entree="Éthique">éthique</span> est apparue. Partant de l’idée que la philosophie est un « design conceptuel » (Floridi, 2019 ; concept qui n’est pas nécessairement compatible, mais qui est également présent chez Deleuze et Guattari, 1991), Voir Castro-Peña et al., 2021). Différents modèles de « design conceptuel » se sont proposés comme dispositifs de réflexion pratique sur l’action. Ces dispositifs peuvent être intégrés aux différentes étapes du développement des artefacts (de la conception technologique à la mise en place), ainsi qu’à la formation (pédagogie du concept), à l’esprit critique ou à la « culture technique » en ce qui concerne les technologies, pour reprendre les termes de Gilbert Simondon (2012).</p>
+<p>Dans ce contexte, la réflexion <span id="idx-37" class="idx" data-entree="Éthique">éthique,</span> qui était traditionnellement centrée sur des notions abstraites et pures, et qui était donc considérée comme une activité iconoclaste (manquant d’images, d’icônes et de représentations concrètes) (Besançon, 1994), a commencé à intégrer de plus en plus des méthodologies et des techniques de visualisation de données et de processus, ainsi que des supports cognitifs (la plupart d’entre eux visuels), qui étaient présents dans d’autres domaines, comme l’architecture (Castro-Peña et al., 2021), la recherche scientifique (Goodwin, 1994) ou le travail social (Chapman, Coly et Sisler, 2014).</p>
+<p>Ce transformation nous semble d’un grand intérêt, car le pouvoir critique de la philosophie (le design conceptuel) s’attaquant à la réflexion critique sur le pouvoir des technologies dites « intelligentes » a opéré, pour quelques-uns de leurs pratiquants, un changement majeur dans leurs techniques de raisonnement et de délibération en introduisant des supports cognitifs. Pourquoi ?</p>
+<p>Plusieurs raisons expliqueraient ce changement. En premier lieu, la délibération <span id="idx-38" class="idx" data-entree="Éthique">éthique</span> est devenue publique et collective dans le cadre d’une sphère à la fois publique et technologique, qui ne correspond plus à l’horizon classique de l’idéal de la délibération privée, solitaire ou en petits groupes, comme les savants ou les comités <span id="idx-39" class="idx" data-entree="Éthique">d’éthique</span> des institutions, eux-mêmes dépassés par les réseaux sociaux et l’Internet. Dans ce contexte, les techniques de visualisation <span id="idx-40" class="idx" data-entree="Éthique">éthique</span> se proposent comme des outils <span id="idx-41" class="idx" data-entree="Intelligence collective">d’intelligence collective</span> et d’élargissement de la participation citoyenne à une discussion ouverte.</p>
+<p>En second lieu, elles constituent une réponse à la proclamation de principes universels ou de déclarations entre les nations qui se présentent comme des règles abstraites (des principes), mais qui nécessitent d’être traduits dans des situations particulières. Dans ce sens, ces techniques peuvent être utilisées comme dispositifs de <span id="idx-42" class="idx" data-entree="Médiation">médiation</span> entre les cultures ou comme des outils de pédagogie conceptuelle. Certains sont proposés comme ressources pédagogiques pour les écoles, les familles et les groupes minoritaires.</p>
+<p>Troisièmement, les entreprises sont souvent obligées d’ouvrir le débat sur les impacts, <span id="idx-43" class="idx" data-entree="Biais">biais</span> ou inconvénients potentiels du développement d’une technologie particulière. Les mêmes principes abstraits mentionnés précédemment doivent être alignés avec ces technologies. Donc ces techniques de visualisation sont mobilisées comme une stratégie d’alignement lors de la discussion interne entre les équipes technologiques ou lors de la discussion publique à laquelle l’entreprise se livre lors d’activités de socialisation ou de restitution.</p>
+<p>Néanmoins, les supports cognitifs ne doivent pas réduire <span id="idx-44" class="idx" data-entree="Éthique">l’éthique</span> à une variable technique, mais se configurer comme des espaces de participation active et de dispute démocratique, où les valeurs sont négociées et le « code technique » est contesté. Les «&nbsp;frameworks&nbsp;» (cadres normatifs) et «&nbsp;toolkits&nbsp;» (outils pratiques) jouent un rôle central dans la conception et la mise en œuvre des technologies, depuis la formulation de standards <span id="idx-45" class="idx" data-entree="Éthique">éthiques</span> en <span id="idx-46" class="idx" data-entree="Intelligence artificielle">intelligence artificielle</span> jusqu’à l’élaboration de guides pour la détection de <span id="idx-47" class="idx" data-entree="Biais">biais</span> <span id="idx-48" class="idx" data-entree="Algorithme">algorithmiques.</span> Cependant, leur principale limitation réside dans la manière dont ils sont généralement conçus : en reflétant les intérêts d’équipes techniques, d’entreprises ou d’institutions peu diversifiées, ils reproduisent des <span id="idx-49" class="idx" data-entree="Biais">biais</span> structurels et des exclusions dans les environnements sociotechniques (Trist, 1981). Loin de favoriser <span id="idx-50" class="idx" data-entree="Inclusion">l’inclusion,</span> ils opèrent de manière performative, en imposant des normes et des valeurs.</p>
+<p>Bien que <span id="idx-51" class="idx" data-entree="Éthique">l’éthique</span> de <span id="idx-52" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> soit un champ émergent, les «&nbsp;frameworks&nbsp;» et «&nbsp;toolkits&nbsp;» acquièrent une pertinence en tant que dispositifs contenant des principes normatifs ainsi que indicateurs opérationnels. Que ces méthodologies soient populaires n’implique pas qu’elles promeuvent la démocratisation de <span id="idx-53" class="idx" data-entree="Éthique">l’éthique</span> <span id="idx-54" class="idx" data-entree="Algorithme">algorithmique.</span> Au contraire, en étant possiblement préformées, elles peuvent se réduire à des supports normatifs qui limitent la délibération et peuvent être, comme toute technologie, non-neutre. Cela ouvre des questionnements intéressants : Quel type de délibération <span id="idx-55" class="idx" data-entree="Éthique">éthique</span> ces supports permettent-ils dans leur conception ? Est-il possible de construire des cadres normatifs du point de vue des personnes affectées par ces technologies ?</p>
+<p>Des interrogations comme celles-ci mettent en évidence les tensions que peuvent susciter des cadres comme celui proposé par Floridi et al.&nbsp;(2019), qui ont systématisé le champ de <span id="idx-56" class="idx" data-entree="Éthique">l’éthique</span> de <span id="idx-57" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> à partir de cinq principes largement reconnus : bienfaisance, non-malfaisance, autonomie, justice et <span id="idx-58" class="idx" data-entree="Explicabilité">explicabilité.</span> Cependant, leur caractère abstrait et universaliste a reçu des critiques, car ils n’offrent pas de mécanismes clairs de mise en œuvre et finissent par se déconnecter des contextes sociotechniques où l’IA opère.&nbsp; Un cas révélateur est l’étude de Raji et al.&nbsp;(2020), qui a analysé comment les cadres d’évaluation des <span id="idx-59" class="idx" data-entree="Biais">biais</span> des systèmes d’IA — comme ceux utilisés par des entreprises comme Google et Amazon — en minimisant systématiquement les risques pour les groupes spécifiques, finissent par opérer comme des supports de normalisation morale et de politiques préconfigurées.</p>
+<p>De manière similaire, les supports cognitifs, tels que les « toolkits », ont tendance à utiliser des ressources visuelles pour subordonner des récits qui invisibilisent les différences et les perspectives dissonantes. Ce pré-design limite la possibilité <span id="idx-60" class="idx" data-entree="Émergence">d’émergence</span> d’une image ou d’une représentation de la situation elle-même, et présente le risque de fonctionner comme un formulaire, mais sous une forme rhétorique visuelle. À cela s’ajoute que les « toolkits » possèdent une dimension <span id="idx-61" class="idx" data-entree="Esthétique">esthétique</span> qui, au moyen de diagrammes, d’interfaces ou d’iconographies, vise non seulement à simplifier ou à traduire la compréhension de principes ou de règles, mais aussi à orienter l’action vers des résultats déterminés. Il reste à analyser plus soigneusement les effets de la rhétorique de l’image propre à ces outils (Chapman, Coly et Sisler, 2014).</p>
+<p>Comme le signale Goodwin (1994) dans «&nbsp;Professional Vision&nbsp;», les schémas visuels — couleurs, segmentations, catégories — ne sont pas neutres, mais guident l’interprétation et l’action de ceux qui les utilisent (Goodwin, 1994). Si nous tenons compte de ce qui est exposé, les supports cognitifs peuvent reproduire des formes de domination <span id="idx-62" class="idx" data-entree="Éthique">éthique</span> lorsqu’ils sont structurés dans des interfaces visuelles. Pour repenser ces outils est nécessaire de les transformer dans sa forme de production pour qu’ils ne modèlent pas, mais qu’ils servent de médiateurs dans les environnements socio-techniques.</p>
+<p>Costanza Chock (2020), nous propose un «&nbsp;Design Justice&nbsp;», qui exige de convertir les supports cognitifs en espaces de <span id="idx-63" class="idx" data-entree="Co-conception">co-design</span> communautaire. Un cas représentatif est le « Digital Defense Playbook&nbsp;» (Lewis, Gangadharan, Saba, &amp; Petty, 2018), développé avec et pour les communautés à faibles revenus aux États-Unis. On y expose que le design <span id="idx-64" class="idx" data-entree="Éthique">éthique</span> est possible lorsqu’il part des besoins et des savoirs locaux. Ce modèle contraste avec les cadres universalistes, comme les «&nbsp;Ethics Guidelines for Trustworthy AI&nbsp;» de l’UE (Groupe d’Experts de Haut Niveau sur <span id="idx-65" class="idx" data-entree="Intelligence artificielle">l’Intelligence Artificielle,</span> 2018), qui promeuvent des principes abstraits — comme la « transparence » — sans les adapter à des réalités concrètes.</p>
+<p>En contraste, Hollanek (2024) propose de convertir les «&nbsp;toolkits&nbsp;» en supports délibératifs et pluralistes, où <span id="idx-66" class="idx" data-entree="Éthique">l’éthique</span> ne se réduise pas à une liste de principes universalistes, mais émerge de processus de <span id="idx-67" class="idx" data-entree="Co-conception">co-design,</span> contextuels et participatifs (Hollanek, 2024). La pertinence de cette proposition se comprend mieux en considérant l’étude de Terhörst et al.&nbsp;(2022), qui a démontré que des facteurs visuels comme la position du visage, l’expression faciale, la qualité de l’image ou la présence d’accessoires affectent significativement la précision des systèmes <span id="idx-68" class="idx" data-entree="Algorithme">algorithmiques</span> basés sur l’IA. Ce cas met en évidence qu’en ignorant la diversité dans les processus de conception, non seulement des exclusions systématiques sont perpétuées, mais l’efficacité est aussi priorisée au détriment de l’équité. Ainsi, ce qui opère comme un instrument d’exclusion pourrait se transformer, sous une approche délibérative, en un outil inclusif capable de répondre aux besoins des communautés impactées par la technologie.</p>
+<p>La valeur de ce type d’approches ne réside pas dans « mettre en œuvre une certaine ligne <span id="idx-69" class="idx" data-entree="Éthique">éthique</span> », mais dans créer les conditions d’un dialogue inclusif permettant l’accès, l’expression et la critique des acteurs qui historiquement ont été exclus des processus techniques. En ce sens, les «&nbsp;toolkits&nbsp;» doivent être interprétés comme des toiles de <span id="idx-70" class="idx" data-entree="Co-conception">co-création</span> où la conception technique s’entrelace avec sa dimension éthico-politique. Cette perspective est cruciale en considérant <span id="idx-71" class="idx" data-entree="Algorithme">l’algorithme</span> comme un artefact abstrait qui rend possibles des actions — comme classer, recommander ou exclure — qui font <span id="idx-72" class="idx" data-entree="Médiation">médiation</span> avec l’expérience sociotechnique des personnes.</p>
+<p>Notre proposition s’inspire d’idées interdisciplinaires qui interrogent les limites et les possibilités des «&nbsp;frameworks&nbsp;» et «&nbsp;toolkits&nbsp;» dans la conception technologique. Chock (2020) avertit que la conception doit être construite de manière inclusive avec les communautés affectées, tandis que Floridi et Cowls (2019), en plus de créer un cadre principialiste, insistent sur le fait que la technologie doit garantir un accès équitable à l’information. Dans cette ligne, Hollanek (2024) critique la rigidité des supports normatifs et propose de les ouvrir à l’expérimentation délibérative, et Goodwin (1994) apporte la notion de multimodalité dans l’interaction, rappelant que les processus collaboratifs — comme ceux des «&nbsp;hackerspaces&nbsp;» ou «&nbsp;fablabs&nbsp;» — ne génèrent pas seulement des solutions techniques, mais aussi des façons d’incarner des valeurs collectives au moyen de gestes, de visualisations et de pratiques partagées.</p>
+<p>De manière convergente, Feenberg (2005) souligne que toute technologie incarne des orientations sociales dans sa configuration, et Winner (1980) souligne que les artefacts ne sont pas neutres, car ils matérialisent des relations de pouvoir. Ces propositions coïncident sur le fait que la conception doit être pensée comme un processus dynamique, ouvert à la critique et au changement, plus proche d’un exercice éthico-politique que d’un accomplissement technique. Des méthodologies participatives comme les «&nbsp;ethics cards&nbsp;», les narratives situées ou les dispositifs visuels permettant une rétroaction interépistémique s’avèrent utiles pour notre approche. De même, les ethnométhodologies aideront à comprendre comment les acteurs interagissent autour de supports cognitifs qui permettent de médier leur relation avec le monde (Ziewitz, 2017).</p>
+<p>Si nous situons cette discussion à l’horizon des possibilités, nous voyons que la régulation morale ne se donne pas seulement dans le « quoi », mais dans le « comment » et le « pour quoi » des actions que les technologies émergentes basées sur des <span id="idx-73" class="idx" data-entree="Algorithme">algorithmes</span> rendent possibles, délimitent ou réduisent au silence. En synthèse, les supports cognitifs doivent cesser d’opérer comme des structures de pré-consensus, réductionnistes et immuables, pour se transformer en espaces de <span id="idx-74" class="idx" data-entree="Co-conception">co-design</span> et de délibération, sensibles aux contextes, à la différence et au conflit. Cela exige que la philosophie n’agisse pas comme dictatrice de principes, mais comme facilitatrice de méthodologies orientées vers la <span id="idx-75" class="idx" data-entree="Médiation">médiation</span> et l’écoute. Une <span id="idx-76" class="idx" data-entree="Éthique">éthique</span> des artefacts technologiques doit être démocratique, créatrice d’environnements où les manières de sentir, de voir et d’habiter importent.</p>
+</section>
+<section id="des-langages-qui-médiatisent-des-mondes" class="level2">
+<h2 class="anchored" data-anchor-id="des-langages-qui-médiatisent-des-mondes">Des langages qui médiatisent des mondes</h2>
+<p>Un cas comme celui de <span id="idx-77" class="idx" data-entree="ChatGPT">ChatGPT</span> ne peut difficilement rester en dehors de cette discussion. Puisque les Large Language Models <span id="idx-78" class="idx" data-entree="Modèles de langage (LLM)">(LLMs),</span> c’est-à-dire les <span id="idx-79" class="idx" data-entree="Modèles de langage (LLM)">modèles de langage</span> à grande échelle, sont entraînés avec de grands volumes de données, qui, en se basant principalement sur des données en anglais et issues de contextes occidentaux, tendent à biaiser les postures culturelles et à reproduire des dynamiques d’exclusion. À cela s’ajoute que ces systèmes se présentent comme « neutres » ou &nbsp; « objectifs », mais cette apparence cache que ces modèles sont configurés à partir de métriques qui privilégient certains paramètres — par exemple, l’efficacité ou la rentabilité — ce qui relègue au second plan des critères <span id="idx-80" class="idx" data-entree="Éthique">éthiques</span> comme la justice ou l’équité (Jasanoff, 2004).</p>
+<p>Les <span id="idx-81" class="idx" data-entree="Modèles de langage (LLM)">LLMs</span> rendent possibles des actions valables dans des domaines éducatifs et créatifs, mais représentent aussi des risques comme la reproduction de bulles de désinformation ou la génération de deepfakes capables d’altérer les processus démocratiques (Becker Castellaro et al., 2025). De façon similaire, les «&nbsp;AI Debate Panels&nbsp;» décrits par Zohny (2025), où un modèle incarne différentes voix morales pour discuter de dilemmes médicaux, révèlent que ces systèmes ne font pas que traiter des données, mais qu’ils sélectionnent aussi quelles postures amplifier et comment les présenter, préconfigurant ainsi les environnements sociotechniques. Cela pose des questions <span id="idx-82" class="idx" data-entree="Éthique">éthiques</span> pressantes : Quelles voix sont systématiquement exclues ? Comment éviter que les <span id="idx-83" class="idx" data-entree="Algorithme">algorithmes</span> ne reproduisent des préjugés préexistants au lieu de les interroger ? Des exemples comme les essais de «&nbsp;Human-AI Deliberation&nbsp;» (Ma et al., 2024) ou les «&nbsp;In-context Ethical policies&nbsp;» (Rao et al., 2023), montrent l’urgence de réfléchir à la manière dont ces technologies médiatisent des débats dans des domaines sensibles comme la médecine, la justice ou les plateformes numériques.</p>
+<p>Dans le domaine de l’art, les <span id="idx-84" class="idx" data-entree="Algorithme">algorithmes</span> génératifs comme DALL-E3 ou Midjourney élargissent les possibilités créatives, bien qu’ils reproduisent aussi des canons eurocentriques en étant entraînés avec des collections d’images dominées par des musées occidentaux. Chun (2016) indique comment ces bases de données tendent à normaliser des stéréotypes culturels. En contraste, des artistes comme Stephanie Dinkins ont créé des projets qui cherchent à ouvrir d’autres perspectives : Dans «&nbsp;Not The Only One&nbsp;» (N’TOO), elle a entraîné un modèle génératif conversationnel avec une autobiographie multigénérationnelle d’une famille afro-américaine, créant un répertoire technologique permettant d’interagir avec des narratives plurielles ; et dans «&nbsp;If We Don’t, Who Will?&nbsp;», elle a installé une pièce publique d’IA qui projette des narratives visuelles de communautés afro-américaines comme un acte de résistance culturelle (NVIDIA, 2023).</p>
+<p>Ce qui précède démontre que l’accélération et l’évolutivité des modèles d’IA non seulement entravent des discussions profondes, mais réduisent aussi l’espace pour une conception normative capable de penser d’autres modes culturels et d’habiter la technologie. Lorsque les <span id="idx-85" class="idx" data-entree="Algorithme">algorithmes</span> et avec eux les <span id="idx-86" class="idx" data-entree="Modèles de langage (LLM)">LLMs</span> entrent en action, émergent des <span id="idx-87" class="idx" data-entree="Biais">biais,</span> des hiérarchies et des valeurs qu’aucun cadre abstrait ou support cognitif ne peut contenir. D’où l’urgence de méthodologies qui permettent la délibération avec des acteurs situés dans des contextes spécifiques. Ainsi, les supports cognitifs ne peuvent rester des structures fermées, mais doivent se transformer en espaces de délibération <span id="idx-88" class="idx" data-entree="Éthique">éthique,</span> capables d’articuler le technique avec le social et le politique avec le <span id="idx-89" class="idx" data-entree="Co-conception">co-design</span> de futurs partagés.</p>
+</section>
+<section id="méthodologies-pour-le-co-design-dalgorithmes" class="level2">
+<h2 class="anchored" data-anchor-id="méthodologies-pour-le-co-design-dalgorithmes">Méthodologies pour le co-design d’algorithmes</h2>
+<p>Comme cela a été signalé, les propriétés des <span id="idx-90" class="idx" data-entree="Algorithme">algorithmes</span> ne se réduisent pas à leur structure technique, mais s’établissent dans l’interaction entre les personnes et les environnements (Gibson, 1977). Leur condition adaptative suggère que les valeurs incarnées ne sont pas statiques, mais évoluent avec le temps, en réponse à des transformations culturelles et sociales (Norman, 2013). Contrairement à un artefact physique, dont la fonction peut être observée de manière immédiate, les <span id="idx-91" class="idx" data-entree="Algorithme">algorithmes</span> opèrent comme des artefacts abstraits qui produisent des effets invisibles jusqu’à ce qu’ils se concrétisent en actions comme des recommandations, des classements ou des prédictions. Un exemple illustratif est celui des systèmes de reconnaissance faciale : bien que ce type de systèmes soit conçu avec l’objectif d’incarner la valeur de sécurité, dans leur mise en œuvre, ils tendent à compromettre la vie privée et à reproduire des <span id="idx-92" class="idx" data-entree="Biais">biais</span> discriminatoires (Whittlestone et al., 2019 ; Bolowani). En contraste, le même <span id="idx-93" class="idx" data-entree="Algorithme">algorithme</span> pourrait être adapté pour analyser des images et aider à des diagnostics médicaux, en venant à incarner la valeur de la santé.</p>
+<p>Cela nous pose le défi d’identifier des valeurs dans des artefacts abstraits, ce qui n’est pas simple étant donné que leur impact est souvent diffus et difficile à observer avec précision. Cependant, le fait que les <span id="idx-94" class="idx" data-entree="Algorithme">algorithmes</span> orientent des décisions à travers les possibilités d’action — les <em>affordances</em> — constitue une preuve suffisante de leur pertinence morale, permettant de valider quel type de méthodologies <span id="idx-95" class="idx" data-entree="Éthique">d’éthique</span> appliquée peut aider à construire une <span id="idx-96" class="idx" data-entree="Éthique">éthique</span> <span id="idx-97" class="idx" data-entree="Algorithme">algorithmique.</span> Un exemple révélateur vient du débat sur la plateforme YouTube. Une étude de l’université de Pennsylvanie suggère que <span id="idx-98" class="idx" data-entree="Algorithme">l’algorithme</span> ne radicalise pas précisément les personnes, mais que ce sont plutôt leurs propres choix et goûts qui guident ce qu’elles consomment (Hosseinmardi et al., 2021). Cela démontre qu’un <span id="idx-99" class="idx" data-entree="Algorithme">algorithme</span> prend en compte les valeurs de manière relationnelle, multiple et flexible. Son influence sur l’accès ou la limitation à certaines possibilités lui confère un rôle moral que nous ne pouvons ignorer.</p>
+<p>De là surgit la nécessité de prendre en compte de manière réflexive les méthodes <span id="idx-100" class="idx" data-entree="Éthique">d’éthique</span> appliquée qui ont été décrites de manière générale par Reijers (2018) et qui peuvent nous orienter, puisqu’elles couvrent tout le cycle de vie des technologies émergentes : prévision (<em>ex ante</em>), conception (<em>intra</em>), et mise en œuvre (<em>ex post</em>). Ce regard nous permet de comprendre comment les <span id="idx-101" class="idx" data-entree="Algorithme">algorithmes</span> restreignent ou rendent possibles des actions dans tout le cycle de vie des technologies qui les utilisent, en venant à les reconnaître comme des artefacts dépendants d’une conception située, chargée de valeurs, d’intérêts et de préconceptions. Plus que des instances de contrôle méthodologiques, ces supports cognitifs doivent être assumés comme des instruments pour intervenir dans la conception <span id="idx-102" class="idx" data-entree="Algorithme">algorithmique</span> du possible.</p>
+<p>En ce sens, nous observerons les <span id="idx-103" class="idx" data-entree="Algorithme">algorithmes</span> depuis leurs relations pour ainsi les sortir de leur invisibilité fonctionnelle. C’est ici que les « <span id="idx-104" class="idx" data-entree="Affordance">affordances</span> » nous offrent une alternative large : en considérant les artefacts (matériels ou abstraits) comme des nœuds dans un réseau complexe de possibilités et de limites d’action. En d’autres termes, ce qu’un <span id="idx-105" class="idx" data-entree="Algorithme">algorithme</span> fait est lié à ce qu’il rend possible ou restreint (Klenk, 2021 ; Kaptelinin &amp; Nardi, 2012). Comme nous l’avons manifesté, plus que de dire quelle méthodologie est la plus adéquate, ce que nous prétendons est de regarder le panorama général des <span id="idx-106" class="idx" data-entree="Éthique">éthiques</span> appliquées et leur influence sur les orientations des différents environnements sociotechniques où opère <span id="idx-107" class="idx" data-entree="Algorithme">l’algorithme.</span></p>
+<p>Le <span id="idx-108" class="idx" data-entree="Co-conception">co-design</span> part du principe de reconnaître la capacité des participants à penser de manière critique et à proposer des solutions de design (Escobar, 1994, 2017 ; Hollanek, 2024). Il ne s’agit pas de nier la pertinence et les avantages pratiques des approches plus explicatives, pragmatiques et interactionnelles, telles que les « frameworks » ou les « toolkits », mais de limiter les effets de la préfabrication des scénarios, des lignes de raisonnement et des méthodologies de travail, d’où&nbsp; une nouvelle tendance à proposer des outils non-linéaires comme HeAt (<a href="https://aiact.cloud.ammagamma.com/home">High-risk EU AIAct Toolkit</a>).</p>
+</section>
+<section id="un-exemple-de-supports-cognitifs-les-ethics-cards" class="level2">
+<h2 class="anchored" data-anchor-id="un-exemple-de-supports-cognitifs-les-ethics-cards">Un exemple de supports Cognitifs : Les Ethics cards</h2>
+<p>Les «&nbsp;ethics cards&nbsp;» (Hollanek, 2024) émergent comme un outil adaptatif qui permet de surmonter des limitations et d’intégrer la réflexion critique dans la conception, la mise en œuvre et l’évaluation des <span id="idx-109" class="idx" data-entree="Algorithme">algorithmes.</span> Ce support cognitif n’est pas statique : il pose des questions et rend possibles des actions qui révèlent des <span id="idx-110" class="idx" data-entree="Biais">biais,</span> exigent de <span id="idx-111" class="idx" data-entree="Explicabilité">l’explicabilité</span> et s’adaptent aux espaces sociotechniques où les systèmes se déploient. Par exemple, une carte pourrait interroger : quels groupes sociaux seront impactés négativement par cet <span id="idx-112" class="idx" data-entree="Algorithme">algorithme</span> et pourquoi ?, exigeant des concepteurs une analyse critique des données d’entraînement et de leurs restrictions. Une autre pourrait questionner : Quelles valeurs ce modèle priorise-t-il (efficacité, précision, équité) et comment pourraient-elles entrer en conflit ?, interrogeant la fausse neutralité qui enveloppe les technologies <span id="idx-113" class="idx" data-entree="Algorithme">algorithmiques.</span> À l’échelle mondiale, une carte questionnerait l’évolutivité : Comment un <span id="idx-114" class="idx" data-entree="Algorithme">algorithme</span> serait-il mis en œuvre dans des contextes culturels et sociaux différents ?, permettant que les résultats soient flexibles et adaptatifs.</p>
+<p>La valeur des E-cards réside dans leur capacité à convertir <span id="idx-115" class="idx" data-entree="Éthique">l’éthique</span> en une partie active et dynamique du cycle de vie des <span id="idx-116" class="idx" data-entree="Algorithme">algorithmes.</span> Dans des domaines comme celui de la santé, par exemple, ces cartes pourraient assurer qu’un <span id="idx-117" class="idx" data-entree="Modèles de langage (LLM)">LLM</span> utilisé pour assister dans un diagnostic considère non seulement la clarté technique, mais aussi les <span id="idx-118" class="idx" data-entree="Biais">biais</span> culturels et socioéconomiques qui affectent les patients. Dans l’éducation, elles aideraient à évaluer si un modèle de guide automatique adapte ses réponses à la pluralité linguistique et culturelle des étudiants, évitant ainsi d’homogénéiser <span id="idx-119" class="idx" data-entree="Apprentissage">l’apprentissage.</span> Même dans les réseaux sociaux, où les <span id="idx-120" class="idx" data-entree="Algorithme">algorithmes</span> de recommandation ont un effet massif sur l’opinion publique, les E-cards pourraient interroger comment ces modèles amplifient certaines opinions par rapport à d’autres, et quels mécanismes existent pour réguler ces déséquilibres.</p>
+<p>En intégrant les E-cards à chaque étape — depuis la conception jusqu’à l’évaluation —, les <span id="idx-121" class="idx" data-entree="Algorithme">algorithmes</span> peuvent passer d’être des « boîtes noires » à se transformer en outils qui médiatisent et respectent la <span id="idx-122" class="idx" data-entree="Complexité">complexité</span> des espaces sociotechniques dans lesquels ils sont mis en œuvre, assurant que <span id="idx-123" class="idx" data-entree="Éthique">l’éthique</span> ne soit pas un ajout, mais un fondement même de la conception. Compte tenu de ce qui précède, les méthodologies de régulation <span id="idx-124" class="idx" data-entree="Éthique">éthique</span> doivent cesser d’être de simples techniques de vérification pour se convertir en « pratiques d’accompagnement » (voir le résultat qui, en établissant des dialogues avec les communautés affectées, préparent les scénarios futurs où les technologies émergentes ne répondent pas seulement comme des oracles de la vérité, mais comme des participants actifs dans la construction d’une régulation morale située et collective.</p>
+</section>
+<section id="conclusion" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>Ce travail a mis en lumière la rencontre cruciale entre la critique historique de la non-neutralité des technologies et <span id="idx-125" class="idx" data-entree="Émergence">l’émergence</span> de nouvelles pratiques de visualisation dans <span id="idx-126" class="idx" data-entree="Éthique">l’éthique</span> appliquée à l’IA. Nous sommes partis du constat que la prolifération de principes <span id="idx-127" class="idx" data-entree="Éthique">éthiques</span> abstraits a rapidement cédé la place à une quête d’opérationnalisation, donnant lieu à une variété de « frameworks » et de « toolkits ».</p>
+<p>Notre analyse montre que ces supports cognitifs, bien que pratiques, ne sont pas neutres. Leur préconception et leur dimension visuelle peuvent, de manière performative, imposer des normes, invisibiliser des perspectives dissonantes et reproduire des structures de pouvoir existantes. Ils risquent ainsi de réduire la délibération <span id="idx-128" class="idx" data-entree="Éthique">éthique</span> à un simple formulaire, confortant une « <span id="idx-129" class="idx" data-entree="Éthique">éthique</span> de la préfabrication » qui contredit l’impératif de participation.</p>
+<p>Face à cet écueil, une possibilité est la transformation de ces outils en espaces de <span id="idx-130" class="idx" data-entree="Co-conception">co-design</span> délibératif. Des méthodologies adaptatives, comme les « ethics cards » ou les récits narratifs, illustrent cette voie : elles ne dictent pas des principes, mais facilitent un questionnement critique, continu et contextuel tout au long du cycle de vie de l’artefact. Néanmoins, il est nécessaire de faire des observations directes des applications à des cas particuliers qui permettent d’étudier les effets pratiques de ce type de délibérations.</p>
+<p>L’idée de considérer la philosophie et <span id="idx-131" class="idx" data-entree="Éthique">l’éthique</span> comme un « design conceptuel » est une alternative critique intéressante dans un monde techno-social qui nécessite de réfléchir au design à plusieurs échelles. Néanmoins, les designs conceptuels concrets (frameworks et toolkits) doivent faire l’objet d’une analyse critique afin d’éviter une nouvelle instrumentalisation.</p>
+</section>
+<section id="bibliographie" class="level2 unnumbered bibliographie">
+<h2 class="unnumbered bibliographie anchored" data-anchor-id="bibliographie">Bibliographie</h2>
+<p>Barth, Adam D and Datta, Anupam and Mitchell, John and Nissenbaum, Helen F., Privacy and Contextual Integrity: Framework and Applications (2007). Showcased in "The Logic of Privacy," The Economist, January 2007, Proceedings of the IEEE Symposium on Security and Privacy, May 2006, Available at SSRN: <a href="https://ssrn.com/abstract=2567438" class="uri">https://ssrn.com/abstract=2567438</a></p>
+<p>Besançon, A. (1994). L’image interdite: une histoire intellectuelle de l’iconoclasme. Fayard.</p>
+<p>Becker Castellaro, S., Carvalho, M., Fernández Gibaja, A., Grassi, A., Hammar, C., Muller, J., Pereira, L., Piaia, V., &amp; Ruediger, M. A. (2025). Inteligencia artificial e integridad de la información: experiencias latinoamericanas (Documento de Política Nº 34). International IDEA. (2025). <a href="https://www.idea.int/publications/catalogue/html/inteligencia-artificial-e-integridad-de-la-informacion-experiencias" class="uri">https://www.idea.int/publications/catalogue/html/inteligencia-artificial-e-integridad-de-la-informacion-experiencias</a></p>
+<p>Buolamwini, J., &amp; Gebru, T. (2018). Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification. Proceedings of Machine Learning Research, 81,77-91. <a href="https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf" class="uri">https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf</a></p>
+<p>Burrell, J. (2016). How the machine ‘thinks’: Understanding opacity in machine learning algorithms. Big Data &amp; Society, 3(1). <a href="https://doi.org/10.1177/2053951715622512" class="uri">https://doi.org/10.1177/2053951715622512</a></p>
+<p>Chock, S. (2020). *Design Justice: Community-led Practices to Build the Worlds We Need*. MIT Press.</p>
+<p>Feenberg, A. (1992). Subversive rationalization: Technology, power, and democracy. Inquiry, 35(3–4), 301–322. <a href="https://doi.org/10.1080/00201749208602296" class="uri">https://doi.org/10.1080/00201749208602296</a></p>
+<p>Grupo de Expertos de Alto Nivel sobre Inteligencia Artificial. (2018). Directrices éticas para una IA fiable. Comisión Europea. <a href="https://doi.org/10.2759/14078" class="uri">https://doi.org/10.2759/14078</a></p>
+<p>Hill, R. K. (2016). What an algorithm is. Philosophy &amp; Technology, 29(1), 35-59.</p>
+<p>Hollanek, T. (2024). The ethico-politics of design toolkits: responsible AI tools, from big tech guidelines to feminist ideation cards. AI and Ethics. <a href="https://doi.org/10.1007/s43681-024-00545-z" class="uri">https://doi.org/10.1007/s43681-024-00545-z</a></p>
+<p>Kaptelinin, V., &amp; Nardi, B. (2012). Affordances in HCI: toward a mediated action perspective. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI ’12). Association for Computing Machinery, New York, NY, USA, 967–976. <a href="https://doi.org/10.1145/2207676.2208541" class="uri">https://doi.org/10.1145/2207676.2208541</a></p>
+<p>Klenk, M. How Do Technological Artefacts Embody Moral Values? Philos. Technol. 34, 525–544 (2021). <a href="https://doi.org/10.1007/s13347-020-00401-y" class="uri">https://doi.org/10.1007/s13347-020-00401-y</a>&nbsp;</p>
+<p>Knuth, D. E. (1997). The Art of Computer Programming: Fundamental Algorithms, Volume 1. Addison-Wesley Professional.</p>
+<p>Lewis, T., Gangadharan, S. P., Saba, M., Petty, T. (2018). Nuestros data cuerpos: Herramientas de Empoderamiento Comunitario para el Reclamo de Datosl. Detroit: Nuestros Data Cuerpos</p>
+<p>Nissenbaum, H. (2004). Privacy as contextual integrity. Washington Law Review, 79(1), 119–157. <a href="https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10" class="uri">https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10</a></p>
+<p>Pena, M. L. C., Carballal, A., Rodríguez-Fernández, N., Santos, I., &amp; Romero, J. (2021). Artificial intelligence applied to conceptual design. A review of its use in architecture. Automation in Construction, 124, 103550.</p>
+<p>Pitt, J. C. (2014). “Guns Don’t Kill, People Kill”; Values in and/or Around Technologies. In P. Kroes &amp; P.-P. Verbeek (Eds.), The Moral Status of Technical Artefacts (Vol. 17, pp.&nbsp;89–101). Dordrecht: Springer Netherlands.</p>
+<p>Raji, I. D., Smart, A., White, R. N., Mitchell, M., Gebru, T., Hutchinson, B., Smith-Loud, J., Theron, D., &amp; Barnes, P. (2020). Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing. Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT20)*, 33–44.</p>
+<p>Reijers, W., Wright, D., Brey, P., Weber, K., Rodrigues, R., O’Sullivan, D., &amp; Gordijn, B. (2018). Methods for Practising Ethics in Research and Innovation: A Literature Review, Critical Analysis and Recommendations. Science and engineering ethics, 24(5), 1437-1481. <a href="https://doi.org/10.1007/s11948-017-9961-8" class="uri">https://doi.org/10.1007/s11948-017-9961-8</a></p>
+<p>Sadin, É. (2022). La inteligencia artificial o el desafío del siglo: anatomía de un antihumanismo radical. Caja negra editora.</p>
+<p>Seaver, Nick. "Knowing Algorithms". DigitalSTS: A Field Guide for Science &amp; Technology Studies, Princeton: Princeton University Press, 2019, pp.&nbsp;412-422. <a href="https://doi.org/10.1515/9780691190600-028" class="uri">https://doi.org/10.1515/9780691190600-028</a> &nbsp;</p>
+<p>Trist, E.L. (1981). The evolution of socio-technical systems. Ontario Quality of Working Life Centre.</p>
+<p>Van de Poel, I., &amp; Kroes, P. (2014). Can technology embody values? In P. Kroes &amp; P.-P. Verbeek (Eds.), The Moral Status of Technical Artefacts (Vol. 17). Dordrecht: Springer Netherlands.</p>
+<p>Winner, L. (1980). Do Artifacts Have Politics? Daedalus, 109(1), 121–136. <a href="http://www.jstor.org/stable/20024652" class="uri">http://www.jstor.org/stable/20024652</a></p>
+<p>Wong, R. Y., Madaio, M. A., &amp; Merrill, N. (2023). Seeing Like a Toolkit: How Toolkits Envision the Work of AI Ethics. Proc. ACM Hum.-Comput. Interact. 7, CSCW1 (April 2023), 1–27. <a href="https://doi.org/10.1145/3579621" class="uri">https://doi.org/10.1145/3579621</a></p>
+<p>Ziewitz, M. (2017). A not quite random walk: Experimenting with the ethnomethods of the algorithm. Big Data &amp; Society, 4(2). <a href="https://doi.org/10.1177/2053951717738105" class="uri">https://doi.org/10.1177/2053951717738105</a>&nbsp; (Original work published 2017)</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copié");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copié");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapitres/04-choquet.html" class="pagination-link" aria-label="Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapitres/06-ellouze.html" class="pagination-link" aria-label="Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique">
+        <span class="nav-page-text"><span class="chapter-title">Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

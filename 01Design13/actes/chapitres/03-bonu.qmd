@@ -2,6 +2,7 @@
 
 ::: {.auteurs}
 Bruno BONU
+
 LHUMAIN - Langages HUmanités Médiations Apprentissages Interactions Numérique
 :::
 

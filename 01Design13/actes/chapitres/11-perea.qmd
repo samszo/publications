@@ -143,7 +143,7 @@ La mémoire de la Retirada est donc abondante dans certains espaces (archives, r
 
 La chaîne de génération des modèles de langage peut être analysée comme une succession d’opérations qui transforment les matériaux textuels en mémoire mobilisable. Chaque étape -- de l’apprentissage initial à la production finale -- imprime sa marque sur la manière dont le passé est encodé, filtré puis restitué. L’épisode de la Retirada illustre particulièrement bien ce processus, car il conjugue abondance documentaire et conflictualité mémorielle.
 
-#### 3.2.1. Pré‑entraînement** **: désancrage et vectorisation des récits
+#### 3.2.1. Pré‑entraînement : désancrage et vectorisation des récits
 
 Lors de la phase de pré-entraînement, les modèles de langage sont exposés à des corpus massifs et hétérogènes : articles de presse, pages encyclopédiques, travaux scientifiques, témoignages en ligne, contenus muséaux, archives numérisées, blogs militants, récits familiaux ou encore entretiens oraux. La Retirada y apparaît sous des formes multiples, allant des définitions factuelles et des rappels chronologiques (« février 1939 », « près de 500 000 réfugiés ») aux récits domestiques relatant le froid et la faim à Argelès, en passant par les descriptions des camps d’Argelès, de Rivesaltes ou d’Agde, les débats sur la légitimité de l’expression « camp de concentration » employée par l’administration française en 1939, ou les notices muséales qui cadrent l’événement dans une perspective patrimoniale européenne.
 
@@ -159,7 +159,7 @@ Dans le cas de la Retirada, les effets de cette étape dépendent étroitement d
 
 Parce qu’elle oriente silencieusement les formulations disponibles, cette étape agit comme un véritable pré-cadrage. Les corpus retenus déterminent les lignes interprétatives dominantes et relèguent d’autres perspectives à la marge, en particulier celles qui portent la conflictualité mémorielle ou des lectures critiques de l’action publique. Ce processus demeure largement opaque : ni les critères précis de sélection, ni les méthodes d’annotation, ni les objectifs fonctionnels assignés au modèle ne sont explicités. S’ajoute à cela que l’affinage reste, par construction, peu sensible aux ancrages sociaux situés : il produit un réglage valable pour tous, détaché des temporalités et des besoins mémoriels propres à des groupes spécifiques. De ce point de vue, il stabilise moins une connaissance qu’un horizon de réponses attendues.
 
-#### 3.2.3. Alignement éthique** **: sélection des récits acceptables
+#### 3.2.3. Alignement éthique : sélection des récits acceptables
 
 L’alignement vise à orienter le comportement du modèle vers des réponses jugées sûres, neutres et socialement acceptables. Il repose à la fois sur l’intervention d’annotateurs humains, qui comparent et hiérarchisent des « sorties » (réponses générées) selon des critères de clarté, de prudence et de conformité à des normes implicites de neutralité, et sur l’application de filtres automatiques qui bloquent ou pénalisent certaines séquences considérées comme sensibles (lexiques perçus comme violents, discriminatoires ou polémiques).
 
@@ -167,7 +167,7 @@ Appliquée à la Retirada, cette opération produit un effet de stabilisation du
 
 Ce mécanisme, en apparence protecteur, neutralise la conflictualité mémorielle. Les discours manifestement faux ou négationnistes sont certes exclus, mais, dans le même mouvement, les voix critiques et minoritaires se trouvent encore plus marginalisées dès lors qu’elles introduisent des dissonances dans le récit dominant. Le modèle consolide ainsi des scripts narratifs stabilisés, pédagogiques et peu susceptibles de heurter, mais au prix d’une réduction de la pluralité des mémoires. Il participe de facto à une forme automatisée de ce que Laurajane Smith (2006) décrit comme « authorized heritage discourse », désormais régulée par les valeurs implicites et les garde-fous des entreprises qui conçoivent les modèles.
 
-#### 3.2.4. Génération et post‑traitement** **: scénarisation neutre du passé
+#### 3.2.4. Génération et post‑traitement : scénarisation neutre du passé
 
 La dernière étape correspond au temps de l’interaction avec l’utilisateur. C’est ici que la mémoire statistique (pré-entraînement) et normative (alignement) est activée pour produire un énoncé fluide et recevable.
 

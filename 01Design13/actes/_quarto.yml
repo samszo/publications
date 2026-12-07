@@ -16,7 +16,6 @@ book:
       chapters:
         - chapitres/02-blanes.qmd
         - chapitres/10-pequignot.qmd
-        - chapitres/12-sauvage.qmd
     - part: "IA générative : discours, apprentissages et métiers"
       chapters:
         - chapitres/01-ben-amor.qmd
@@ -32,7 +31,7 @@ book:
     - part: "Intelligences collectives et écosystèmes hybrides"
       chapters:
         - chapitres/07-lacombe.qmd
-        - chapitres/13-szoniecky.qmd
+        - chapitres/12-szoniecky.qmd
 
 lang: fr
 bibliography: references.bib
@@ -49,13 +48,23 @@ filters:
   - style/index.lua
 
 format:
+  html:
+    theme: cosmo
+    css: style/01d.css
+    lang: fr
+    toc: true
+    toc-depth: 2
+    toc-title: "Sur cette page"
+    comments:
+      hypothesis:
+        theme: clean
   pdf:
     documentclass: scrbook
     classoption: [twoside, openright, fontsize=10pt]
     pdf-engine: xelatex
     # Futura est la police des actes 01D.12. Sur Mac, remplacer par « Futura » ;
     # TeX Gyre Adventor est l'équivalent libre utilisé par défaut.
-    mainfont: "TeX Gyre Adventor"
+    mainfont: "Futura"
     linestretch: 1.15
     geometry:
       - paperwidth=160mm

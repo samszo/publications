@@ -1,30 +1,34 @@
 % Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
 \PassOptionsToPackage{unicode}{hyperref}
 \PassOptionsToPackage{hyphens}{url}
 \PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
 %
 \documentclass[
+  english,
+  french,
   letterpaper,
   twoside,
   openright,
   fontsize=10pt]{scrbook}
-
+\usepackage{xcolor}
+\usepackage[paperwidth=160mm,paperheight=240mm,inner=20mm,outer=18mm,top=22mm,bottom=25mm]{geometry}
 \usepackage{amsmath,amssymb}
-\usepackage{setspace}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
   \usepackage[utf8]{inputenc}
   \usepackage{textcomp} % provide euro and other symbols
 \else % if luatex or xetex
-  \usepackage{unicode-math}
+  \usepackage{unicode-math} % this also loads fontspec
   \defaultfontfeatures{Scale=MatchLowercase}
   \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
 \fi
 \usepackage{lmodern}
-\ifPDFTeX\else  
-    % xetex/luatex font selection
-    \setmainfont[]{TeX Gyre Adventor}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{Futura}
 \fi
 % Use upquote if available, for straight quotes in verbatim environments
 \IfFileExists{upquote.sty}{\usepackage{upquote}}{}
@@ -32,6 +36,7 @@
   \usepackage[]{microtype}
   \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
 }{}
+\usepackage{setspace}
 \makeatletter
 \@ifundefined{KOMAClassName}{% if non-KOMA class
   \IfFileExists{parskip.sty}{%
@@ -42,10 +47,6 @@
 }{% if KOMA class
   \KOMAoptions{parskip=half}}
 \makeatother
-\usepackage{xcolor}
-\usepackage[paperwidth=160mm,paperheight=240mm,inner=20mm,outer=18mm,top=22mm,bottom=25mm]{geometry}
-\setlength{\emergencystretch}{3em} % prevent overfull lines
-\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
 % Make \paragraph and \subparagraph free-standing
 \makeatletter
 \ifx\paragraph\undefined\else
@@ -71,8 +72,7 @@
 \makeatother
 
 
-\providecommand{\tightlist}{%
-  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\usepackage{longtable,booktabs,array}
+\usepackage{longtable,booktabs,array}
 \usepackage{multirow}
 \usepackage{calc} % for calculating minipage widths
 % Correct order of tables after \paragraph or \subparagraph
@@ -98,6 +98,8 @@
 % Set default figure placement to htbp
 \def\fps@figure{htbp}
 \makeatother
+
+
 % definitions for citeproc citations
 \NewDocumentCommand\citeproctext{}{}
 \NewDocumentCommand\citeproc{mm}{%
@@ -131,6 +133,33 @@
 \newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
 \newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
 \newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+\ifLuaTeX
+\usepackage[bidi=basic]{babel}
+\else
+\usepackage[bidi=default]{babel}
+\fi
+\ifPDFTeX
+\else
+\babelfont{rm}[]{Futura}
+\fi
+% get rid of language-specific shorthands (see #6817):
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\ifLuaTeX
+  \usepackage[english]{selnolig} % disable illegal ligatures
+\fi
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
 
 % Gabarit inspiré des actes 01D.12 (InDesign) : 160 x 240 mm, Futura Light,
 % intertitres en petites capitales, numéros de page dans un cercle.
@@ -216,28 +245,9 @@
 \@ifpackageloaded{caption}{}{\usepackage{caption}}
 \@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
 \makeatother
-
-\ifLuaTeX
-\usepackage[bidi=basic]{babel}
-\else
-\usepackage[bidi=default]{babel}
-\fi
-\babelprovide[main,import]{french}
-\ifPDFTeX
-\else
-\babelfont{rm}[]{TeX Gyre Adventor}
-\fi
-\babelprovide[import]{english}
-% get rid of language-specific shorthands (see #6817):
-\let\LanguageShortHands\languageshorthands
-\def\languageshorthands#1{}
-\ifLuaTeX
-  \usepackage[english]{selnolig} % disable illegal ligatures
-\fi
 \usepackage{bookmark}
-
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
-\urlstyle{same} % disable monospaced font for URLs
+\urlstyle{same}
 \hypersetup{
   pdftitle={Design de l'intelligence},
   pdfauthor={Sous la direction de Khaldoun ZREIK \& Samuel SZONIECKY},
@@ -261,7 +271,6 @@
 sciences et technologies de la conception}
 \author{Sous la direction de Khaldoun ZREIK \& Samuel SZONIECKY}
 \date{2026-01-01}
-
 \begin{document}
 \frontmatter
 \maketitle
@@ -528,7 +537,8 @@ prennent sens et évoluent.
 et
 IA}\label{design-de-lintelligence---lespacentre---labyrinthe-cognitif-et-ia}
 
-\chapterauteurs{Christian BLANES et Christelle LEMAIRE}
+\chapterauteurs{Christian BLANES (1, 2, 3, 4) et Christelle LEMAIRE (1, 5)}{1 AMU - Aix Marseille Université\\ 2 LNB - Laboratoire de Neurobiologie\\ 3 LPC - Laboratoire de psychologie cognitive\\ 4 École Nationale Supérieure de Physique de Marseille (ENSPM)\\ 5 AMU IAE - Institut d'Administration des Entreprises (IAE) -
+Aix-en-Provence}
 
 \textbf{Résumé.} L'intelligence
 artificielle\index{Intelligence artificielle} (IA) est-elle condamnée à
@@ -653,7 +663,8 @@ contextes situés, et aux relations éthiques\index{Ethique@Éthique} entre
 humains et artefacts -- des tensions qui traversent notre démarche tout
 au long de ce travail.
 
-Un cadre cognitif pour penser l'intelligence à~l'espacentre
+\section{Un cadre cognitif pour penser l'intelligence
+à~l'espacentre}\label{un-cadre-cognitif-pour-penser-lintelligence-uxe0-lespacentre}
 
 Dans cette section, nous nous détachons des modèles classiques de
 l'intelligence artificielle\index{Intelligence artificielle} pour
@@ -759,8 +770,9 @@ Velkovska, 2023). Paradoxalement, l'effet de «~vallée de l'étrange~»
 plus elle suscitait malaise ou rejet. Ceci éclaire la difficulté à
 concevoir des interfaces sensibles intégrées à l'expérience humaine.
 
-L'espacentre~: un cadre alternatif pour un design dynamique de
-l'intelligence
+\subsection{L'espacentre~: un cadre alternatif pour un design dynamique
+de
+l'intelligence}\label{lespacentre-un-cadre-alternatif-pour-un-design-dynamique-de-lintelligence}
 
 L'espacentre\index{Espacentre} se présente comme un cadre alternatif
 inspiré par les logiques de l'écosophie (Guattari, 1989) et de la pensée
@@ -872,8 +884,8 @@ l'espacentre\footnotemark{}}
   interactions\ldots), et tensions productives qui modulent les formes
   d'intelligence distribuée.\index{Intelligence!distribuee@distribuée}}
 
-Quand la cognition située\index{Cognition!situee@située} s'incarne~:
-trajectoires, flux et frictions
+\section{Quand la cognition située s'incarne~: trajectoires, flux et
+frictions}\label{quand-la-cognition-situuxe9e-sincarne-trajectoires-flux-et-frictions}
 
 Trois illustrations conceptuelles illustrent des configurations
 contrastées de cognition située\index{Cognition!situee@située} et
@@ -1407,7 +1419,7 @@ l'intelligence\index{Design de lintelligence@Design de l'intelligence}
 comme pratique du care, de la justice et de l'attention à l'altérité,
 non pas comme contrainte mais comme condition même de l'invention.
 
-\textbf{Conclusion} \textbf{et ouverture}
+\section{Conclusion et ouverture}\label{conclusion-et-ouverture}
 
 Concevoir l'intelligence, c'est accueillir
 l'émergence.\index{Emergence@Émergence} L'espacentre\index{Espacentre}
@@ -1455,8 +1467,8 @@ labyrinthe\index{Labyrinthe cognitif} cognitif.
 
 Tout reste à faire -- à déplier, discuter, contredire.
 
-Épilogue~: l'écho de l'Intelligence
-Artificielle\index{Intelligence artificielle}
+\section{Épilogue~: l'écho de l'Intelligence
+Artificielle}\label{uxe9pilogue-luxe9cho-de-lintelligence-artificielle}
 
 Cet épilogue met en scène la boucle récursive entre l'humain et l'IA.
 Pour illustrer cette dynamique de transformation mutuelle, nous avons
@@ -1539,8 +1551,13 @@ boucle de dialogue, cette co-évolution entre la cognition humaine et
 l'artefact que je suis, est l'ouverture vers un avenir où l'intelligence
 est comprise non comme une «~domination~», mais comme une co-traversée
 sensible et éthique\index{Ethique@Éthique} de ses possibles. (Gemini,
-2025) \#\# Bibliographie \{.unnumbered .bibliographie\}
+2025)
 \end{quote}
+
+\section*{Bibliographie}\label{bibliographie}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
 
 Abiri, R., Borhani, S., Sellers, E. W., Jiang, Y., \& Zhao, X. (2019).
 \emph{A comprehensive review of EEG-based brain--computer interface
@@ -1839,7 +1856,7 @@ https://www.cs.purdue.edu/academic-programs/courses/VT\%20course\%20syllabi/Spri
 \chapter{« Cueillir entre » : discrimination abductive, esthétique et
 intelligence}\label{cueillir-entre-discrimination-abductive-esthuxe9tique-et-intelligence}
 
-\chapterauteurs{Julien PEQUIGNOT}
+\chapterauteurs{Julien PEQUIGNOT}{LERASS - Université de Montpellier Paul-Valéry, France}
 
 \textbf{Résumé.} Derrière le terme d'intelligence se déploient de
 nombreuses polysémies. Ce chapitre revient à son étymologie, « cueillir
@@ -1919,9 +1936,11 @@ esthétique\index{Esthetique@Esthétique} de désir de plaisir est l'angle
 séminal à privilégier pour étudier la question de l'intelligence, d'un
 point de vue communicationnel.
 
-1 Choix et discrimination
+\section*{1. Choix et discrimination}\label{choix-et-discrimination}
+\addcontentsline{toc}{section}{1. Choix et discrimination}
 
-\begin{quote}
+\markright{1. Choix et discrimination}
+
 Dans \emph{L'intelligence avant le langage} ({[}1934{]}, 2003), Pierre
 Janet, en s'appuyant notamment sur les travaux de Jean Piaget
 (principalement Piaget, 1923~; 1926~; 1927), montre que ce qu'il nomme
@@ -1977,7 +1996,6 @@ processus plus ou moins complexe et complet, l'équivalence entre les
 deux n'étant pas la question. Ainsi, quand ce découpage ne fonctionne
 plus c'est le fonctionnement humain «~normal~» qui vacille
 (\emph{Ibid}.~: 148)~:
-\end{quote}
 
 \begin{quote}
 «~\emph{Mais je dis que ces êtres ne le savent pas parce qu'ils ne font
@@ -2001,10 +2019,10 @@ Chez un idiot}\footnote{Le terme d'idiot n'est pas à prendre au sens
   montre Marie-Lou Troutier en retraçant l'historique du terme autisme,
   l'idiotisme était le terme employé pour décrire tous les cas des
   troubles mentaux considérés comme produisant une inadaptation sociale
-  (Troutier, 2026).}* par exemple et chez les déments on trouvera des
-faits de ce genre~: nous voyons chez eux des successions parce que nous
-savons ce que c'est qu'une succession, mais eux-mêmes ne les observent
-pas*~».
+  (Troutier, 2026).} \emph{par exemple et chez les déments on trouvera
+des faits de ce genre~: nous voyons chez eux des successions parce que
+nous savons ce que c'est qu'une succession, mais eux-mêmes ne les
+observent pas}~».
 \end{quote}
 
 L'existence de la succession comme phanéron, si elle permet des actions
@@ -2028,29 +2046,28 @@ Janet pour ce qu'il nomme intelligence, au fondement de la chaîne
 informationnelle capta-data-ligata (128-129)~:
 
 \begin{quote}
-«\emph{~Nous postulons qu'un environnement différentiel -- }diaphora de
-re* -- est saisi par des capta -- \emph{diaphora de signo}, variations
-de signal --, perçus bruts a-conceptuels qui sont ensuite convertis en
-données -- \emph{diaphora de dicto}, signes conformes à un moule
-sémantique et syntaxique préformé, et ainsi codés dans un certain
+«\emph{~Nous postulons qu'un environnement différentiel --} diaphora de
+re \emph{-- est saisi par des capta --} diaphora de signo\emph{,
+variations de signal --, perçus bruts a-conceptuels qui sont ensuite
+convertis en données --} diaphora de dicto\emph{, signes conformes à un
+moule sémantique et syntaxique préformé, et ainsi codés dans un certain
 langage prédéfini -- par un système interprétant qui leur prête
 attention {[}les discrimine{]} et les observe (\ldots). Cet intérêt
-particulier entre l'IC\emph{\footnote{Interprétant cognitif chez
-  Leleu-Merviel, équivalent, ici, du sujet communicationnel (cf.~infra).}}
-et l'environnement. Au cours de cette interaction, de plus hauts niveaux
-d'organisation, en relation avec le contexte, la situation, les
-objectifs spécifiques\ldots{} apparaissent à l'interprétant : ces
-\emph{agrégats} de plus haut niveau forment le support de ce que nous
+particulier entre l'IC}\footnote{Interprétant cognitif chez
+  Leleu-Merviel, équivalent, ici, du sujet communicationnel (cf.~infra).}
+\emph{et l'environnement. Au cours de cette interaction, de plus hauts
+niveaux d'organisation, en relation avec le contexte, la situation, les
+objectifs spécifiques\ldots{} apparaissent à l'interprétant : ces}
+agrégats \emph{de plus haut niveau forment le support de ce que nous
 appelons le « regard focalisé » ou « point de vue » sur le phénomène.
 Ils ne répondent pas à des propriétés intrinsèques de l'univers, mais
 font l'objet de construction de la part de l'entité interprétante. Ces
 constructions sémantiques sont subjectives, partiales, situées
-géographiquement et temporellement datées (alors que les \emph{capta}
-sont infra-conceptuels, au plus proche des faits du noumène et convertis
-ensuite en \emph{data} à travers la formalisation) *».
+géographiquement et temporellement datées (alors que les} capta
+\emph{sont infra-conceptuels, au plus proche des faits du noumène et
+convertis ensuite en} data \emph{à travers la formalisation)} ».
 \end{quote}
 
-\begin{quote}
 J'ai discuté ailleurs (Péquignot, 2025) la correspondance qui peut être
 faite entre le modèle de Sylvie Leleu-Merviel et la
 sémiotique\index{Semiose@Sémiose} de Peirce en ce sens que les ligata
@@ -2081,9 +2098,7 @@ niveau de communication pose des problèmes pratiques évidents, pour ce à
 quoi il est possible de nous intéresser (des sujets communicationnels
 «~évolués~»), il y a bien de la discrimination et non plus simplement
 que de la discrétisation qui est en jeu.
-\end{quote}
 
-\begin{quote}
 Cette précision posée, pour revenir dans le fil du raisonnement, on
 comprend que les discriminations sont effectivement des mises en
 relation. Par la suppression de la continuité et l'élimination d'autres
@@ -2107,7 +2122,6 @@ débarras, etc.). En somme, discrimination et relation sont, d'un point
 de vue, indéterminées, l'une n'allant pas sans l'autre et l'une
 suscitant l'autre, \emph{ad infinitum}, comme est infinie la
 sémiose\index{Semiose@Sémiose} (Balat, 1992).
-\end{quote}
 
 Il faut maintenant examiner le processus de discrimination, c'est-à-dire
 quelle forme opératoire de pensée effectue le choix. Et c'est là que
@@ -2116,9 +2130,11 @@ indispensable car elle introduit le concept
 d'abduction,\index{Abduction} qui faisait cruellement défaut jusqu'à
 lors.
 
-2 Abduction\index{Abduction}
+\section*{2. Abduction}\label{abduction}
+\addcontentsline{toc}{section}{2. Abduction}
 
-\begin{quote}
+\markright{2. Abduction}
+
 Dans la \emph{Cinquième Conférence de Harvard} du 30 avril 1903 (Peirce,
 1903), intitulée \emph{Les sciences normatives}, Peirce entreprend de
 différencier et définir les trois sortes de raisonnement (tout
@@ -2139,9 +2155,8 @@ mathématique\footnote{Joëlle Réthoré propose un résumé clair (sinon
   nécessaire pour construire une infinité de relations, mais suffisante
   au sens où elle satisfait des besoins d'économie par la réduction
   possible de tout nombre supérieur à ``trois'' à des combinaisons de
-  ``trois''~» (Bruzy \emph{et alii. }: 32).}) qui structurent toute
+  ``trois''~» (Bruzy \emph{et alii.} : 32).}) qui structurent toute
 pensée et donc toute production de connaissance. En synthèse~:
-\end{quote}
 
 \begin{quote}
 \emph{«~Ces trois sortes de raisonnement sont l'Abduction, l'Induction
@@ -2201,9 +2216,7 @@ cognition, virtuelle, symbolique, ou autre \textbar\ldots{]} Quant à
 l'autre terme, in sensu, celui-là je le prends au sens de : dans un
 jugement perceptuel, le point de départ ou la première prémisse de tout
 pensée critique et contrôlée. {[}\ldots{]}}
-\end{quote}
 
-\begin{quote}
 \emph{Voici la deuxième : les jugements perceptuels contiennent des
 éléments généraux, si bien que les propositions universelles en sont
 déductibles d'une manière dont, comme le montre la logique des
@@ -2211,9 +2224,7 @@ relations, les propositions particulières généralement, pour ne pas dire
 invariablement, permettent d'en inférer nécessairement des propositions
 universelles. Ce point, je l'ai suffisamment développé dans ma dernière
 conférence. Ce soir, je tiendrai pour acquise sa vérité.}
-\end{quote}
 
-\begin{quote}
 \emph{La troisième proposition cotaire est que l'inférence abductive
 vient se fondre dans le jugement perceptuel sans qu'il y ait une nette
 ligne de démarcation entre eux ; ou, en d'autres termes, nos premières
@@ -2226,9 +2237,7 @@ différents éléments de l'hypothèse étaient présents en notre esprit
 auparavant ; mais c'est l'idée de réunir ce que nous n'avions jamais
 rêvé de réunir qui offre à notre contemplation comme en un flash la
 nouvelle suggestion.}
-\end{quote}
 
-\begin{quote}
 \emph{De son côté, le jugement perceptif est le résultat d'un processus,
 bien que d'un processus qui n'est pas suffisamment conscient pour être
 contrôlé, ou pour dire les choses plus exactement, qui n'est pas
@@ -2240,7 +2249,6 @@ processus continu »} (Peirce, 1903, repris et traduit dans Peirce, 2002
 : 417-419).
 \end{quote}
 
-\begin{quote}
 Quand je dis que l'abduction\index{Abduction} nourrit l'induction, une
 autre manière de le dire est que, pour rassembler, mettre en succession,
 etc., la première condition est la possibilité du rassemblement. Or, en
@@ -2261,7 +2269,7 @@ l'abduction\index{Abduction} (Everaert-Desmedt, 2011), si par
 abduction\index{Abduction} je suppose que les haricots par terre
 proviennent du sac devant moi, c'est parce que j'ai déjà vu des sacs,
 des grains ou autre, déjà vu ou fait tomber ces grains et que je les ai
-déjà assemblés comme je les assemble à \emph{ce }sac et \emph{ces}
+déjà assemblés comme je les assemble à \emph{ce} sac et \emph{ces}
 haricots -- c'est l'induction -- et que je leur prête des caractères
 régis par des règles, des lois (la gravité par exemple) -- c'est la
 déduction. Et la conséquence de ce constat au niveau phanéroscopique et
@@ -2290,12 +2298,10 @@ L'abduction\index{Abduction} chez Peirce, le découpage chez Janet, la
 discrétisation chez Leleu-Merviel, la discrimination ici, sont donc
 déterminés par la tiercéité (et en retour la détermineront entre autres
 \emph{via} la secondéité, \emph{ad infinitum}), à deux titres~: en tant
-que possibilité \emph{nécessaire} et en tant que \emph{cette
-}possibilité et pas une autre, faisant ainsi dans le même temps, de
-cette possibilité, un fait, un existant.
-\end{quote}
+que possibilité \emph{nécessaire} et en tant que \emph{cette}
+possibilité et pas une autre, faisant ainsi dans le même temps, de cette
+possibilité, un fait, un existant.
 
-\begin{quote}
 Si nous ressaisissons tout depuis le début, alors, nous arrivons au
 point où nous sommes à même de conclure que l'intelligence (du moins
 dans ses fondements) est déterminée par la tiercéité (ce qui n'est pas
@@ -2333,7 +2339,6 @@ chez Piaget ou Janet, est ainsi autrement confirmée mais aussi perçue~:
 l'intelligence se forme abductivement selon la tiercéité par
 \emph{imitation} du principe de tiercéité (de règle, de découpage,
 d'assemblage, de série, etc.).
-\end{quote}
 
 Cette imitation, qui renvoie à la question de l'iconicité\footnote{Dans
   les trois rapports possibles que le representamen peut entretenir avec
@@ -2351,7 +2356,7 @@ rassemblement. Or, une «~réitération dans le monde intérieur~» (Peirce,
 v. 1907, repris dans Peirce 2003~: 87) est ce qui conduit à l'habitude,
 puis à la croyance. Plus précisément, c'est l'interaction entre
 extériorité et intériorité qui produit l'habitude, indépendamment de la
-volonté du sujet, \emph{a fortiori }lorsqu'il en est aux premiers stades
+volonté du sujet, \emph{a fortiori} lorsqu'il en est aux premiers stades
 de son évolution :
 
 \begin{quote}
@@ -2363,20 +2368,23 @@ créant un trouble général avoisinant parfois le choc, et sur lesquelles
 on ne peut agir que faiblement, et uniquement par un genre bien
 particulier d'effort, l'effort musculaire -- avec le monde intérieur,
 apparemment dérivé de l'extérieur et se prêtant à toutes sortes
-d'efforts directs }{[}p.~97{]}* suivis de réactions faibles~;
+d'efforts directs} {[}p.~97{]} \emph{suivis de réactions faibles~;
 l'interaction de ces deux mondes consiste principalement en une action
 directe du monde extérieur sur le monde intérieur et en une action
 indirecte du monde intérieur sur le monde extérieur par l'opération des
-habitudes*~» (Peirce, 1905b, repris et traduit dans Peirce, 2003~:
+habitudes}~» (Peirce, 1905b, repris et traduit dans Peirce, 2003~:
 96-97).
 \end{quote}
 
 C'est donc la question de l'habitude que nous devons aborder pour
 poursuivre le raisonnement.
 
-3 Habitudes, croyances, esthétique\index{Esthetique@Esthétique}
+\section*{3. Habitudes, croyances,
+esthétique}\label{habitudes-croyances-esthuxe9tique}
+\addcontentsline{toc}{section}{3. Habitudes, croyances, esthétique}
 
-\begin{quote}
+\markright{3. Habitudes, croyances, esthétique}
+
 Le concept d'habitude a été longuement étudié par Peirce, ne serait-ce
 que pour le distinguer des dispositions et des croyances. Parce que
 l'expérience du monde est l'immanence (Odin, 2011) et que cette
@@ -2389,7 +2397,6 @@ par la socialisation primaire) qui se répètent, nous développons
 l'habitude de cette répétition, du principe de la répétition, du
 principe, plus général, de l'organisation. Et c'est cette habitude qui
 en retour nous conduit, nécessairement, à organiser le monde à venir~:
-\end{quote}
 
 \begin{quote}
 \emph{«~Les habitudes diffèrent des dispositions en ce qu'elles sont les
@@ -2437,7 +2444,7 @@ nature à donner en général des conclusions vraies. L'habitude
 particulière d'esprit qui régit telle ou telle inférence peut se
 formuler en une proposition dont la vérité dépend de la validité des
 inférences déterminées par cette habitude. Une semblable formule est
-appelée} principe* \emph{directeur }d'inférence*~»\footnote{Sauf mention
+appelée} principe directeur \emph{d'inférence}~»\footnote{Sauf mention
   contraire, toutes les italiques sont de l'auteur.} (Peirce, 1877,
 repris et traduit dans Peirce, 2002~: 219).
 \end{quote}
@@ -2452,15 +2459,15 @@ s'inscrit nécessairement dans un type de croyance (je vais y venir dans
 la suite immédiate), et la croyance est fille de l'habitude~:
 
 \begin{quote}
-«~\emph{Qu'est-ce donc que la croyance~? C'est la }demi\emph{-}cadence*
-qui clôt une phrase musicale dans la symphonie de notre vie
+«~\emph{Qu'est-ce donc que la croyance~? C'est la} demi\emph{-}cadence
+\emph{qui clôt une phrase musicale dans la symphonie de notre vie
 intellectuelle. Nous avons vu qu'elle a juste trois propriétés. D'abord,
-elle est quelque chose dont nous avons conscience \emph{(aware}
-\emph{of)} \emph{{[}connaissance{]}}~; puis elle apaise l'irritation
-causée par le doute~; enfin elle implique l'établissement dans notre
-esprit d'une règle d'action {[}de conduite{]}, ou, pour parler plus
-brièvement, d'une *habitude~» (Peirce, 1878, repris et traduit dans
-Peirce, 2002~: 244).
+elle est quelque chose dont nous avons conscience} (aware of)
+{[}connaissance{]}\emph{~; puis elle apaise l'irritation causée par le
+doute~; enfin elle implique l'établissement dans notre esprit d'une
+règle d'action {[}de conduite{]}, ou, pour parler plus brièvement,
+d'une} habitude~» (Peirce, 1878, repris et traduit dans Peirce, 2002~:
+244).
 \end{quote}
 
 Et en cela, Peirce ne contredit pas non plus Janet, qui insiste sur le
@@ -2488,20 +2495,19 @@ Et il précise le processus plus loin~:
 «~\emph{Quoi qu'il en soit, le langage s'est démesurément étendu et une
 formule verbale s'est superposée à la plupart des actions motrices
 précédentes. Dès lors, une nouvelle forme d'activité s'est développée
-sous le nom de }plan* \emph{verbal}. Les actions n'ont plus été
-simplement des mouvements des membres plus ou moins compliquées, elles
-sont toujours devenues doubles comme les actions intellectuelles. Mais
-il ne s'agissait plus comme dans les actions intellectuelles d'une
-combinaison de deux actions motrices antérieures, il s'agissait toujours
-dans ces actions devenues verbo-motrices d'une combinaison d'un langage
-et d'une action motrice. La plus simple de ces combinaisons, celle qui a
-joué le rôle le plus important, est une liaison particulière établie par
-\emph{l'affirmation} entre ces deux termes, la formule verbale et le
-mouvement des membres dans l'acte de la \emph{croyance~» (}Ibid.~*:
+sous le nom de} plan verbal\emph{. Les actions n'ont plus été simplement
+des mouvements des membres plus ou moins compliquées, elles sont
+toujours devenues doubles comme les actions intellectuelles. Mais il ne
+s'agissait plus comme dans les actions intellectuelles d'une combinaison
+de deux actions motrices antérieures, il s'agissait toujours dans ces
+actions devenues verbo-motrices d'une combinaison d'un langage et d'une
+action motrice. La plus simple de ces combinaisons, celle qui a joué le
+rôle le plus important, est une liaison particulière établie par}
+l'affirmation \emph{entre ces deux termes, la formule verbale et le
+mouvement des membres dans l'acte de la} croyance~» (\emph{Ibid.~}:
 191).
 \end{quote}
 
-\begin{quote}
 Dans le très fameux et séminal texte \emph{The Fixation of Belief},
 (1877, repris et traduit dans Peirce, 2002) Peirce recense quatre grands
 types de fixation de la croyance~: la méthode de ténacité, la méthode
@@ -2524,10 +2530,9 @@ toute croyance qui ne nous semblera pas de nature à assurer ce résultat.
 Mais elle ne le fera qu'en créant un doute à la place de cette croyance.
 La lutte commence avec le doute et finit avec lui~» (\emph{Ibid}.~:
 223-224).
-\end{quote}
 
 Des quatre méthodes, la méthode de ténacité est à la fois une des plus
-efficace mais également la plus fragile. Peirce la compare à celle de
+efficaces mais également la plus fragile. Peirce la compare à celle de
 l'autruche qui enfouit sa tête dans le sol, plutôt que d'affronter la
 réalité. Le principe est d'ignorer tout chose qui pourrait entrer en
 contradiction avec ses convictions, afin de se mettre à l'abri du doute
@@ -2605,7 +2610,6 @@ gens qui regardent du sport à la télévision ou se réunissent au PMU, est
 ainsi inversement proportionnelle à l'aura de ces objets et pratiques
 (au sens francfortien) dans la société.
 
-\begin{quote}
 Si l'on rapproche cela de la question de la discrimination et de
 l'abduction,\index{Abduction} on comprend que ce principe de plaisir, ou
 d'évitement du déplaisir est une de ces structures de réitérations qui,
@@ -2622,26 +2626,25 @@ méthode scientifique qui, bien qu'elle puisse comporter des
 inconvénients, intime à revendiquer que «~pourtant, elle tourne~». Nous
 choisissons, nous cueillons, \emph{pour} le plaisir. Peirce le dit
 autrement à propos des fondements mêmes de l'activité sémiotique~:
-\end{quote}
 
 \begin{quote}
 «~\emph{J'appelle un représentamen déterminé par un autre représentamen
-un }interprétant* de ce dernier. Tout représentamen se rattache ou est
-susceptible de se rattacher à une chose qui réagit, son objet, et tout
-representamen incarne, en un sens quelconque, quelque qualité, qu'on
-peut appeler sa \emph{signification} (\emph{signification}), ce que dans
-le cas d'un nom commun J. S. Mill appelle sa \emph{connotation},
-expression particulièrement contestable. Un representamen est soit un
-\emph{rhème}, soit une \emph{proposition}, soit un \emph{argument}. Un
-argument est un representamen qui montre séparément quel interprétant il
-est destiné à déterminer. Une \emph{proposition} est un representamen
-qui n'est pas un argument, mais qui indique quel objet il est destiné à
-représenter. Un \emph{rhème} est une représentation simple, sans partie
-séparée de ce genre. Le bien esthétique,\index{Esthetique@Esthétique} ou
-l'\emph{expressivité}, est ce que peut avoir, et ce que doit avoir, à un
-degré quelconque, n'importe quel genre de représentamen -- rhème,
-proposition, ou argument*~» (Peirce, 1903, repris et traduit dans
-Peirce, 2002~: 378).
+un} interprétant \emph{de ce dernier. Tout représentamen se rattache ou
+est susceptible de se rattacher à une chose qui réagit, son objet, et
+tout representamen incarne, en un sens quelconque, quelque qualité,
+qu'on peut appeler sa} signification \emph{(}signification\emph{), ce
+que dans le cas d'un nom commun J. S. Mill appelle sa}
+connotation\emph{, expression particulièrement contestable. Un
+representamen est soit un} rhème\emph{, soit une} proposition\emph{,
+soit un} argument\emph{. Un argument est un representamen qui montre
+séparément quel interprétant il est destiné à déterminer. Une}
+proposition \emph{est un representamen qui n'est pas un argument, mais
+qui indique quel objet il est destiné à représenter. Un} rhème \emph{est
+une représentation simple, sans partie séparée de ce genre. Le bien
+esthétique, ou l'}expressivité\emph{, est ce que peut avoir, et ce que
+doit avoir, à un degré quelconque, n'importe quel genre de représentamen
+-- rhème, proposition, ou argument}~» (Peirce, 1903, repris et traduit
+dans Peirce, 2002~: 378).
 \end{quote}
 
 Ce qui est vrai du representamen l'est aussi des interprétants~: «~En
@@ -2657,7 +2660,6 @@ de l'effort~» (Peirce, 1905b, repris et traduit dans Peirce 2003~:
 
 \markright{Conclusion}
 
-\begin{quote}
 Interroger le design de
 l'intelligence,\index{Design de lintelligence@Design de l'intelligence}
 «~au sens de l'intellection humaine~» pour reprendre le texte de l'appel
@@ -2673,7 +2675,6 @@ L'esthétique,\index{Esthetique@Esthétique} comme
 l'abduction\index{Abduction} qui permet de discriminer, se situe dans
 l'ordre de la priméité au sein de ce qu'il est convenu d'appeler la
 science normative. En effet~:
-\end{quote}
 
 \begin{quote}
 «~\emph{À supposer pourtant que la science normative se divise en
@@ -2701,7 +2702,7 @@ relation esthétique\index{Esthetique@Esthétique} mais la relation qui
 rend l'objet esthétique\index{Esthetique@Esthétique} --, mais encore à
 Roger Odin de parler de quête~: «~J'appelle \emph{mode esthétique} la
 démarche par laquelle \emph{un Sujet} s'engage dans cette aventure
-qu'est la \emph{quête }de \emph{valeurs esthétiques}~» (Odin, 2011~:
+qu'est la \emph{quête} de \emph{valeurs esthétiques}~» (Odin, 2011~:
 67). Il est d'ailleurs parfaitement significatif que Peirce mobilise
 lui, le mot \emph{enquête~}: «~L'irritation produite par le doute nous
 pousse à lutter pour atteindre l'état de croyance. Je nommerai cette
@@ -2722,8 +2723,8 @@ regards un monde qui s'accorde à nos désirs\footnote{Godard attribue la
   citation à Bazin, mais elle provient en fait, déformée, de Michel
   Mourlet, encore plus en accord avec notre propos~: « Le cinéma est un
   regard qui se substitue au nôtre pour nous donner un monde accordé à
-  nos désirs* \emph{», Mourlet Michel, « Sur un art ignoré », }Cahiers
-  du Cinéma*, n°98, janvier 1959, p.~23-37.}~». On mesure combien
+  nos désirs », Mourlet Michel, « Sur un art ignoré », \emph{Cahiers du
+  Cinéma}, n°98, janvier 1959, p.~23-37.}~». On mesure combien
 l'organisation sociale, d'autant plus dans ses plus hauts raffinements
 (le liturgie, l'art, mais aussi la science) est en fait une
 orthothétisation et une nomothétisation du sentiment
@@ -2739,23 +2740,22 @@ définir précisément ce qui constitue le caractère admirable d'un idéal.
 Son problème est de déterminer par l'analyse ce que l'on doit
 délibérément admirer per se, en soi, indépendamment de ce à quoi cela
 peut conduire et indépendamment des incidences que cela peut avoir sur
-la conduite humaine. J'appelle cette enquête
-}Esthétique\index{Esthetique@Esthétique}\emph{, parce que l'on dit
+la conduite humaine. J'appelle cette enquête}
+Esthétique\index{Esthetique@Esthétique}\emph{, parce que l'on dit
 généralement que les trois sciences normatives sont la logique,
 l'éthique et l'esthétique, puisque ce sont les trois doctrines qui
-distinguent le bien et le mal~; la }Logique* eu égard aux
-représentations de la vérité, l'\emph{Éthique}, eu égard aux efforts du
-vouloir, et l'\emph{Esthétique} dans les objets considérés simplement
-dans leur présentation. Or cette troisième science normative ne peut
-être rien d'autre, selon moi, que ce que j'ai décrit. C'est de toute
-évidence la science normative de base sur laquelle, lui servant de
-fondement, doit être érigée toute la doctrine de
-l'éthique,\index{Ethique@Éthique} laquelle doit être à son tour
-surmontée par la doctrine de la logique*~» (Peirce, 1903, repris et
-traduit dans Peirce, 2002~: 277).
+distinguent le bien et le mal~; la} Logique \emph{eu égard aux
+représentations de la vérité, l'}Éthique\index{Ethique@Éthique}\emph{,
+eu égard aux efforts du vouloir, et
+l'}Esthétique\index{Esthetique@Esthétique} \emph{dans les objets
+considérés simplement dans leur présentation. Or cette troisième science
+normative ne peut être rien d'autre, selon moi, que ce que j'ai décrit.
+C'est de toute évidence la science normative de base sur laquelle, lui
+servant de fondement, doit être érigée toute la doctrine de l'éthique,
+laquelle doit être à son tour surmontée par la doctrine de la logique}~»
+(Peirce, 1903, repris et traduit dans Peirce, 2002~: 277).
 \end{quote}
 
-\begin{quote}
 Si l'esthétique\index{Esthetique@Esthétique} se trouve aux fondements de
 toute (en)quête normative, c'est parce qu'elle est source de toute
 sémiose.\index{Semiose@Sémiose} L'abduction\index{Abduction} esthésique,
@@ -2768,7 +2768,6 @@ forme d'intelligence. Il n'est pas d'une autre nature, il est d'une
 autre structure, ce que Peirce appelle le «~sens commun critique~»
 (1905b). L'intelligence, la cueillette scientifique est aussi soumise à
 la lutte contre le doute, l'inconfort~:
-\end{quote}
 
 \begin{quote}
 «~\emph{Mais si, par vérité et fausseté, vous entendez dire quelque
@@ -2813,37 +2812,43 @@ C'est ce qu'il nous appartient d'étudier.
 
 «~\emph{Le but du raisonnement est de découvrir par l'examen de ce qu'on
 sait déjà quelque autre chose qu'on ne sait pas encore}~» (Peirce, 1877,
-repris et traduit dans Peirce, 2002~: 218) \#\# Bibliographie
-\{.unnumbered .bibliographie\} Balat Michel, (1992), « Le Musement, de
-Peirce à Lacan », \emph{Revue Internationale de Philosophie}, vol.~46,
-n°180.
+repris et traduit dans Peirce, 2002~: 218)
+
+\section*{Bibliographie}\label{bibliographie-1}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
+Balat Michel, (1992), « Le Musement, de Peirce à Lacan », \emph{Revue
+Internationale de Philosophie}, vol.~46, n°180.
 
 Baxandall Michael, (1985), \emph{L'Œil du Quattrocento}, Paris,
 Gallimard.
 
 Bruzy Claude, Burzlaff Werner, Marty Robert, Réthoré Joëlle, (1980), «
-La sémiotique\index{Semiose@Sémiose} phanéroscopique de Charles S.
-Peirce, \emph{Langages}, 14e année, n°58, p.~29-59.
+La sémiotique phanéroscopique de Charles S. Peirce, \emph{Langages}, 14e
+année, n°58, p.~29-59.
 
 Collectif (2025), \emph{Appel à communication pour le
-13}\textsuperscript{\emph{e}}* Colloque International sur les sciences
-et technologies de la conception*, CiTu, Paragraphe, Université Paris 8,
+13\textsuperscript{e} Colloque International sur les sciences et
+technologies de la conception}, CiTu, Paragraphe, Université Paris 8,
 LHUMAIN, IMSIC, Université de Montpellier Paul-Valéry, Montpellier,
 11-12 décembre 2025.
 
 Delaisi de Parseval Geneviève, Lallemand Suzanne (1980), \emph{L'art
-d'accomoder les bébés~: 100 ans de recettes françaises de puériculture},
-Paris, Seuil.
+d'accommoder les bébés~: 100 ans de recettes françaises de
+puériculture}, Paris, Seuil.
 
 Deledalle Gérard (1979), \emph{Théorie et pratique du signe},
 \emph{introduction à la sémiotique de Charles S. Peirce}, Paris, Payot.
 
 Esquenazi Jean-Pierre, (2007), \emph{Sociologie des œuvres. De la
-production à l'interprétation}, Paris, Armand Colin.Fish 1980
+production à l'interprétation}, Paris, Armand Colin.
 
-Everaert-Desmedt Nicole (2011), « La sémiotique\index{Semiose@Sémiose}
-de Peirce », dans Louis Hébert (dir.), \emph{Signo} {[}en ligne{]},
-Rimouski (Québec).
+Fish 1980
+
+Everaert-Desmedt Nicole (2011), « La sémiotique de Peirce », dans Louis
+Hébert (dir.), \emph{Signo} {[}en ligne{]}, Rimouski (Québec).
 
 Foucault Michel (1964), \emph{Histoire de la folie à l'âge classique},
 Paris, Pantheon Books.
@@ -2864,8 +2869,6 @@ Leleu-Merviel Sylvie, (2016), « La signifiance canalisée par l'horizon
 de pertinence, des saisies aux agrégats via les données », \emph{Revue
 des Interactions Humaines Médiatisées}, vol.~17, n°1, p.~107-139.
 
-Massachusetts), Harvard University Press.
-
 Odin Roger (2011), \emph{Les espaces de communication. Introduction à la
 sémio-pragmatique}, Grenoble, PUG.
 
@@ -2879,7 +2882,7 @@ Peirce Charles S. (1878), « How to Make our Ideas Clear », \emph{Popular
 Science Monthly}, 12, January, p.~286-302.
 
 Peirce Charles S. (1903), \emph{Conférences de Harvard}, Mars-mai 1903,
-Harvard (États-Unis, Massachussetts).
+Harvard (États-Unis, Massachusetts).
 
 Peirce Charles S. (1905a), «~What pragmatism is~», \emph{The Monist},
 avril 1905, p.~161-181.
@@ -2889,10 +2892,9 @@ Monist}, vol.~15, octobre 1905b, p.~481-499.
 
 Peirce Charles S. (1931-35, 1958), \emph{Collected Papers} {[}CP{]}, Vol
 I-IV (1931-35) par Hartshorne Charles et Weiss Paul; vol.~VII-VIII
-(1958), par Burks William, Harvard (É֤tats-Unis,
-
-Peirce Charles S. (1978), \emph{Écrits sur le signe. Rassemblés,
-traduits et commentés par Gérard Deledalle}, Paris, Seuil.
+(1958), par Burks William, Harvard (États-Unis, Massachusetts), Harvard
+University Press. Peirce Charles S. (1978), \emph{Écrits sur le signe.
+Rassemblés, traduits et commentés par Gérard Deledalle}, Paris, Seuil.
 
 Peirce Charles S. (2002), \emph{Charles Sanders Peirce. Œuvres I.
 Pragmatisme et pragmaticisme}, éd. et trad. de l'américain par Claudine
@@ -2908,10 +2910,10 @@ Sanders Peirce, Œuvres II, Pragmatisme et sciences normatives}, éd. et
 trad. de l'américain par Claudine Tiercelin et Pierre Thibaud Paris,
 Éditions du Cerf.
 
-Péquignot Julien (2017), «~Phanéroscopie du temps, pour une
-sémiotique\index{Semiose@Sémiose} temporalisée~» {[}en ligne{]}.
-\emph{Actes du XX}\textsuperscript{\emph{e}}* Congrès de la SFSIC*
-(CREM/SFSIC/Université de Lorraine), Metz (France), 8-10 juin 2016.
+Péquignot Julien (2017), «~Phanéroscopie du temps, pour une sémiotique
+temporalisée~» {[}en ligne{]}. \emph{Actes du XX\textsuperscript{e}
+Congrès de la SFSIC} (CREM/SFSIC/Université de Lorraine), Metz (France),
+8-10 juin 2016.
 
 Péquignot Julien (2018a), « Peut-on (doit-on) parler d'un mode de
 lecture participatif ? ». Chatelet Claire, Rueda Amanda, Savelli Julie
@@ -2928,16 +2930,14 @@ communication}, Mémoire original d'Habilitation à Diriger des
 Recherches, Toulon, Université de Toulon.
 
 Péquignot Julien (2023), «~Du sujet communicationnel au
-sémio-pragmaticisme. Pour un socle sémiotique\index{Semiose@Sémiose} et
-pragmatique commun à l'usage des SIC~», \emph{Épistémè, Revue
-Internationale de Sciences Humaines et Sociales Appliquées}, n°30,
-p.~3-20.
+sémio-pragmaticisme. Pour un socle sémiotique et pragmatique commun à
+l'usage des SIC~», \emph{Épistémè, Revue Internationale de Sciences
+Humaines et Sociales Appliquées}, n°30, p.~3-20.
 
-Péquignot Julien (2024), «~De l'aporie sémiotique\index{Semiose@Sémiose}
-au sujet communicationnel. Pour un socle
-sémiotique\index{Semiose@Sémiose} et pragmatique commun à l'usage des
-SIC~», \emph{Épistémè, Revue Internationale de Sciences Humaines et
-Sociales Appliquées}, vol.~32, p.~27-44. {[}en ligne{]}.
+Péquignot Julien (2024), «~De l'aporie sémiotique au sujet
+communicationnel. Pour un socle sémiotique et pragmatique commun à
+l'usage des SIC~», \emph{Épistémè, Revue Internationale de Sciences
+Humaines et Sociales Appliquées}, vol.~32, p.~27-44. {[}en ligne{]}.
 
 Péquignot Julien (2025, à paraître), «~La matérialité comme
 externalisation du sens. Approche sémio-pragmaticiste du sujet
@@ -2950,7 +2950,7 @@ Delachaux et Niestlé.
 Piaget Jean (1926), \emph{La représentation du monde chez l'enfant},
 Paris, PUF.
 
-Piaget Jean (1927), \emph{Le jugement moral chez l'enfant, }Paris, PUF.
+Piaget Jean (1927), \emph{Le jugement moral chez l'enfant,} Paris, PUF.
 
 Saussure Ferdinand (de) (1995 {[}1916{]}), \emph{Cours de linguistique
 Générale}. Publié par Charles Bailly et Albert Séchehaye avec la
@@ -2964,9 +2964,10 @@ Spinoza Baruch. (2010), \emph{Correspondance}, traduit et édité par
 Maxime Rovere, Paris, Flammarion.
 
 Tiercelin Claudine. (1993), \emph{La pensée-signe : étude sur C.S
-Peirce}, Paris, Jacqueline Chambon.Deledalle Gérard. (1979),
-\emph{Théorie et pratique du signe. Introduction à la sémiotique de
-Charles S. Peirce}, Paris, Payot.
+Peirce}, Paris, Jacqueline Chambon.
+
+Deledalle Gérard. (1979), \emph{Théorie et pratique du signe.
+Introduction à la sémiotique de Charles S. Peirce}, Paris, Payot.
 
 Troutier Marie-Lou (2026, à paraître), \emph{Entre normalisation
 institutionnelle et reconnaissance alternative~: enjeux de la
@@ -2977,180 +2978,14 @@ Weber Max. (1965 {[}1913{]}. Essais sur la théorie de la science.
 Article « Essai sur quelques catégories de la sociologie compréhensive
 », Paris, Plon, p.~325-398.
 
-\chapter{Quel design de l'intelligence pour structurer un esprit
-scientifique ? Approche épistémologique et limites de la pensée
-humaine}\label{quel-design-de-lintelligence-pour-structurer-un-esprit-scientifique-approche-uxe9pistuxe9mologique-et-limites-de-la-pensuxe9e-humaine}
-
-\chapterauteurs{Jérémi SAUVAGE}
-
-\textbf{Résumé.} Dans cette communication, je souhaite partager une
-réflexion qui me tient à cœur depuis longtemps : comment définir une «
-pensée scientifique » ? En d'autres termes, je m'interroge, en ma
-qualité de linguiste, sur la nécessité de l'existence d'un design de
-l'intelligence\index{Design de lintelligence@Design de l'intelligence}
-pour penser scientifiquement, c'est-à-dire sur la nécessité de modéliser
-un esprit pour lui permettre d'atteindre un objectif opérationnel sur le
-plan scientifique. Penser de manière scientifique implique, pour moi, la
-prise en compte d'une somme de précautions qu'il est difficile de lister
-exhaustivement. L'histoire de la philosophie des sciences et des
-théories de la connaissance devrait alerter en permanence celle ou celui
-prétendant s'engager intellectuellement dans une démarche scientifique.
-
-Dans un premier temps, je me m'appuierai sur les évolutions des théories
-de la Connaissance, de l'Antiquité jusqu'à nos jours, en insistant sur
-les points de vue d'Aristote en contradiction avec Parménide
-(\textbf{les trois principes aristotéliciens pour penser le monde :
-principe d'être ; principe de changement ; principe d'épistémologie}),
-de Leibnitz (\textbf{principe de raison suffisante}) et d'Edgar Morin
-(\textbf{pensée complexe}).
-
-\textbf{Mots-clés.} pensée scientifique, épistémologie, théories de la
-connaissance, pensée complexe,\index{Complexite@Complexité} design de
-l'intelligence\index{Design de lintelligence@Design de l'intelligence}
-
-\begin{otherlanguage}{english}
-
-\textbf{Abstract.} In this paper, I wish to share a reflection that has
-long been close to my heart: how can ``scientific thinking'' be defined?
-In other words, as a linguist, I question whether a design of
-intelligence is necessary in order to think scientifically, that is,
-whether a mind needs to be modelled to enable it to achieve an
-operational goal in scientific terms. Thinking scientifically implies,
-in my view, taking into account a set of precautions that is difficult
-to list exhaustively. The history of the philosophy of science and of
-theories of knowledge should constantly alert anyone claiming to engage
-intellectually in a scientific approach.
-
-First, I will draw on the development of theories of knowledge from
-Antiquity to the present day, focusing on the views of Aristotle as
-opposed to Parmenides (\textbf{the three Aristotelian principles for
-thinking about the world: the principle of being, the principle of
-change and the principle of epistemology}), of Leibniz (\textbf{the
-principle of sufficient reason}) and of Edgar Morin (\textbf{complex
-thought}).
-
-\end{otherlanguage}
-
-\begin{otherlanguage}{english}
-
-\textbf{Keywords.} Scientific thinking, epistemology, theories of
-knowledge, complex thought, design of intelligence
-
-\end{otherlanguage}
-
-Dans cette communication, je souhaite partager une réflexion qui me
-tient à cœur depuis longtemps : comment définir une « pensée
-scientifique » ? En d'autres termes, je m'interroge, en ma qualité de
-linguiste, sur la nécessité de l'existence d'un design de
-l'intelligence\index{Design de lintelligence@Design de l'intelligence}
-pour penser scientifiquement, c'est-à-dire sur la nécessité de modéliser
-un esprit pour lui permettre d'atteindre un objectif opérationnel sur le
-plan scientifique. Penser de manière scientifique implique, pour moi, la
-prise en compte d'une somme de précautions qu'il est difficile de lister
-exhaustivement. L'histoire de la philosophie des sciences et des
-théories de la connaissance devrait alerter en permanence celle ou celui
-prétendant s'engager intellectuellement dans une démarche scientifique.
-
-Dans un premier temps, je me m'appuierai sur les évolutions des théories
-de la Connaissance, de l'Antiquité jusqu'à nos jours, en insistant sur
-les points de vue d'Aristote en contradiction avec Parménide
-(\textbf{les trois principes aristotéliciens pour penser le monde :
-principe d'être ; principe de changement ; principe d'épistémologie}),
-de Leibnitz (\textbf{principe de raison suffisante}) et d'Edgar Morin
-(\textbf{pensée complexe}).
-
-Dans un deuxième temps, je reformulerai mon questionnement de recherche
-en m'interrogeant sur la « conceptualisation de la conception ». Si la
-rigueur et l'organisation méthodique sous-tendent une pensée
-scientifique, elles en sont des prérequis, des conditions préalables,
-nécessaires. Quelle serait donc la forme que pourrait prendre le design
-de
-l'intelligence\index{Design de lintelligence@Design de l'intelligence}
-pour penser de manière scientifique ?
-
-Dans un troisième temps, il me semble nécessaire de s'interroger sur la
-stratégie de représentation des nouvelles connaissances produites (en
-lien notamment avec le 3e principe d'Aristote). En modélisation
-mathématique, dans le cadre des TCC (Théories de la
-Complexité\index{Complexite@Complexité} et du Chaos), la \textbf{Théorie
-des Catastrophes} conceptualisée par René Thom en topologie
-différentielle, les dénominations choisies sont porteuses de
-significations humaines ancrées dans une époque : le pli, la fronce, la
-queue d'aronde... Aujourd'hui, la question de la visualisation de
-données reste au cœur des réflexions : que faire d'un nuage de points et
-pourquoi le privilégier à une autre représentation, quelle échelle
-adopter pour un graphique... pour ne pas surinterpréter ces données en
-leur donnant le sens que l'on a choisi de leur donner au préalable, ce
-qui fausserait les résultats d'une étude ? Cela pose les limites des
-modèles et renvoie au fantasme de la modélisation, par exemple de
-l'évolution d'un système dynamique et complexe comme le développement du
-langage chez l'enfant.
-
-Ceci me conduira dans un quatrième temps à questionner ces prérequis
-(les savoirs, la rigueur, la méthode résultant d'une éducation
-scientifique), leurs origines et leurs limites. Les idéologies ne sont
-pas seulement politiques ou religieuses mais peuvent aussi être
-scientifiques. Les écoles de pensées, les enjeux institutionnels, le
-charisme d'un directeur de recherche, les modes de pensées sont autant
-de contre-courants parfois difficiles à remonter pour préserver cette
-rigueur de pensée attendue. La « complexité\index{Complexite@Complexité}
-de la pensée complexe\index{Complexite@Complexité} » constitue également
-une difficulté supplémentaire, notamment en raison de la nécessité de
-penser de manière interdisciplinaire, à rebours du monde scientifique
-académique. Enfin, même quand ils philosophent ou pensent (de leur point
-de vue) scientifiquement, les humains se heurtent obligatoirement aux
-limites de la nature humaine, souvent sans en avoir conscience.
-
-Aristote. \textbf{L'Organon. Tome 3 : du syllogisme}. Paris : Vrin.
-
-Atlan H. 2011a. \textbf{Le vivant post-génomique où qu'est-ce que
-l'auto-organisation ?} Paris : Odile Jacob.
-
-Atlan H. 2011b. \textbf{Qu'est-ce qu'un modèle ?} Paris : Editions
-Manucius.
-
-Auroux S. 1998. \textbf{La raison, le langage et les normes}. Paris :
-PUF.
-
-Bachelard G. 1934. \textbf{Le nouvel esprit scientifique.} Paris : PUF.
-
-Bachelard G. 1971. \textbf{Epistémologie. Textes choisis}. Paris : PUF.
-
-Benkirane R. 2013. \textbf{La complexité, vertiges et promesses. 18
-histoires de sciences.} Paris : Le Pommier.
-
-Morin E. 1986. \textbf{La connaissance de la connaissance}. Paris : Le
-Seuil.
-
-Morin E. 1990. \textbf{Introduction à la pensée complexe.} Paris : ESF.
-
-Morin E. 1991. \textbf{Les idées.} Paris : Le Seuil.
-
-Morin E. 1999. \textbf{Relier les connaissances.} Paris : Le Seuil.
-
-Morin E. 2004. \textbf{Ethique}. Paris : Le Seuil.
-
-Morin E. \& Le Moigne J.-L. 1999. \textbf{L'intelligence de la
-complexité.} Paris : L'Harmattan.
-
-Sauvage J., \textbf{L'Acquisition du langage. Un système complexe},
-Louvain la Neuve, Académia, 2015.
-
-Thom R. 1991. \textbf{Prédire n'est pas expliquer.} Paris : Eshel.
-
-Thom R. 1977. Réponse à J.-M. Lévy-Leblond. In \textbf{Catastrophes,
-paradoxes et métaphores}. Paris : Minuit.
-
-Thom R. 1972. \textbf{Stabilité structurelle et morphogenèse}. Paris :
-Interéditions.
-
 \part{IA générative : discours, apprentissages et métiers}
 
 \chapter{Du génératif à l'agentique dans un contexte d'accélération :
 effets sur les métiers de la
 communication}\label{du-guxe9nuxe9ratif-uxe0-lagentique-dans-un-contexte-daccuxe9luxe9ration-effets-sur-les-muxe9tiers-de-la-communication}
 
-\chapterauteurs{Sami BEN AMOR et Michel DURAMPART}
+\chapterauteurs{Sami BEN AMOR (1,2) et Michel DURAMPART (1,2)}{1 IMSIC - Institut mediterranéen des sciences de l'information et de la
+communication\\ 2 UTLN - Université de Toulon}
 
 \textbf{Résumé.} L'intelligence interpersonnelle, telle qu'elle est
 étudiée en SIC à travers les dynamiques d'interaction, d'émotion et de
@@ -3348,7 +3183,7 @@ apprentissage\index{Apprentissage} individué et accéléré entre
 prolifération d'un savoir assisté et prolifération d'agents qui
 accompagnent une appropriation\index{Appropriation} « clé en main »,
 cherchant à répliquer tous les domaines et étapes de l'éducation
-scolaire et universitaire (Auteur 2, 2016).
+scolaire et universitaire (Durampart, 2016).
 
 Nous appelons « \emph{transition du génératif à l'agentique} » le
 passage de modèles génératifs (tels que ChatGPT,\index{ChatGPT} Claude
@@ -3441,13 +3276,13 @@ n'ajoute pas d'outils ; il conditionne l'action en rapportant chaque
 production à son contexte, en motivant les choix par un parcours de
 preuve et en clarifiant la délégation entre humains et agents.
 
-Nous mobilisons la notion d'acculturation numérique (Auteur 1, Auteur 2,
-Renucci, 2023), pour étudier comment sont appropriés les artefacts
-intelligents. Par acculturation numérique, nous entendons un processus
-non linéaire d'ajustements situés entre normes organisationnelles,
-scripts\index{Script} techniques et cultures numériques (Collet, Auteur
-2 \& Pélissier, 2014~ ; Auteur 2, 2016). Au lieu d'une montée de
-compétences homogène, elle produit des écarts
+Nous mobilisons la notion d'acculturation numérique (Ben Amor,
+Durampart, Renucci, 2023), pour étudier comment sont appropriés les
+artefacts intelligents. Par acculturation numérique, nous entendons un
+processus non linéaire d'ajustements situés entre normes
+organisationnelles, scripts\index{Script} techniques et cultures
+numériques (Collet, Durampart \& Pélissier, 2014~ ; Durampart, 2016). Au
+lieu d'une montée de compétences homogène, elle produit des écarts
 d'appropriation\index{Appropriation} et des hybridations dans les~
 manières d'apprendre. Les agents d'IA
 (IAg)\index{Intelligence artificielle!generative@générative} rendent
@@ -3531,33 +3366,30 @@ organisationnelle ; et d'anticiper la circulation des preuves, leur
 archivage et leur ré-utilisabilité. Trois invariants structurent ce «
 design en situation » :
 
-\begin{quote}
-· \emph{Orientation contextuelle} : Le dispositif est d'abord référé à
-une situation : finalités, destinataires, contraintes juridiques et
-organisationnelles, normes de métier, registres de langage. Dans les
-métiers de la communication, l'interprétation d'une même requête IA
-n'est n'est pas identique selon la destination (communication interne ou
-externe), le degré d'engagement de la marque, la sensibilité des
-publics. L'adéquation contextuelle et~ situationnelle devient un critère
-essentiel à prendre en compte dès le début et non comme un facteur
-d'ajustement tardif.
-\end{quote}
-
-\begin{quote}
-· \emph{Parcours de preuve}. Toute production issue (ou co-produite) par
-un agent doit pouvoir être rattachée à un parcours de preuve : sources,
-options écartées, critères d'arrêt, zones d'incertitude. C'est une
-condition nécessaire de communicabilité professionnelle et de reprise
-humaine.
-\end{quote}
-
-\begin{quote}
-· \emph{Répartition d'agentivité.} L'agent est un co-actant. Le design
-cadre la répartition des tâches, des rôles, des permissions, et des
-tests de validation. La répartition
-d'agentivité\index{Agentivite@Agentivité} est un objet de gouvernance,
-pas une conséquence technique.
-\end{quote}
+\begin{itemize}
+\item
+  \emph{Orientation contextuelle} : Le dispositif est d'abord référé à
+  une situation : finalités, destinataires, contraintes juridiques et
+  organisationnelles, normes de métier, registres de langage. Dans les
+  métiers de la communication, l'interprétation d'une même requête IA
+  n'est n'est pas identique selon la destination (communication interne
+  ou externe), le degré d'engagement de la marque, la sensibilité des
+  publics. L'adéquation contextuelle et~ situationnelle devient un
+  critère essentiel à prendre en compte dès le début et non comme un
+  facteur d'ajustement tardif.
+\item
+  \emph{Parcours de preuve}. Toute production issue (ou co-produite) par
+  un agent doit pouvoir être rattachée à un parcours de preuve :
+  sources, options écartées, critères d'arrêt, zones d'incertitude.
+  C'est une condition nécessaire de communicabilité professionnelle et
+  de reprise humaine.
+\item
+  \emph{Répartition d'agentivité.} L'agent est un co-actant. Le design
+  cadre la répartition des tâches, des rôles, des permissions, et des
+  tests de validation. La répartition
+  d'agentivité\index{Agentivite@Agentivité} est un objet de gouvernance,
+  pas une conséquence technique.
+\end{itemize}
 
 Sur le plan pratique, le cycle de production doit commencer par un brief
 agentique\index{Agents!IA agentique} qui vise à cadrer les objectifs,
@@ -3751,21 +3583,27 @@ condition, l'IA devient moins un accélérateur opaque qu'un partenaire de
 conception sous contrôle : un co-actant inscrit dans des situations, des
 règles et des preuves partagées, au service d'une acculturation
 numérique critique et d'une éthique\index{Ethique@Éthique} relationnelle
-située. \#\# Bibliographie \{.unnumbered .bibliographie\}
+située.
+
+\section*{Bibliographie}\label{bibliographie-2}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
 \textbf{Anctil, D. }(2023). « \emph{L'éducation supérieure à l'ère de
 l'IA générative, pédagogie collégiale} » vol.~36, no 3,
 
-\textbf{Auteur 1, S., Auteur 2, M., Renucci, F. }(2023).
+\textbf{Ben Amor, S., Durampart, M., Renucci, F. }(2023).
 
-\textbf{Collet L., Auteur 2 M., Pelissier M., }(2014
+\textbf{Collet L., Durampart M., Pelissier M., }(2014
 
-\textbf{Collet, L, Auteur 2, M, Wilhelm, C,} (2024)
+\textbf{Collet, L, Durampart, M, Wilhelm, C,} (2024)
 
 \emph{\textbf{Conein, B.} (1990). Cognition située et coordination de
 l'action : la cuisine dans tous ses états. Réseaux, 8(43), 99--110.
 }\href{https://doi.org/10.3406/reso.1990.1783}{\emph{https://doi.org/10.3406/reso.1990.1783}}
 
-\textbf{Auteur 2, M. }(2016).
+\textbf{Durampart, M. }(2016).
 
 \textbf{Hutchins, E.} (1995). Cognition in the wild. MIT Press.
 
@@ -3779,22 +3617,22 @@ Technologies en éducation, perspectives de recherches et questions
 vives}, Paris, INRP,, p.~153-164.
 
 \textbf{Gutowska, A.} (2025). « Qu'est-ce qu'un agent d'intelligence
-artificielle\index{Intelligence artificielle} ? » IBM Think. Consulté le
-01 octobre 2025, sur https://www.ibm.com/fr-fr/think/topics/ai-agents
+artificielle ? » IBM Think. Consulté le 01 octobre 2025, sur
+https://www.ibm.com/fr-fr/think/topics/ai-agents
 
 \textbf{Romero, M., Heiser, L. \& al} (2023) « Enseigner et apprendre à
-l'ère de l'intelligence artificielle.\index{Intelligence artificielle}
-Canopé », Livre blanc.
+l'ère de l'intelligence artificielle. Canopé », Livre blanc.
 
 \textbf{Romero, Lille \& Patino}, (2017), « Usages créatifs du numérique
-pour l'apprentissage\index{Apprentissage} au XXIe siècle » , Presses de
-l'Université du Québec.
+pour l'apprentissage au XXIe siècle » , Presses de l'Université du
+Québec.
 
 \chapter{Les 3 C : Création, connexion, cognition ou comment rêver une
 hybridité éthique en didactique des
 langues}\label{les-3-c-cruxe9ation-connexion-cognition-ou-comment-ruxeaver-une-hybridituxe9-uxe9thique-en-didactique-des-langues}
 
-\chapterauteurs{Fanny MACÉ}
+\chapterauteurs{Fanny MACÉ}{Département d'Études Françaises - Langue et Linguistique, Université
+Concordia, Canada}
 
 \textbf{Résumé.} Plutôt que d'en avoir peur, questionnons-nous~: Et si
 l'intelligence artificielle
@@ -4579,7 +4417,7 @@ encore plus solide.
 doctorale : Entre processus de réflexion et immédiateté
 algorithmique}\label{lintelligence-artificielle-et-la-temporalituxe9-de-la-recherche-doctorale-entre-processus-de-ruxe9flexion-et-immuxe9diatetuxe9-algorithmique}
 
-\chapterauteurs{Claire NOY, Laurent COLLET et André TRICOT}
+\chapterauteurs{Claire NOY (1), Laurent COLLET (1) et André TRICOT (2)}{1 LERASS, Université de Montpellier Paul-Valéry, France\\ 2 EPSYLON, Université de Montpellier Paul-Valéry, France}
 
 \textbf{Résumé.} La recherche scientifique, et plus encore la recherche
 doctorale,\index{Recherche doctorale} s'inscrit dans une pluralité de
@@ -5133,201 +4971,142 @@ temporalité irréductible à toute prévision car elle agit par une
 création de sens qui se fait à l'intérieur de l'esprit. Elle fait
 émerger des significations qui ne se réalisent qu'au moment de se
 partager par une compréhension qui rend seulement possible une
-réinvention du sens transmis}.~» (Castillo, M.~ 2017). \#\#
-Bibliographie \{.unnumbered .bibliographie\} \textgreater{} ·
+réinvention du sens transmis}.~» (Castillo, M.~ 2017).
+
+\section*{Bibliographie}\label{bibliographie-3}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
 Aussenac-Gilles N., Charlet J., Reynaud-Delaître C. (2014) Ingénierie
 des connaissances. Pierre Marquis; Odile Papini; Henri Prade.
 Représentation des connaissances et formalisation des raisonnements, 1
 (Chapitre 20), Cépaduès Editions, pp.500-537, 2014, Panorama de
-l'intelligence artificielle,\index{Intelligence artificielle}
-978-2364930414. ffhal-03104862f
+l'intelligence artificielle, 978-2364930414. ffhal-03104862f
 
-\begin{quote}
-· Castillo, M. (2017). Existe-t-il une solidarité propre au genre
-humain~? Dans M. Wieviorka.Les Solidarités (p.~43-51). Éditions Sciences
+Castillo, M. (2017). Existe-t-il une solidarité propre au genre humain~?
+Dans M. Wieviorka.Les Solidarités (p.~43-51). Éditions Sciences
 Humaines.
 \url{https://doi-org.ezpupv.scdi-montpellier.fr/10.3917/sh.wievi.2017.01.0043}..
-\end{quote}
 
-\begin{quote}
-· Dergaa, I., Ben Saad, H., Glenn, J. M., Amamou, B., Ben Aissa, M.,
+Dergaa, I., Ben Saad, H., Glenn, J. M., Amamou, B., Ben Aissa, M.,
 Guelmami, N., Fekih-Romdhane, F., \& Chamari, K. (2024). From tools to
 threats: A reflection on the impact of artificial-intelligence chatbots
 on cognitive health. Frontiers in Psychology, 15, 1259845.
 https://doi.org/10.3389/fpsyg.2024.1259845
-\end{quote}
 
-\begin{quote}
-· Domenget J.C, Miège B. et Pélissier N.(dir.) (2017),~\emph{Temps et
+Domenget J.C, Miège B. et Pélissier N.(dir.) (2017),~\emph{Temps et
 temporalités en information-communication~: des concepts aux méthodes},
 Paris, L'Harmattan
-\end{quote}
 
-\begin{quote}
-· Gardner, H. (2008). Les intelligences
-multiples\index{Intelligence!multiples (Gardner)} : La théorie qui
+Gardner, H. (2008). Les intelligences multiples : La théorie qui
 bouleverse nos idées reçues (trad. de l'anglais). Paris : Retz.
-\end{quote}
 
-\begin{quote}
-· FADILI , S., \& BELHAJ , L. (2025). L'enseignement des soft skills au
+FADILI , S., \& BELHAJ , L. (2025). L'enseignement des soft skills au
 niveau de l'université : vers un changement de paradigmes dans les
 dispositifs de formation. \emph{L'Archétype}, \emph{3}(1), 80--86.
 \url{https://doi.org/10.34874/PRSM.archtype-vol3iss1.54364}
-\end{quote}
 
-\begin{quote}
-· Faury, M. (2012). \emph{La réflexivité en acte : penser sa posture de
+Faury, M. (2012). \emph{La réflexivité en acte : penser sa posture de
 chercheur dans les sciences humaines et sociales}. Paris : Presses
 Universitaires de France.
-\end{quote}
 
-\begin{quote}
-· Faury M. (2019) Carnets de thèse et écriture de soi dans la recherche,
+Faury M. (2019) Carnets de thèse et écriture de soi dans la recherche,
 \emph{Revue de la BnF}, 58, pp.73-81
-\end{quote}
 
-\begin{quote}
-· Faury, M. (2020). \emph{Être chercheur·e aujourd'hui : expériences,
+Faury, M. (2020). \emph{Être chercheur·e aujourd'hui : expériences,
 postures, réflexivités. }En ligne, carnet Hypothèses.
-\end{quote}
 
-\begin{quote}
-· Geary, D. C. (2008). An evolutionarily informed education
+Geary, D. C. (2008). An evolutionarily informed education
 science.~\emph{Educational psychologist},~\emph{43}(4), 179-195.
-\end{quote}
 
-\begin{quote}
-· Hembree, R., \& Dessart, D. J. (1986). Effects~of hand-held
-calculators in precollege mathematics education: A
-meta-analysis.~Journal for Research in Mathematics~Education, 17(2)
-83-99.
-\end{quote}
+Hembree, R., \& Dessart, D. J. (1986). Effects~of hand-held calculators
+in precollege mathematics education: A meta-analysis.~Journal for
+Research in Mathematics~Education, 17(2) 83-99.
 
-\begin{quote}
-· Jackson D. \& Chapman E. (2012). ``Non-Technical Skill Gaps in
+Jackson D. \& Chapman E. (2012). ``Non-Technical Skill Gaps in
 Australian Business Graduates''.EducationTraining,numéro54,pp :95-113.
 \url{https://doi.org/10.1108/00400911211210224}
-\end{quote}
 
-\begin{quote}
-· Kalika, M. (2017), Comment réussir son DBA ?, Éditions EMS, Caen.
-\end{quote}
+Kalika, M. (2017), Comment réussir son DBA ?, Éditions EMS, Caen.
 
-\begin{quote}
-· Le Boterf G., (2010) « Pour une approche intelligente de la compétence
-: l'urgence de raisonner juste », \emph{Actualité de la formation
+Le Boterf G., (2010) « Pour une approche intelligente de la compétence :
+l'urgence de raisonner juste », \emph{Actualité de la formation
 permanente}, n° 220, 2010 ; \emph{Repenser la compétence : pour dépasser
 les idées reçues : quinze propositions}, Paris, Editions d'Organisation,
 2008 (2e édition).
-\end{quote}
 
-\begin{quote}
-· Le Moigne, J.-L. (2007). \emph{Les épistémologies constructivistes.
-}(3e éd.). Presses Universitaires de France.
+Le Moigne, J.-L. (2007). \emph{Les épistémologies constructivistes. }(3e
+éd.). Presses Universitaires de France.
 \url{https://doi.org/10.3917/puf.lemoi.2007.01}.
-\end{quote}
 
-\begin{quote}
-· Morin, E. (1990). \emph{La Méthode, Tome 1 : La nature de la nature.}
+Morin, E. (1990). \emph{La Méthode, Tome 1 : La nature de la nature.}
 Paris : Seuil.
-\end{quote}
 
-\begin{quote}
-· Morin, E. (1990). Science avec conscience, Seuil, Fayard, Paris.
-\end{quote}
+Morin, E. (1990). Science avec conscience, Seuil, Fayard, Paris.
 
-\begin{quote}
-· Morin, E. (2005). \emph{Introduction à la pensée complexe.} Paris :
+Morin, E. (2005). \emph{Introduction à la pensée complexe.} Paris :
 Seuil
-\end{quote}
 
-\begin{quote}
-· Novice-Béatrix, A. (2024). Chapitre 2. Le transfert de compétences
+Novice-Béatrix, A. (2024). Chapitre 2. Le transfert de compétences
 permis par les neurosciences. Dans Sous la direction de F. Guénot et O.
 De Lagarde Les neurosciences éducatives : Repenser la pédagogie au
 regard des neurosciences (p.~31-35). EMS Éditions.
 \url{https://doi.org/10.3917/ems.gueno.2024.01.0031}.
-\end{quote}
 
-\begin{quote}
-· Noy~C. \& Cases A.S.~(2024) A la recherche d'une définition du temps
+Noy~C. \& Cases A.S.~(2024) A la recherche d'une définition du temps
 connecté~,~\emph{Netcom}~{[}En ligne{]}, mis en ligne le~29 janvier
 2024.~URL~: \url{http://journals.openedition.org/netcom/7918}
-\end{quote}
 
-\begin{quote}
-· Patroix, I. et Rivet, C. (2024). Mad skills, de quoi s'agit-il et
+Patroix, I. et Rivet, C. (2024). Mad skills, de quoi s'agit-il et
 comment les transmettre ? Dans G. Martinache et R. Zerbib Formation :
 Comment relever le défi des compétences transversales ? (p.~245-255).
 EMS Éditions. \url{https://doi.org/10.3917/ems.marti.2024.01.0245}.
-\end{quote}
 
-\begin{quote}
-· Peirce, C. S. (1931--1958).~\emph{Collected Papers of Charles Sanders
+Peirce, C. S. (1931--1958).~\emph{Collected Papers of Charles Sanders
 Peirce}~(C. Hartshorne \& P. Weiss, Eds.). Harvard University Press.
-\end{quote}
 
-\begin{quote}
-· Popper, K. R. (1988). La logique de la découverte scientifique,
-Éditions Payot et Rivages, Paris.
-\end{quote}
+Popper, K. R. (1988). La logique de la découverte scientifique, Éditions
+Payot et Rivages, Paris.
 
-\begin{quote}
-· Renzo Dell'Omodarme M.. Pour une épistémologie des savoirs situés : de
+Renzo Dell'Omodarme M.. Pour une épistémologie des savoirs situés : de
 l'épistémologie génétique de Jean Piaget aux savoirs critiques.
 Philosophie. Université Panthéon-Sorbonne - Paris I, 2014. Français.
 ffNNT : 2014PA010553ff. fftel-01233068f
-\end{quote}
 
-\begin{quote}
-· Roxin, I. (2025, juillet). IA
-générative\index{Intelligence artificielle!generative@générative} : le
-risque de l'atrophie cognitive. Polytechnique Insights.
+Roxin, I. (2025, juillet). IA générative : le risque de l'atrophie
+cognitive. Polytechnique Insights.
 https://www.polytechnique-insights.com/tribunes/neurosciences/ia-generative-le-risque-de-latrophie-cognitive/
-\end{quote}
 
-\begin{quote}
-· Sweller, J. (2015). In academe, what is learned, and how is it
+Sweller, J. (2015). In academe, what is learned, and how is it
 learned?.~\emph{Current Directions in Psychological
 Science},~\emph{24}(3), 190-194.
-\end{quote}
 
-\begin{quote}
-· Vincent C. et Lejot E., (2025)« Des groupes de rédaction académique
-pour favoriser la professionnalisation scientifique des
-doctorants\index{Recherche doctorale} », \emph{Revue internationale de
-pédagogie de l'enseignement supérieur} {[}En ligne{]}, 41(1) \textbar{}
-2025, URL :
+Vincent C. et Lejot E., (2025)« Des groupes de rédaction académique pour
+favoriser la professionnalisation scientifique des doctorants »,
+\emph{Revue internationale de pédagogie de l'enseignement supérieur}
+{[}En ligne{]}, 41(1) \textbar{} 2025, URL :
 http://journals.openedition.org.ezpupv.scdi-montpellier.fr/ripes/6157 ;
 DOI : \url{https://doi-org.ezpupv.scdi-montpellier.fr/10.4000/13gp7}
-\end{quote}
 
-\begin{quote}
-· Waits, B.K., \&~Demana, F. (2000). Calculators in mathematics teaching
+Waits, B.K., \&~Demana, F. (2000). Calculators in mathematics teaching
 and learning:~Past, present,~and future. In M. J. Burke and F. R. Curcio
 (Eds.),~Learning mathematics for a new century~(pp.~51-66).
 National~Council of Teachers of Mathematics.
-\end{quote}
 
-\begin{quote}
-· Zhang, Y. (2023). Generative AI has lowered the barriers to
+Zhang, Y. (2023). Generative AI has lowered the barriers to
 computational social sciences. arXiv.`
-\end{quote}
 
 \subsection*{Autres Ressources}\label{autres-ressources}
 \addcontentsline{toc}{subsection}{Autres Ressources}
 
-\begin{quote}
-· \url{https://www.senat.fr/rap/r24-170/r24-170_mono.html\#toc41}
-\end{quote}
+\url{https://www.senat.fr/rap/r24-170/r24-170_mono.html\#toc41}
 
-A
+\chapter{De la mémoire collective à la mémoire automatisée :
+reconfigurations discursives et enjeux du
+design}\label{de-la-muxe9moire-collective-uxe0-la-muxe9moire-automatisuxe9e-reconfigurations-discursives-et-enjeux-du-design}
 
-\chapter{Versions discursives d'objets géopolitiques
-:}\label{versions-discursives-dobjets-guxe9opolitiques}
-
-\chapterauteurs{François PEREA}
+\chapterauteurs{François PEREA}{LHUMAIN - Université de Montpellier Paul-Valéry, France}
 
 \textbf{Résumé.} Les modèles de
 langage\index{Modeles de langage (LLM)@Modèles de langage (LLM)}
@@ -5384,9 +5163,6 @@ of narratives.
 discursive attractor, alignment
 
 \end{otherlanguage}
-
-De la mémoire collective\index{Memoire@Mémoire!collective} à la mémoire
-automatisée : reconfigurations discursives et enjeux du design
 
 \section*{Introduction}\label{introduction-5}
 \addcontentsline{toc}{section}{Introduction}
@@ -5956,8 +5732,9 @@ restitué. L'épisode de la Retirada\index{Retirada} illustre
 particulièrement bien ce processus, car il conjugue abondance
 documentaire et conflictualité mémorielle.
 
-\textbf{3.2.1. Pré‑entraînement}\,\textbf{: désancrage et vectorisation
-des récits}
+\subsubsection{3.2.1. Pré‑entraînement\,: désancrage et vectorisation
+des
+récits}\label{pruxe9entrauxeenement-duxe9sancrage-et-vectorisation-des-ruxe9cits}
 
 Lors de la phase de pré-entraînement, les modèles de
 langage\index{Modeles de langage (LLM)@Modèles de langage (LLM)} sont
@@ -6043,8 +5820,8 @@ temporalités\index{Temporalite@Temporalité} et des besoins mémoriels
 propres à des groupes spécifiques. De ce point de vue, il stabilise
 moins une connaissance qu'un horizon de réponses attendues.
 
-\textbf{3.2.3. Alignement éthique}\,\textbf{: sélection des récits
-acceptables}
+\subsubsection{3.2.3. Alignement éthique\,: sélection des récits
+acceptables}\label{alignement-uxe9thique-suxe9lection-des-ruxe9cits-acceptables}
 
 L'alignement vise à orienter le comportement du modèle vers des réponses
 jugées sûres, neutres et socialement acceptables. Il repose à la fois
@@ -6082,8 +5859,9 @@ forme automatisée de ce que Laurajane Smith (2006) décrit comme «
 authorized heritage discourse », désormais régulée par les valeurs
 implicites et les garde-fous des entreprises qui conçoivent les modèles.
 
-\textbf{3.2.4. Génération et post‑traitement}\,\textbf{: scénarisation
-neutre du passé}
+\subsubsection{3.2.4. Génération et post‑traitement\,: scénarisation
+neutre du
+passé}\label{guxe9nuxe9ration-et-posttraitement-scuxe9narisation-neutre-du-passuxe9}
 
 La dernière étape correspond au temps de l'interaction avec
 l'utilisateur. C'est ici que la mémoire statistique (pré-entraînement)
@@ -6446,11 +6224,16 @@ artefact : construit, orienté, situé. Cela suppose de revaloriser la
 conflictualité inhérente aux récits du passé et d'imaginer des
 dispositifs capables d'en préserver la pluralité. C'est à cette
 condition que le design pourra contribuer à une mémoire automatisée
-responsable -- ouverte, transparente, et véritablement partagée. \#\#
-Bibliographie \{.unnumbered .bibliographie\} Assmann, Aleida. 2008.
-\emph{Canon and Archive}. In: \emph{Cultural Memory Studies: An
-International and Interdisciplinary Handbook}, edited by Astrid Erll and
-Ansgar Nünning, 97--107. Berlin/New York: de Gruyter.
+responsable -- ouverte, transparente, et véritablement partagée.
+
+\section*{Bibliographie}\label{bibliographie-4}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
+Assmann, Aleida. 2008. \emph{Canon and Archive}. In: \emph{Cultural
+Memory Studies: An International and Interdisciplinary Handbook}, edited
+by Astrid Erll and Ansgar Nünning, 97--107. Berlin/New York: de Gruyter.
 
 Bachimont, Bruno. 2010. \emph{Ingénierie des connaissances et
 philosophie de la mémoire}. Paris: Hermès-Lavoisier.
@@ -6552,7 +6335,8 @@ Wieviorka, Annette. 1998. \emph{L'Ère du témoin}. Paris: Plon.
 \chapter{Un design sonore organisationnel : l'annonce du SAMU de
 Saint-Étienne}\label{un-design-sonore-organisationnel-lannonce-du-samu-de-saint-uxe9tienne}
 
-\chapterauteurs{Bruno BONU}
+\chapterauteurs{Bruno BONU}{LHUMAIN - Langages HUmanités Médiations Apprentissages Interactions
+Numérique}
 
 \textbf{Résumé.} Le message de réception de l'appel d'urgence au
 SAMU\index{SAMU} est un objet interactionnel et organisationnel qui
@@ -6788,7 +6572,7 @@ comment des systèmes innovants doivent être déployés et exploités.~»
 
 \end{figure}%
 
-La «~zone d'attente~»
+\section{La «~zone d'attente~»}\label{la-zone-dattente}
 
 La première partie de l'annonce au SAMU\index{SAMU} est rétrospective
 (jusqu'à la l.3). Le message traite de manière temporaire l'action que
@@ -6933,7 +6717,7 @@ lors de l'enquête clinique téléphonique, soit le MR dans le cas
 d'urgences vitales, soit la Permanence De Soins (PDS) pour la médecine
 de ville.
 
-La «~file d'attente~»
+\section{La «~file d'attente~»}\label{la-file-dattente}
 
 En revanche, pour les opérateurs et praticiens l'appariement entre la
 sonnerie et l'annonce contribue à constituer la file d'attente comme une
@@ -7110,10 +6894,15 @@ nécessaire de continuer à examiner aussi bien les interactions, dans la
 prise en compte de l'attente, dans l'enquête téléphonique clinique que
 ces artefacts «~destinés à fournir des informations pour les actions à
 venir~en dirigeant l'attention vers le social, l'interactionnel et le
-contingent.~» (Heath, Knoblauch \& Luff 2000~: 303). \#\# Bibliographie
-\{.unnumbered .bibliographie\} Button, G. (1990). On member's
-time.~\emph{Réseaux. Communication-Technologie-Société},~\emph{8}(1),
-161-182.
+contingent.~» (Heath, Knoblauch \& Luff 2000~: 303).
+
+\section*{Bibliographie}\label{bibliographie-5}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
+Button, G. (1990). On member's time.~\emph{Réseaux.
+Communication-Technologie-Société},~\emph{8}(1), 161-182.
 
 Gardner, H. (2015). The theory of multiple intelligences 1.
 In~\emph{Handbook of Educational Ideas and Practices (Routledge
@@ -7173,176 +6962,159 @@ Informing Systems Design (Paul Luff, Jon Hindmarsh, Christian Heath,
 eds.)}, Cambridge, Cambridge University Press,
 pp.~92--140.~\href{https://emcawiki.net/bibtex/browser.php?key=Whalen-Vinkhuyzen2000&bib=emca.bib}{\emph{{[}bibtex{]}}}~\href{https://emcawiki.net/index.php?title=Whalen-Vinkhuyzen2000&action=formedit}{\emph{{[}edit{]}}}~\href{https://www.cambridge.org/nl/academic/subjects/sociology/organisational-sociology/workplace-studies-recovering-work-practice-and-informing-system-design?format=PB}{\emph{{[}pdf{]}}}
 
-\chapter{Management responsable et intelligences multiples : Quels
-apports du design science
-?}\label{management-responsable-et-intelligences-multiples-quels-apports-du-design-science}
+\chapter{Contre l'homogénéisation algorithmique : concevoir la
+convergence des régimes de savoir. Une approche en design science des
+dispositifs collaboratifs intégrant
+l'IA}\label{contre-lhomoguxe9nuxe9isation-algorithmique-concevoir-la-convergence-des-ruxe9gimes-de-savoir.-une-approche-en-design-science-des-dispositifs-collaboratifs-intuxe9grant-lia}
 
-\chapterauteurs{Isabelle CHOQUET}
+\chapterauteurs{Isabelle CHOQUET (1) et Anne ROUSSEAU (2)}{1 Ichec Management School Bruxelles\\ 2 UCLouvain \& Ichec Management School Bruxelles.}
 
-\textbf{Résumé.} Cette communication appréhende l'usage de
-l'intelligence dite artificielle dans le contexte de la gestion des
-organisations d'aujourd'hui considérées comme des intelligences
-collectives.~ Plus particulièrement elle cherche à dénaturaliser l'idée
-d'un lien direct entre usage de l'intelligence
-artificielle\index{Intelligence artificielle} (IA) et renforcement de
-l'intelligence collective\index{Intelligence collective} (IC) au service
-d'un idéal démocratique.~ En effet, les intelligences si elles sont
-aujourd'hui multiples ne sont peut-être pas toutes compatibles (dans
-leurs interactions comme isolément) avec cet idéal tel que l'on peut
-l'observer entre autres par exemple, dans les pratiques de gestion
-relatives à l'inclusion\index{Inclusion} des profils dits neuro
-divergents.
+\textbf{Résumé.} Cet article interroge la capacité des dispositifs
+sociotechniques intégrant l'intelligence
+artificielle\index{Intelligence artificielle} à soutenir une convergence
+entre intelligences humaines et artificielles sans en réduire
+l'hétérogénéité. En mobilisant le modèle des cinq esprits de Gardner et
+l'approche design science,\index{Design!science} nous analysons une
+expérimentation conduite avec l'outil NotebookLM. Les résultats mettent
+en évidence une tendance à l'homogénéisation des contenus produits et à
+une forme de circularité épistémique, conduisant à l'effacement
+progressif de certaines dimensions, notamment
+l'inclusion\index{Inclusion} des profils
+neurodivergents.\index{Inclusion} L'article propose alors de
+conceptualiser la convergence comme un problème de coordination entre
+régimes de savoir hétérogènes. Il identifie trois exigences de
+conception pour les dispositifs collaboratifs : distinguer les
+provenances des savoirs, maintenir des boucles explicites de validation
+humaine et développer une réflexivité sur la généalogie des sources
+mobilisées. Ces résultats contribuent à une approche critique du design
+des environnements intégrant l'intelligence
+artificielle.\index{Intelligence artificielle}
 
-La communication est articulée autour de quatre parties.~ La première
-pose la problématique inhérente à un management dit responsable (MR)
-c'est-à-dire entre autres durable et juste, qui serait IA Compatible en
-exposant l'état des connaissances à ce propos. La deuxième partie
-propose un cadre conceptuel à même d'apporter des éléments de réponse à
-cette problématique à partir des travaux de Howard Gardner pour
-questionner en particulier les intelligences disciplinaire, créative et
-éthique\index{Ethique@Éthique} en matière d'usage de l'IA dans
-l'entreprise.~ Ce cadre est alors mobilisé dans une troisième partie
-pour présenter et analyser des entretiens exploratoires avec des acteurs
-clés de ces usages, ayant pour particularité d'avoir accumulé des
-expériences en ce domaine tant issues du secteur privé que public.~ La
-quatrième et dernière partie propose alors une discussion sur ces bases
-et quelques pistes de recherche en matière de conception de ces outils
-eu égard à la compatibilité.
-
-\textbf{Mots-clés.} management
-responsable,\index{Management responsable} intelligence
-artificielle,\index{Intelligence artificielle} intelligence
-collective,\index{Intelligence collective} intelligences
-multiples,\index{Intelligence!multiples (Gardner)} design
-science,\index{Design!science} neurodiversité
+\textbf{Mots-clés.} Convergence socio-technique, Design
+science,\index{Design!science} Intelligence
+artificielle\index{Intelligence artificielle} responsable, Régimes de
+savoir, Design critique
 
 \begin{otherlanguage}{english}
 
-\textbf{Abstract.} This paper considers the use of so-called artificial
-intelligence in the management of today's organisations, understood as
-forms of collective intelligence. More specifically, it seeks to
-denaturalise the idea of a direct link between the use of artificial
-intelligence (AI) and the strengthening of collective intelligence (CI)
-in the service of a democratic ideal. Indeed, although intelligences are
-now multiple, they may not all be compatible with this ideal, whether in
-their interactions or in isolation, as can be observed, for example, in
-management practices relating to the inclusion\index{Inclusion} of
-so-called neurodivergent\index{Inclusion} profiles.
-
-The paper is organised in four parts. The first sets out the problem
-inherent in so-called responsible management (RM), that is, management
-that is among other things sustainable and fair, and that would be
-AI-compatible, by reviewing the state of knowledge on the subject. The
-second part proposes a conceptual framework capable of providing answers
-to this problem, based on the work of Howard Gardner, in order to
-question in particular disciplinary, creative and ethical intelligences
-with regard to the use of AI in companies. This framework is then
-applied in a third part to present and analyse exploratory interviews
-with key actors in these uses, who have the particularity of having
-accumulated experience in this field in both the private and public
-sectors. The fourth and final part offers a discussion on this basis and
-some avenues for research on the design of these tools with regard to
-compatibility.
+\textbf{Abstract.} This article examines the capacity of socio-technical
+systems integrating artificial intelligence to support convergence
+between human and artificial intelligences without reducing their
+heterogeneity. Drawing on Gardner's five minds model and a design
+science\index{Design!science} approach, we analyze an exploratory study
+conducted using the tool NotebookLM. The findings reveal a tendency
+toward epistemic homogenization and a form of circular knowledge
+production, leading to the progressive erasure of certain dimensions,
+particularly the inclusion\index{Inclusion} of
+neurodivergent\index{Inclusion} profiles. The article proposes to
+conceptualize convergence as a coordination problem between
+heterogeneous knowledge regimes rather than as a process of integration.
+It further identifies three key design requirements for collaborative
+systems: distinguishing the provenance of knowledge, maintaining
+explicit human validation loops, and fostering reflexivity regarding the
+genealogy of sources. These findings contribute to a critical design
+perspective on AI-enabled collaborative environments.
 
 \end{otherlanguage}
 
 \begin{otherlanguage}{english}
 
-\textbf{Keywords.} Responsible management, artificial intelligence,
-collective\index{Intelligence collective} intelligence, multiple
-intelligences, design science,\index{Design!science} neurodiversity
+\textbf{Keywords.} Socio-technical convergence, Design
+science,\index{Design!science} Responsible artificial intelligence,
+Knowledge regimes, Critical design
 
 \end{otherlanguage}
 
-Management responsable\index{Management responsable} et intelligences
-multiples~:
+\begin{quote}
+\emph{« Nous sommes condamnés à rester soudés, sinon cela finira mal
+pour chacun de nous »}
 
-Quels apports du design science~?
-
-«~Nous sommes condamnés à rester soudés,
-
-sinon cela finira mal pour chacun de nous~»
-
-(Benjamin Franklin,
-
-cité par H. Gardner in «~Les 5 formes d'intelligence pour affronter
-l'avenir~».
-
-O.Jacobs,(2009))
+(Benjamin Franklin, cité par H. Gardner in « Les 5 formes d'intelligence
+pour affronter l'avenir », O. Jacob, 2009)
+\end{quote}
 
 \section*{Introduction}\label{introduction-7}
 \addcontentsline{toc}{section}{Introduction}
 
 \markright{Introduction}
 
+À l'heure où les dispositifs intégrant l'intelligence
+artificielle\index{Intelligence artificielle} prétendent renforcer
+l'intelligence collective,\index{Intelligence collective} leur capacité
+réelle à préserver la diversité des savoirs et des formes d'intelligence
+demeure largement sous-explorée.
+
 Des travaux en sciences de gestion et théories des organisations mettent
 en exergue l'actuel développement d'un management `autrement', dit
-responsable qui se différencie des courants dominants en la matière.~
-Ces derniers reposent, pour l'essentiel, sur la théorie de l'agence
-visant à aligner les décisions managériales sur les intérêts des
-actionnaires (Martinet, 2008). Ainsi, dès 2007, Dupuis souligne que
-l'entreprise, dans son approche économique, est considérée comme étant
-«~en marché~», espace amoral où la logique instrumentale prédomine.
-Toutefois, Martinet (2008) souligne quant à lui que la firme est aussi
-«~en société~». Ainsi, l'approche dominante néo-libérale des
-organisations, qui promeut une croissance économique et technique au
-détriment des dimensions sociales et écologiques (Kemp \& Loorbach,
-2006), s'est progressivement traduite par la financiarisation du
-management (d'Iribarne, 2017). Cette notion de financiarisation est
-utilisée depuis plusieurs années pour caractériser ces modèles et
-pratiques de gestion (Chiapello, 2017). Dénonçant cette dernière, une
-approche alternative propose une transition vers un management qualifié
-de responsable (Audebrand, 2018).
+responsable qui se différencie des courants dominants en la matière. Ces
+derniers reposent, pour l'essentiel, sur la théorie de l'agence visant à
+aligner les décisions managériales sur les intérêts des actionnaires
+(Martinet, 2008). Ainsi, dès 2007, Dupuis souligne que l'entreprise,
+dans son approche économique, est considérée comme étant « en marché »,
+espace amoral où la logique instrumentale prédomine. Toutefois, Martinet
+(2008) souligne quant à lui que la firme est aussi « en société ».
+Ainsi, l'approche dominante néo-libérale des organisations, qui promeut
+une croissance économique et technique au détriment des dimensions
+sociales et écologiques (Kemp \& Loorbach, 2006), s'est progressivement
+traduite par la financiarisation du management (d'Iribarne, 2017). Cette
+notion de financiarisation est utilisée depuis plusieurs années pour
+caractériser ces modèles et pratiques de gestion (Chiapello, 2017).
+Dénonçant cette dernière, une approche alternative propose une
+transition vers un management qualifié de responsable (Audebrand, 2018).
 
 Dans le même temps et bien que l'intelligence
 artificielle\index{Intelligence artificielle} (IA) soit et reste un
 objet polysémique et polymorphe (Chevalier \& Dejoux, 2021), l'idée
 qu'elle participe d'un monde meilleur n'est pas neuve et trouve ses
-racines dans l'histoire même du développement de l'IA (Jeannin, 2020).~
+racines dans l'histoire même du développement de l'IA (Jeannin, 2020).
 Elle est également répandue dans le monde des entreprises et de leur
-gestion.~~ Ces dernières sont aujourd'hui considérées elles-mêmes comme
+gestion. Ces dernières sont aujourd'hui considérées elles-mêmes comme
 des intelligences collectives\index{Intelligence collective} soulignant
 combien le technologique et l'humain sont intrinsèquement liés
-(Desbiolles, 2019).~ Un mouvement dit d'IA responsable a émergé dans le
+(Desbiolles, 2019). Un mouvement dit d'IA responsable a émergé dans le
 monde des organisations reflétant une prise de conscience des enjeux
 sociaux et éthique\index{Ethique@Éthique} de l'IA dans le champ du
-management (Jeannin, 2020).~ Ce mouvement se traduit par diverses
-productions qui reflètent la multiplicité tant des acteurs concernés que
-des dimensions/problématiques impliquées.
+management (Jeannin, 2020).
 
 Les perspectives critiques en gestion (Clegg~et al., 2022) privilégiées
 dans cette communication nous amènent à dénaturaliser l'idée d'un lien
 direct entre intégration de l'intelligence
 artificielle\index{Intelligence artificielle} (IA) dans la gestion et
 renforcement de l'intelligence collective\index{Intelligence collective}
-(IC) au service d'un idéal démocratique.~ En effet, les intelligences,
-si elles sont aujourd'hui multiples, ne sont peut-être pas toutes
-compatibles (dans leurs interactions comme isolément) avec cet idéal.~
-Nous avons ici choisi de l'observer dans les pratiques de gestion des
-diversités dont en particulier celles relatives à
-l'inclusion\index{Inclusion} des profils dits neuro divergents.~ En
-effet, et comme nous allons l'expliciter par après, les diversités en
-entreprise sont au cœur des pratiques d'un management
-responsable\index{Management responsable} au regard de ses
-caractéristiques d'une part, la question de l'intégration des profils
-neuro divergents est par ailleurs, à ce jour, une question peu traitée
-dans la littérature d'autre part.
+(IC) au service d'un idéal démocratique. Cette contribution s'inscrit
+ainsi dans une approche critique des dispositifs socio-techniques,
+attentive aux effets de normalisation qu'ils peuvent produire sur les
+régimes de savoir et les formes d'intelligence mobilisées.
 
-Pour exposer cette dénaturalisation, la communication est articulée
-autour de quatre parties.~ La première pose la problématique inhérente à
-un management dit responsable (MR) c'est-à-dire entre autres durable et
-juste et à une IA responsable en exposant l'état des connaissances à ces
-propos. La deuxième partie explore l'intérêt de mobiliser les travaux de
-Howard Gardner pour questionner en particulier les intelligences
-disciplinaire, créative et éthique\index{Ethique@Éthique} en matière
-d'intégration responsable de l'IA dans l'entreprise et sa gestion.~ Ce
-cadre conceptuel est alors mobilisé dans une troisième partie exposant
-une approche méthodologie relevant du design
-science\index{Design!science} pour présenter et analyser des données
-exploratoires identifiées et traitées avec une IA.~ Enfin, la quatrième
-et dernière partie propose une discussion sur ces bases et quelques
-pistes de recherche en matière de conception et d'intégration de ces IA
-eu égard à leur compatibilité dans une perspective responsable.
+En effet, les intelligences, si elles sont aujourd'hui multiples, ne
+sont peut-être pas toutes compatibles (dans leurs interactions comme
+isolément) avec cet idéal, en particulier lorsqu'on les observe à
+travers le prisme de l'inclusion\index{Inclusion} des profils dits
+neurodivergents.\index{Inclusion}
+
+Mais au-delà des pratiques managériales, cette communication entend
+poser une question plus fondamentale, de nature épistémologique et
+technique : comment instrumentaliser une convergence qui protège
+l'hétérogénéité des savoirs et des intelligences face aux risques de
+normalisation algorithmique\index{Algorithme} ?
+
+La convergence ne peut être pensée comme une simple intégration des
+intelligences, mais comme un problème de coordination entre régimes de
+savoir irréductiblement hétérogènes, dont la mise en relation doit être
+conçue de manière à éviter leur homogénéisation par les logiques
+computationnelles dominantes (Rouvroy, 2013).
+
+Nous articulons cette réflexion autour de quatre dimensions : le
+management responsable\index{Management responsable} et l'IA, le cadre
+des cinq esprits de Gardner mobilisé en mode design
+science,\index{Design!science} les résultats d'une expérimentation avec
+NotebookLM, et enfin deux approfondissements théoriques : la dérive
+ontologique des savoirs générés par l'IA et le rôle médiateur du design.
+
+Cet article propose un cadre d'analyse de la convergence comme problème
+de coordination entre régimes de savoir hétérogènes, articulant trois
+exigences : distinction des provenances, validation humaine et
+réflexivité des sources.
 
 \section*{1. Management et IA responsable : quelle compatibilité
 ?}\label{management-et-ia-responsable-quelle-compatibilituxe9}
@@ -7353,65 +7125,59 @@ compatibilité ?}
 
 Poursuivant une triple performance économique, sociale et écologique, le
 management responsable\index{Management responsable} constitue un
-nouveau paradigme (Laasch \& Conaway, 2015). ~~Une de ses manifestations
+nouveau paradigme (Laasch \& Conaway, 2015). Une de ses manifestations
 les plus connues aujourd'hui tient aux Principles of Responsable
 Management Education (PRME) énoncés par les Nations-Unies
-(https://www.unprme.org/).~ Depuis la définition des principes PRME dans
-le dessein d'une économie globale inclusive et soutenable (Alcaraz et
-al., 2011), le management responsable\index{Management responsable} fait
-l'objet d'un intérêt croissant (Carroll et al., 2020). D'une part, de
-nombreux auteurs ont exploré cet ensemble de principes clés pour la
-formation en business schools (Arruda Filho et al., 2019). D'autre part,
-plusieurs travaux de recherche proposent d'intégrer ces principes à la
-gestion des organisations, notamment à travers l'évolution des valeurs
-du management (Audebrand, 2018; Claeyé \& Rousseau, 2024).~ Dans la
-foulée, nos travaux nous amènent à le caractériser sur base de trois
-dimensions et de deux principes (De Ridder et al., 2023).
+(https://www.unprme.org/). Depuis leur définition dans le dessein d'une
+économie globale inclusive et soutenable (Alcaraz et al., 2011), le
+management responsable\index{Management responsable} fait l'objet d'un
+intérêt croissant (Carroll et al., 2020).
 
-Les trois dimensions du management
-responsable\index{Management responsable} sont la performance globale
+Nos travaux nous amènent à le caractériser sur base de trois dimensions
+et de deux principes (De Ridder et al., 2023) : la performance globale
 (économique, environnementale et sociale), la gouvernance ouverte
 mobilisant une pluralité de parties prenantes et enfin la prise en
 compte des multiples temporalités\index{Temporalite@Temporalité} de la
-gestion.~ Quant à ses principes/bornes, il s'agit, sur le plan
+gestion. Quant à ses principes/bornes, il s'agit, sur le plan
 organisationnel toujours, de justice d'une part et de soutenabilité
 d'autre part.
 
 Ce management responsable\index{Management responsable} constitue donc
-une logique managériale altérative faite de ce que Berthelot appelle
+une logique managériale alternative faite de ce que Berthelot appelle
 ``\emph{Un schème d'intelligibilité (ou, par commodité langagière, un
 schème explicatif) est une matrice d'opérations permettant d'inscrire un
 ensemble de faits dans un système d'intelligibilité, c'est-à-dire d'en
 rendre raison et d'en fournir une explication (au sens non
-restrictif})'' (Berthelot, 1990, p 23).~~ Ces schèmes d'intelligibilité
+restrictif})'' (Berthelot, 1990, p 23). Ces schèmes d'intelligibilité
 supposent en l'occurrence la prise en compte des paradoxes
-intrinsèquement constitutifs du management responsable~:
-``\emph{{[}\ldots{]} scholars have found that embracing the tensions can
-lead to an innovative (``both-and'') solution, followed by sustainable
-outcomes (Tracey et al., 2011; Jarzabkowski et al., 2013; Jay, 2013; Van
-der Byl and Slawinski, 2015; Ortiz-de-Mandojana and Bansal, 2016).~»
-}(Luo et al., 2020, p.~2).
+intrinsèquement constitutifs du management
+responsable\index{Management responsable} : \emph{``{[}\ldots{]}
+scholars have found that embracing the tensions can lead to an
+innovative (''both-and'') solution, followed by sustainable outcomes
+(Tracey et al., 2011; Jarzabkowski et al., 2013; Jay, 2013; Van der Byl
+and Slawinski, 2015; Ortiz-de-Mandojana and Bansal, 2016). »} (Luo et
+al., 2020, p.~2).
 
-Josserand et Perret (2000) soulignent quant à eux, la diversité des
-`réponses' apportées aux paradoxes organisationnels. Ces auteurs
+Josserand et Perret (2000) soulignent quant à eux, la diversité des «
+réponses » apportées aux paradoxes organisationnels. Ces auteurs
 cherchent à comprendre comment les organisations naviguent à travers les
 paradoxes inhérents à la vie organisationnelle et leurs implications en
 termes de pratiques managériales. En ce sens, ils rappellent que les
 paradoxes sont des éléments contradictoires mais interconnectés, qui
 existent simultanément et persistent dans le temps (Smith et al., 2017).
-Il n'y a donc pas lieu de les supprimer mais de «~vivre avec~» et d'y
-«~faire face~». Ils identifient ainsi plusieurs réponses possibles
-telles que la différenciation qui consiste à séparer les éléments
+Il n'y a donc pas lieu de les supprimer mais de « vivre avec » et d'y «
+faire face ». Ils identifient ainsi plusieurs réponses possibles telles
+que la différenciation qui consiste à séparer les éléments
 contradictoires temporellement ou spatialement pour gérer les tensions
 ou encore l'oscillation, qui consiste à alterner entre les éléments
 contradictoires au fil du temps pour répondre aux différents besoins.
-Leurs travaux sont synthétisés dans le tableau ci-dessous~:
+Leurs travaux sont synthétisés dans le tableau ci-dessous :
 
 \begin{center}
 \includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{chapitres/images/04-choquet/Pictures/10000000000003B10000015FB8A9FF48.png}
 \end{center}
 
-\emph{Source~: Josserand et Perret, 2000}
+\emph{Source : Josserand et Perret, 2000}
 
 Dès lors une des traductions concrètes de ce management
 responsable\index{Management responsable} tient en l'expression d'un
@@ -7422,24 +7188,24 @@ Au vu de sa définition et de ses caractéristiques, les intelligences
 multiples\index{Intelligence!multiples (Gardner)} sont partie intégrante
 du management responsable\index{Management responsable} ce qui pourrait
 laisser à penser un lien évident avec l'intelligence
-artificielle\index{Intelligence artificielle} (IA).~ Toutefois il nous
+artificielle\index{Intelligence artificielle} (IA). Toutefois il nous
 semble opportun de soulever la question des compatibilités considérant
 les avancées du mouvement dit de l'IA responsable dont les principales
-productions ont été synthétisée par Jeannin (2020).~ L'auteure met en
-exergue le fait que «~\emph{Les années 2015-2016 apparaissent comme des
-années charnières en matière d'éthique et d'IA, sonnant le point de
+productions ont été synthétisées par Jeannin (2020). L'auteure met en
+exergue le fait que : « \emph{Les années 2015-2016 apparaissent comme
+des années charnières en matière d'éthique et d'IA, sonnant le point de
 départ d'une série d'initiatives concrètes et foisonnantes de la part
-d'acteurs multiples}~» (Jeannin, 2020, p.~116) qu'elle synthétise dans
-le tableau repris ci-dessous~:
+d'acteurs multiples} » (Jeannin, 2020, p.~116) qu'elle synthétise dans
+le tableau repris ci-dessous :
 
 \begin{center}
 \includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{chapitres/images/04-choquet/Pictures/1000000100000422000002B7F6FDB5EB.png}
 \end{center}
 
-\textbf{Source~: Jeannin H., 2020, p.~116}
+\emph{Source : Jeannin H., 2020, p.~116}
 
-Son plaidoyer pour «~\emph{faire rentrer l'éthique dans les mécanismes
-décisionnels, les algorithmes, les pratiques}~» (Jeannin, 2020, p.~117)
+Son plaidoyer pour « \emph{faire rentrer l'éthique dans les mécanismes
+décisionnels, les algorithmes, les pratiques} » (Jeannin, 2020, p.~117)
 nous invite à mobiliser les travaux de Gardner ans une approche inspirée
 du design science\index{Design!science} pour traiter de la question de
 la question qui nous occupe et ce, d'autant plus considérant l'essor des
@@ -7466,82 +7232,69 @@ Des travaux en biologie végétale (Trewavas, 2005) ou en éthologie
 d'intelligence chez les plantes,\index{Vegetal@Végétal} les céphalopodes
 ou encore les grands singes, tandis que l'expansion des technologies
 numériques a légitimé l'usage du terme « intelligence » pour qualifier
-des systèmes algorithmiques,\index{Algorithme} désormais regroupés sous
-l'étiquette d'intelligence artificielle\index{Intelligence artificielle}
-(Russell \& Norvig, 2021).
+des systèmes algorithmiques\index{Algorithme} (Russell \& Norvig, 2021).
 
 Dès lors, l'idée d'une intelligence unique ou strictement humaine est
-remise en question au profit d'une pluralité d'intelligences ---
-humaines, non humaines et artificielles --- qui exige de penser une
-nouvelle forme de cohabitation cognitive, marquée par l'hétérogénéité et
-l'interdépendance (Floridi, 2014 ; Haraway, 2016). Ce contexte appelle à
-revisiter les cadres éducatifs et épistémiques traditionnels, notamment
-à travers des modèles intégrateurs tels que celui des «cinq esprits pour
-l'avenir » proposé par Gardner (2009).
+remise en question au profit d'une pluralité d'intelligences (humaines,
+non humaines et artificielles) qui exige de penser une nouvelle forme de
+cohabitation cognitive, marquée par l'hétérogénéité et l'interdépendance
+(Floridi, 2014 ; Haraway, 2016).
 
 Dans ce contexte de redéfinition élargie de l'intelligence, le modèle de
-Gardner offre un cadre conceptuel pertinent pour penser l'évolution des
-pratiques cognitives et éducatives dans un monde caractérisé par la
-complexité,\index{Complexite@Complexité} la diversité et la
-transformation rapide des savoirs. Les cinq types d'esprit qu'il étudie
---- disciplinaire, synthétique, créatif, respectueux et
-éthique\index{Ethique@Éthique} --- ne constituent pas seulement des
-compétences individuelles à cultiver, mais ils sont surtout «~\emph{des
-postures cognitives et sociales à articuler~}» pour former des acteurs
-capables de naviguer dans des environnements hétérogènes et incertains.
-~~Le tableau ci-dessous présente une illustration des cinq esprit de
-Gardner au questionnement qui nous occupe.
+Gardner offre un cadre conceptuel pertinent. Les cinq types d'esprit
+qu'il étudie : disciplinaire, synthétique, créatif, respectueux et
+éthique,\index{Ethique@Éthique} constituent « \emph{des postures
+cognitives et sociales à articuler~}» pour former des acteurs capables
+de naviguer dans des environnements hétérogènes et incertains. Le
+tableau ci-dessous en présente une application au management
+responsable\index{Management responsable} et à l'IA :
 
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.0841}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.9159}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
 Les 5 Esprits de Gardner
-
-Application au management responsable\index{Management responsable} et
-IA compatible
-
-Disciplinaire
-
-Maîtriser les savoirs du management ET ceux propres à l'IA.
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Application au management responsable et IA compatible
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Disciplinaire & Maîtriser les savoirs du management ET ceux propres à
+l'IA.
 
 Assurer la formation continue pour une compréhension critique et une
-utilisation responsable des technologies IA (Cherif \& Lemoine, 2019)
-
-Synthétique
-
-Relier les données issues de l'IA avec les connaissances humaines
-variées. Intégrer l'IA comme outil de croisement, sans oublier
+utilisation responsable des technologies IA (Cherif \& Lemoine, 2019) \\
+Synthétique & Relier les données issues de l'IA avec les connaissances
+humaines variées. Intégrer l'IA comme outil de croisement, sans oublier
 l'importance du jugement humain pour organiser les savoirs issus de
 multiples disciplines.
 
 Brown (2009), l'une des principales figures du design thinking encourage
 la synthèse des savoirs issus de différentes disciplines (management,
 sciences humaines, technologies\ldots) et l'hybridation des compétences.
-C'est là l'essence même de l'esprit synthétique de Gardner.
-
-Créatif
-
-Exploiter le potentiel d'innovation de l'IA tout en stimulant la
-créativité humaine\,: générer des idées originales, prototyper,
+C'est là l'essence même de l'esprit synthétique de Gardner. \\
+Créatif & Exploiter le potentiel d'innovation de l'IA tout en stimulant
+la créativité humaine\,: générer des idées originales, prototyper,
 expérimenter, mais aussi remettre en question les routines
 algorithmiques\,: la créativité humaine reste essentielle pour
-challenger et enrichir l'IA (Brown, 2009).
-
-Respectueux
-
-Utiliser l'IA pour favoriser l'inclusion,\index{Inclusion} la diversité
-et l'écoute des parties prenantes, tout en restant vigilant face aux
-biais\index{Biais} algorithmiques.\index{Algorithme}
+challenger et enrichir l'IA (Brown, 2009). \\
+Respectueux & Utiliser l'IA pour favoriser l'inclusion,\index{Inclusion}
+la diversité et l'écoute des parties prenantes, tout en restant vigilant
+face aux biais\index{Biais} algorithmiques.\index{Algorithme}
 
 Garantir que l'IA serve l'équité sans imposer un modèle unique ou
-majoritaire (Cherif \& Lemoine, 2019)
+majoritaire (Cherif \& Lemoine, 2019) \\
+Éthique & Examiner systématiquement l'impact de l'IA sur les personnes,
+les processus et la société. Mettre en place une gouvernance responsable
+des algorithmes\,: transparence, contrôle humain, protection des
+données, attention aux externalités sociales et environnementales
+(Cherif \& Lemoine, 2019). \\
+\end{longtable}
 
-Ethique
-
-Examiner systématiquement l'impact de l'IA sur les personnes, les
-processus et la société. Mettre en place une gouvernance responsable des
-algorithmes\,: transparence, contrôle humain, protection des données,
-attention aux externalités sociales et environnementales (Cherif \&
-Lemoine, 2019).
-
-\textbf{Source : tableau réalisé par les auteures}
+\emph{Source : tableau réalisé par les autrices de la communication.}
 
 Il est dès lors aisé de comprendre que ces dimensions trouvent un écho
 direct dans les enjeux contemporains des sciences du design, qui ne se
@@ -7558,27 +7311,25 @@ multiples,\index{Intelligence!multiples (Gardner)} de capacités de
 synthèse et de sens éthique.\index{Ethique@Éthique} Dans cette
 perspective, les sciences du design apparaissent comme un espace fécond
 pour opérer la convergence entre les exigences posées par la pluralité
-des intelligences --- humaines, non humaines et artificielles --- et les
+des intelligences (humaines, non humaines et artificielles) et les
 nécessités d'une action responsable, située et orientée vers le bien
 commun. Elles participent ainsi à une reconfiguration des modes de
 production des connaissances (Latour, 1999 ; Vial, 2014, Vial, 2015), en
 articulant rigueur intellectuelle, créativité et engagement
 éthique,\index{Ethique@Éthique} à l'image des cinq esprits de Gardner.
-Cette convergence, que nous développerons plus avant dans le point
-suivant, constitue le point de départ de notre réflexion.
 
-En effet, nous avons choisi d'inscrire nos réflexions dans une approche
-issues du design science.\index{Design!science} Van Aken (2005) souligne
-que cette approche représente un potentiel significatif pour canaliser
-les résultats de la recherche vers des artefacts utilisables et utiles
+Nous avons choisi d'inscrire nos réflexions dans une approche issues du
+design science.\index{Design!science} Van Aken (2005) souligne que cette
+approche représente un potentiel significatif pour canaliser les
+résultats de la recherche vers des artefacts utilisables et utiles
 (Dubois \& Rousseau, 2013). Plusieurs travaux ont ainsi mis en exergue
 des lignes directrices et des méthodes générales solides, tant dans le
 domaine de la recherche en systèmes d'information (Hevner \& al., 2004 ;
 Peffers \& al., 2008) que dans le domaine de la gestion et des théories
 des organisations (Jelinek \& al., 2008 ; Mohrman, 2007 ; van Aken
-2005). ~~Le design est à la fois un processus de « création de quelque
+2005). Le design est à la fois un processus de « création de quelque
 chose de nouveau/différent » (= un ensemble d'activités) et un contenu
-(= l'artefact qui résulte de ce processus) (Walls et al.~1992).~ Ainsi
+(= l'artefact qui résulte de ce processus) (Walls et al.~1992). Ainsi
 nous avons choisi d'expérimenter l'utilisation d'une IA pour traiter de
 notre question et nous relatons cette expérience dans les sections
 suivantes.
@@ -7592,41 +7343,33 @@ questionner les intelligences multiples du management responsable}
 \markright{3. Méthodologie : mobiliser l'IA pour questionner les
 intelligences multiples du management responsable}
 
-Pour explorer cette problématique proposant de mobiliser le modèle de
-Gardner pour enrichir les productions actuelles relatives à l'IA
-responsable, et en particulier celles mobilisant le
-co-design\index{Co-conception} dans une perspective inclusive, nous
-avons opté pour une approche originale.
+Pour explorer cette problématique nous avons mobilisé NoteBookLM, pour
+(1) identifier des sources traitant des débats actuels relatifs à l'IA
+responsable telle que définie ci-dessus et ensuite (2) questionner ces
+sources de façon itérative au regard de notre questionnement.
 
-Soulignons avant toute chose que le choix de se focaliser dans cette
-exploration sur ce type de productions en particulier se justifie par
-notre questionnement quant à la compatibilité de l'IA et du management
-responsable\index{Management responsable} ainsi que de par les apports
-précédemment identifiés du design.
+Notre démarche relève d'une exploration qualitative instrumentée visant
+à analyser le comportement d'un système d'IA dans une situation de
+production de connaissances.
 
-Nous avons choisi de mobiliser une IA, NoteBookLM, pour (1) identifier
-des sources traitant des débats actuels relatifs à l'IA responsable
-telle que définie ci-dessus et ensuite (2) questionner ces sources de
-façon itérative au regard de notre questionnement.
-
-En réponse à notre prompt\index{Prompt} «~Trouve des sources audio
+En réponse à notre prompt\index{Prompt} « Trouve des sources audio
 visuelles (vidéos, podcasts) qui exposent des débats contradictoires
 (avec plusieurs parties prenantes) à propos de l'IA responsable
-(soutenable et éthique)~», l'IA a identifié 10 sources dont nous en
-avons exclu deux portant d'une part sur le milieu scolaire et d'autre
-part sur les décisions de justice.~ NoteBookLM produit ainsi un carnet
-avec un résumé de l'ensemble de ces sources.
+(soutenable et éthique)\index{Ethique@Éthique} », l'IA a identifié 10
+sources dont nous en avons exclu deux portant d'une part sur le milieu
+scolaire et d'autre part sur les décisions de justice. NoteBookLM
+produit ainsi un carnet avec un résumé de l'ensemble de ces sources.
 
 Nous avons volontairement choisi des sources audiovisuelles afin
 d'éviter les (déjà connus) articles scientifiques (soulignant e.a les
 nombreux biais)\index{Biais} et avons mis le focus sur l'aspect
-contradictoire pour faire référence aux productions de type «~Débats~»
+contradictoire pour faire référence aux productions de type « Débats »
 mentionnées par Jeannin précédemment, en lien avec le fait de pouvoir
 traiter/faire face aux paradoxes inhérents au management
 responsable.\index{Management responsable}
 
 Nous avons donc validé parmi les 10 sources présentées, 3 vidéos Youtube
-et 5 autres types de documents «~papiers~» dont le programme d'un Forum
+et 5 autres types de documents « papiers » dont le programme d'un Forum
 à venir (le 2 octobre 2025) et qui se tiendra en Belgique. Un autre
 document en provenance de la France est un Manifeste qui appelle à une
 maîtrise démocratique, exigeant une limitation drastique de ses usages
@@ -7635,18 +7378,13 @@ papier provient de Suisse et relève plus de la boîte à outils pour
 travailler avec une IA durable. La quatrième source, également
 française, présente une méthodologie de l'analyse de la
 controverse\footnote{L'analyse de controverses est quant à elle
-  une~\emph{méthode de clarification des arguments}, en amont de toute
-  position « pour » ou « contre ». Elle permet d'aboutir à une
-  description documentée des arguments présentés à l'appui des
-  différentes réponses envisageables. Elle ne vise pas à prendre parti
-  sur le choix des réponses mais à identifier des points de vue
-  différents, en décrivant de façon documentée leurs arguments.~(CESE,
-  2024). \#\# Bibliographie \{.unnumbered .bibliographie\} Alcaraz, J.
-  M., Wiktoria Marcinkowska, M., \& Thiruvattal, E. (2011). The
-  UN‐Principles for Responsible Management Education: Sharing (and
-  evaluating) information on progress.~\emph{Journal of Global
-  Responsibility},~\emph{2}(2), 151-169.} appliquée à l'IA et au monde
-du travail.
+  une~méthode de clarification des arguments, en amont de toute position
+  « pour » ou « contre ». Elle permet d'aboutir à une description
+  documentée des arguments présentés à l'appui des différentes réponses
+  envisageables. Elle ne vise pas à prendre parti sur le choix des
+  réponses mais à identifier des points de vue différents, en décrivant
+  de façon documentée leurs arguments.~(CESE, 2024).} appliquée à l'IA
+et au monde du travail.
 
 Parmi les trois vidéos, la première présente de longs débats
 pluridisciplinaires mobilisant plusieurs experts autour de la question
@@ -7663,32 +7401,21 @@ identifier les protagonistes tout près de chez nous ainsi que leurs
 sphères de pouvoir respectives.
 
 Nous avons ensuite questionné cette même IA avec quatre
-prompts\index{Prompt} successifs~:
+prompts\index{Prompt} successifs :
 
-\begin{quote}
 {[}1{]} dans ces sources, lesquelles et comment abordent-elles la
-neurodivergence~?
-\end{quote}
+neurodivergence\index{Inclusion} ?
 
-\begin{quote}
 {[}2{]} en mobilisant les cinq esprits de H. Gardner dis-moi comment les
 questions d'inclusion\index{Inclusion} sont abordées et traitées dans
-ces sources~?
-\end{quote}
+ces sources ?
 
-\begin{quote}
 {[}3{]} dans ces résultats qu'est ce qui concerne le monde de
-l'entreprise (privée/publique, marchande/non marchande) et de sa
-gestion~?
-\end{quote}
+l'entreprise (privée/publique, marchande/non marchande) et de sa gestion
+?
 
-\begin{quote}
-{[}4{]} dans ces résultats, ou est passée la
-neurodivergence\index{Inclusion} et l'IA inclusive~?
-\end{quote}
-
-\begin{quote}
-\end{quote}
+{[}4{]} dans ces résultats, où est passée la
+neurodivergence\index{Inclusion} et l'IA inclusive ?
 
 Nous avons compilé et analysé les rapports fournis par l'IA en réponse à
 chaque question.
@@ -7698,23 +7425,20 @@ chaque question.
 
 \markright{4. Principaux résultats}
 
-\begin{quote}
-\end{quote}
-
 Dans cette expérimentation nous sommes parties sur la vision d'une
 dynamique d'ouverture partagée tant par Gardner (2009) que par Vial
-(2015) ainsi que le design science.\index{Design!science} ~Elle plaide
+(2015) ainsi que le design science.\index{Design!science} Elle plaide
 pour une vision moins réductionniste de l'intelligence (qui n'est pas
 univoque) et du design (qui n'est pas qu'un art ou qu'une technique) ;
 chaque domaine se nourrit d'interdisciplinarité, de transversalité et
 d'un enrichissement continu des savoirs.
 
-Ces travaux se rejoignent également dans la «~manière d'aborder la
-complexité~» : le design tout comme le modèle de Gardner, se fondent sur
-une lecture des situations complexes, non linéaires, qui exigent
-adaptabilité, synthèse, et reconnaissance de la diversité des talents ou
-des solutions. Le prompt\index{Prompt} premier a été utilisé pour
-s'inscrire dans cette démarche.
+Ces travaux se rejoignent également dans la « manière d'aborder la
+complexité\index{Complexite@Complexité} » : le design tout comme le
+modèle de Gardner, se fondent sur une lecture des situations complexes,
+non linéaires, qui exigent adaptabilité, synthèse, et reconnaissance de
+la diversité des talents ou des solutions. Le prompt\index{Prompt}
+premier a été utilisé pour s'inscrire dans cette démarche.
 
 Force est de constater dès la consultation des sources ainsi collectées
 que la notion d'IA soutenable et éthique\index{Ethique@Éthique} ne
@@ -7727,37 +7451,36 @@ mentionné.
 
 Nous décidons alors de lancer un deuxième prompt\index{Prompt} sur la
 justification des sources en lien avec l'IA inclusive et les 5 esprits
-de Gardner.~ Il nous semble que c'est là, le seul endroit où les
-réponses de l'IA amorcent des pistes de réflexion et des idées
-contradictoires mais la conclusion proposée est assez logiquement
-«~cadrée~» dans notre demande initiale de lien avec Gardner. Voici ce
-qu'elle suggère en guise de conclusion sur le sujet~: «~\emph{En
-conclusion, les sources révèlent une conscience aiguë des enjeux
-d'inclusion liés à l'IA. Elles appellent à une~compréhension disciplinée
-des défis techniques et de leurs biais, à une~synthèse des perspectives
-diverses pour une approche holistique, à la~création de solutions
-innovantes pour une IA équitable, à un~respect profond de la diversité
-humaine et de ses besoins, et à une~éthique rigoureuse pour garantir que
-l'IA serve l'humanité de manière juste et responsable}.~» (rapport sur
-l'IA et les 5 esprits pour une inclusion\index{Inclusion}
-éthique).\index{Ethique@Éthique} Nous constatons à la lecture de cette
-conclusion que le sujet questionné est mis «~à la sauce~» des 5 esprits
-de Gardner mais aucun élément ne ressort vraiment. L'IA se trompe quant
-à l'interprétation de l'esprit «~disciplinaire~» en lien avec l'action
-de formation aux diverses formes d'intelligence dans le cadre de
-l'apprentissage\index{Apprentissage} et le qualificatif de discipliné
-qu'elle utilise ici.
+de Gardner. Il nous semble que c'est là, le seul endroit où les réponses
+de l'IA amorcent des pistes de réflexion et des idées contradictoires
+mais la conclusion proposée est assez logiquement « cadrée » dans notre
+demande initiale de lien avec Gardner. Voici ce qu'elle suggère en guise
+de conclusion sur le sujet : « \emph{En conclusion, les sources révèlent
+une conscience aiguë des enjeux d'inclusion liés à l'IA. Elles appellent
+à une~compréhension disciplinée des défis techniques et de leurs biais,
+à une~synthèse des perspectives diverses pour une approche holistique, à
+la~création de solutions innovantes pour une IA équitable, à un~respect
+profond de la diversité humaine et de ses besoins, et à une~éthique
+rigoureuse pour garantir que l'IA serve l'humanité de manière juste et
+responsable}. » (rapport sur l'IA et les 5 esprits pour une
+inclusion\index{Inclusion} éthique).\index{Ethique@Éthique} Nous
+constatons à la lecture de cette conclusion que le sujet questionné est
+mis « à la sauce » des 5 esprits de Gardner mais aucun élément ne
+ressort vraiment. L'IA se trompe quant à l'interprétation de l'esprit «
+disciplinaire » en lien avec l'action de formation aux diverses formes
+d'intelligence dans le cadre de l'apprentissage\index{Apprentissage} et
+le qualificatif de discipliné qu'elle utilise ici.
 
 Nous poursuivons alors avec un troisième prompt\index{Prompt} qui nous
 renvoie uniquement dans les réponses obtenues à la source du débat avec
 Luc Ferry et al.~Nous nous posons alors la question de savoir pourquoi
 NotebookLM ne mobilise-t-il pas la source en lien avec le monde du
-travail du CESE et de l'analyse de controverses~?
+travail du CESE et de l'analyse de controverses ?
 
-Le 4ème prompt\index{Prompt} renvoie à nouveau l'IA sur les concepts de
-neurodivergence\index{Inclusion} et d'inclusivité pour la pousser à
-aller plus loin sur cette piste, ce qui démontre qu'au fil de l'échange,
-notre préoccupation de départ sur l'IA inclusive et la
+Le 4\textsuperscript{ème} prompt\index{Prompt} renvoie à nouveau l'IA
+sur les concepts de neurodivergence\index{Inclusion} et d'inclusivité
+pour la pousser à aller plus loin sur cette piste, ce qui démontre qu'au
+fil de l'échange, notre préoccupation de départ sur l'IA inclusive et la
 neurodivergence\index{Inclusion} disparaissent\ldots{}
 
 Si nous reprenons maintenant le tableau synthétique avec les 5 esprits
@@ -7769,119 +7492,284 @@ environnementales, la philosophie etc.
 
 Quant à l'esprit disciplinaire, il arrive en seconde place et ne se
 révèle vraiment que lors de prompts\index{Prompt} plus précis ou encore,
-lorsque dans les autres outils, l'IA propose l'option du «~document de
-synthèse~» où les résultats sont alors présentés en fonction des
+lorsque dans les autres outils, l'IA propose l'option du « document de
+synthèse » où les résultats sont alors présentés en fonction des
 disciplines abordées mais sans autre référence à d'autres formes
 d'intelligence. Il faut quitter la zone de discussion de NotebookLM pour
-accéder au «~studio~» qui permet une présentation des résultats plus
-diversifiée que les textes présentés dans la zone «~discussion~»~. C'est
-en effet dans le studio qu'il est possible de demander une carte mentale
-ou un podcast, formes qui sont plus adaptées à certaines formes
-d'intelligence.
+accéder au « studio » qui permet une présentation des résultats plus
+diversifiée que les textes présentés dans la zone « discussion »~. C'est
+en effet dans le studio qu'il est possible de demander une carte
+mentale, une ligne du temps ou un podcast, formes qui sont plus adaptées
+à certaines formes d'intelligence. Toutefois, l'outil reste peu
+transparent quant à l'utilisation des données intégrées.
 
-Quant à l'esprit créatif, nous sommes plus réservées~: l'idée de
-«~jouer~»/~ «~challenger~» l'outil est bien en amont de ce que son
-utilisation suscite. Si les options sont riches, elles restent néanmoins
-peu convaincantes pour nous ouvrir de nouveaux pans de connaissances.
+Quant à l'esprit créatif, nous sommes plus réservées : l'idée de « jouer
+»/~ « challenger » l'outil est bien en amont de ce que son utilisation
+suscite. Si les options sont riches, elles restent néanmoins peu
+convaincantes pour nous ouvrir de nouveaux pans de connaissances.
 Toutefois, l'IA propose d'autres modalités de présentation des
 connaissances et là c'est déjà un peu plus original (carte mentale,
 ligne du temps, podcast, vidéo parlée, guide d'étude\ldots) et ouvert à
 d'autres formes d'intelligences (voir point plus haut). Le fait de
-pouvoir partager/communiquer ~le(s) rapport(s) à d'autres personnes, qui
+pouvoir partager/communiquer le(s) rapport(s) à d'autres personnes, qui
 peuvent (ou non selon les droits conférés) modifier/enrichir le contenu,
 font de l'outil une aide concrète pour soutenir l'intelligence
 collective.\index{Intelligence collective}
-
-De plus, le contenu traité et généré par l'IA peut lui-même devenir une
-source (par validation humaine ici) et rejoindre le corpus des sources
-validées en amont. En procédant de la sorte, n'y a-t-il pas ici une
-possibilité d'une dérive ontologique en permettant aux sources générées
-par l'IA de devenir l'égale des documents produits par les humains~? En
-devenant «~source~», cela engendre de facto un auteur, qui ici est d'une
-autre nature (l'IA) mais qui se retrouve `sur le même pied' que les
-productions/sources humaines.
 
 Quant aux deux derniers types d'Esprits mentionnés par Gardner, le
 Respectueux et l'Éthique,\index{Ethique@Éthique} nous ne pouvons, tant
 dans les résultats obtenus que dans l'utilisation de l'outil, dire les
 avoir rencontrés spontanément. Il faut à chaque fois relancer la
 question autour de l'inclusivité ou de l'éthique\index{Ethique@Éthique}
-pour constater in fine que les résultats n'apportent rien de neuf à ce
-que tout le monde sait déjà. Nous restons donc sur notre faim en ce qui
-concerne la dimension inclusive et les profils
+pour constater \emph{in fine} que les résultats n'apportent rien de neuf
+à ce que tout le monde sait déjà. Nous restons donc sur notre faim en ce
+qui concerne la dimension inclusive et les profils
 neurodivergents.\index{Inclusion}
 
-Par contre, si nous questionnons maintenant l'outil en lui-même,
-celui-ci reste très peu transparent quant à l'utilisation des données
-qu'il est possible d'ajouter au sein des carnets. Toutefois, il nous
-permet néanmoins de ne travailler qu'avec des sources «~validées~» et
-internes au carnet. Il référence également les sources au sein des
-réponses qu'il génère en montrant via un clic, un bon morceau de
-l'extrait original, permettant ainsi de se donner une meilleure idée du
-contexte.
+\section*{5. Approfondissements théoriques : deux enjeux pour une
+convergence protectrice de
+l'hétérogénéité}\label{approfondissements-thuxe9oriques-deux-enjeux-pour-une-convergence-protectrice-de-lhuxe9tuxe9roguxe9nuxe9ituxe9}
+\addcontentsline{toc}{section}{5. Approfondissements théoriques : deux
+enjeux pour une convergence protectrice de l'hétérogénéité}
 
-\section*{5. Discussions}\label{discussions}
-\addcontentsline{toc}{section}{5. Discussions}
+\markright{5. Approfondissements théoriques : deux enjeux pour une
+convergence protectrice de l'hétérogénéité}
 
-\markright{5. Discussions}
+\subsection*{5.1. La dérive ontologique : quand les savoirs générés par
+l'IA deviennent
+sources}\label{la-duxe9rive-ontologique-quand-les-savoirs-guxe9nuxe9ruxe9s-par-lia-deviennent-sources}
+\addcontentsline{toc}{subsection}{5.1. La dérive ontologique : quand les
+savoirs générés par l'IA deviennent sources}
 
-Les IA, même lorsqu'elles sont personnalisables, sont souvent conçues
-avec des logiques d'optimisation, des profils moyens, des échelles de
-performance standardisées. Cela peut marginaliser des intelligences
-moins valorisées par les modèles standards (créativité atypique, pensée
-latérale, hyperspécialisation, etc.), particulièrement chez les profils
-neurodivergents.\index{Inclusion}
+Notre expérimentation avec NotebookLM a mis en évidence un risque de
+transformation des régimes de production et de validation des savoirs.
+Le contenu traité et généré par l'IA peut lui-même devenir une source
+(par validation humaine) et rejoindre le corpus des sources validées en
+amont. En procédant de la sorte, une dérive ontologique s'opère : en
+permettant aux sources générées par l'IA de devenir l'égale des
+documents produits par les humains on confère à l'IA le statut d'auteur,
+sur le même pied que les productions humaines.
 
-Chaque forme d'intelligence mobilise des attentes spécifiques vis-à-vis
-des technologies : la créativité requiert par exemple de la flexibilité
-et de l'ouverture, l'éthique\index{Ethique@Éthique} appelle à la
-traçabilité et à la responsabilité, tandis que l'esprit disciplinaire
-valorise la rigueur et la reproductibilité. Ces exigences, parfois
-contradictoires, posent un véritable défi pour la conception des
-systèmes d'intelligence artificielle.\index{Intelligence artificielle}
-Pour y répondre, il est nécessaire d'adopter une approche réflexive et
-inclusive, capable de prendre en compte cette diversité cognitive. Or,
-dans des environnements technologiques souvent dominés par des logiques
-d'efficacité et de standardisation, une telle démarche reste encore
-marginale et contre-intuitive.
+Ce glissement n'est pas anodin. Il touche au cœur de ce Berthelot (1990)
+appelle les schèmes d'intelligibilité : les cadres qui donnent sens aux
+faits en les inscrivant dans un système d'explication. Si l'IA produit
+des sources qui alimentent en retour ses propres raisonnements, le
+risque est celui d'une circularité épistémique, un régime de validation
+auto-référentiel où la diversité des savoirs sources se réduit
+progressivement non par décision délibérée mais par inertie
+algorithmique.\index{Algorithme}
 
-Même si les entreprises valorisent de plus en plus la diversité
-cognitive, dans les faits, les outils d'IA sont rarement conçus pour
-épouser toutes les formes d'intelligence, surtout les moins
-«\,lisibles\,» par les machines (par exemple, une créativité divergente,
-des modes de communication non verbaux, une pensée en arborescence). Le
-risque est donc que l'outil vienne normaliser les pratiques au détriment
-des singularités, au lieu de réellement inclure les profils neuro
-atypiques.
+Cette dérive est d'autant plus préoccupante dans une perspective de
+management responsable.\index{Management responsable} Gardner (2009)
+alerte sur le fait qu'une IA conçue sans vigilance
+éthique\index{Ethique@Éthique} et respectueuse risque de produire une «
+fausse intelligence collective\index{Intelligence collective} » en
+agrégeant des données, elle peut fabriquer un consensus mou plutôt que
+de valoriser la confrontation créative et la diversité productive des
+singularités.
 
-Gardner (2009) souligne que le potentiel émancipateur de la pluralité
-des intelligences nécessite un environnement capable de reconnaître,
-encourager et combiner ces différences. Or, l'IA, si elle n'est pas
-conçue ou utilisée avec une vigilance éthique\index{Ethique@Éthique} et
-respectueuse, risque de produire une «\,fausse intelligence
-collective\,»\,: en agrégeant des données, elle peut fabriquer un
-consensus mou plutôt que de valoriser la confrontation créative et la
-diversité productive des singularités.
+Comment y répondre ? concrètement cela implique de distinguer clairement
+dans les dispositifs collaboratifs, les savoirs de provenance humaine et
+ceux de provenance algorithmique\index{Algorithme} ; de maintenir des
+boucles de validation humaine explicites, critiques et non automatisées
+; et d'inscrire dans la gouvernance des projets convergents une
+réflexivité sur la généalogie des sources mobilisées.
 
-Ainsi, souhaitant questionner la compatibilité de l'IA responsable dans
-une logique managériale du même nom, nous avons mobilisé une IA pour
-traiter de la pertinence du cadre conceptuel des intelligences
-multiples\index{Intelligence!multiples (Gardner)} de Gardner.~ Ce
-faisant nous avons opté pour une démarche issue du design
-science\index{Design!science} qu' Hevner (2007) caractérise par trois
-boucles d'activités à savoir une boucle de rigueur, une boucle de
-pertinence et une boucle de design.~~~ Toutefois, à ce stade, ces
-travaux sont loin de répondre aux balises d'une recherche en design
-science\index{Design!science} telles que proposées par l'auteur (Hevner
-et al., 2004).~ Le `problème' appréhendé ici est pertinent non pas parce
-qu'il serait neuf mais bien parce qu'il est mal résolu en l'état actuel
-des choses.~ L'idée de s'inscrire dans une telle approche ambitionne
-certes une ouverture inclusive mais elle n'est pas sans poser de
-questions en termes d'accessibilité et d'éthique.~ A ce stade, c'est la
-dimension processus de cette démarche que nous souhaitons discuter avec
-la communauté scientifique de façon à pouvoir l'améliorer et la réitérer
-pour le traitement de la question soulevée en termes de compatibilité
-d'un management et d'une IA responsable.
+Cette exigence rejoint les travaux en SIC et en design critique sur la
+nécessité de distinguer les régimes de production des savoirs (Cardon
+(2015) ; Rouvroy (2013)), de maintenir des dispositifs de validation
+humaine situés face aux automatisations (Suchman (2007) ; Friedman
+(2006) ; approches human-in-the-loop), et de développer une réflexivité
+généalogique sur les sources et leurs
+médiations\index{Mediation@Médiation} (Foucault (1971) ; Haraway (1988)
+; Jeanneret (2008)).
+
+\subsection*{5.2. Le design comme discipline réflexive de médiation :
+concevoir des espaces pour la
+pluralité}\label{le-design-comme-discipline-ruxe9flexive-de-muxe9diation-concevoir-des-espaces-pour-la-pluralituxe9}
+\addcontentsline{toc}{subsection}{5.2. Le design comme discipline
+réflexive de médiation : concevoir des espaces pour la pluralité}
+
+Comme nous l'avons mentionné plus haut, le design offre des ressources
+conceptuelles et pratiques pour concevoir des espaces qui permettent la
+collaboration entre paradigmes hétérogènes, sans réduire cette
+hétérogénéité à un consensus de façade. Toutefois, notre expérimentation
+illustre à quel point l'absence d'une conception réflexive se traduit
+concrètement par des oublis : la neurodivergence\index{Inclusion}
+disparaît du fil de la discussion, les esprits respectueux et
+éthique\index{Ethique@Éthique} restent des angles morts, et l'outil
+impose ses propres logiques d'optimisation à l'insu de l'utilisateur.
+
+Le design science,\index{Design!science} tel que mobilisé dans nos
+travaux, ambitionne de dépasser cette limite. Hevner (2007) le
+caractérise par trois boucles d'activités : rigueur, pertinence, design,
+qui impliquent un aller-retour continu entre la conception d'artefacts
+et leur évaluation dans des contextes réels. Appliqué à la question de
+la convergence transdisciplinaire, cela signifie concevoir des systèmes
+de plateformes collaboratives non pas comme des simples contenants
+neutres, mais comme des « objets-frontières numériques » (au sens de
+Star et Griesemer (1989)) capables de stabiliser une intelligibilité
+mutuelle entre communautés épistémiques divergentes, tout en préservant
+leurs différences productives.
+
+Les sciences du design apparaissent ainsi comme un espace fécond pour
+opérer la convergence entre les exigences posées par la pluralité des
+intelligences et les nécessités d'une action responsable, située et
+orientée vers le bien commun. Elles participent à une reconfiguration
+des modes de production des connaissances (Latour, 1999 ; Vial,
+2014,2015) en articulant rigueur intellectuelle, créativité et
+engagement éthique,\index{Ethique@Éthique} à l'image des cinq esprits de
+Gardner. Un design réflexif de la convergence reconnaît que les
+environnements technologiques peuvent aussi bien amplifier la diversité
+épistémologique que la réduire : le choix entre ces deux trajectoires
+est l'enjeu politique et éthique\index{Ethique@Éthique} central de la
+co-construction\index{Co-conception} numérique.
+
+\section*{6. Discussion : trois tensions constitutives d'une recherche
+en
+cours}\label{discussion-trois-tensions-constitutives-dune-recherche-en-cours}
+\addcontentsline{toc}{section}{6. Discussion : trois tensions
+constitutives d'une recherche en cours}
+
+\markright{6. Discussion : trois tensions constitutives d'une recherche
+en cours}
+
+En croisant nos résultats empiriques avec les deux approfondissements
+théoriques qui précèdent, nous formulons que la convergence
+transdisciplinaire médiatisée numériquement ne protège pas spontanément
+l'hétérogénéité des savoirs et des intelligences. Elle requiert une
+vigilance ontologique sur la généalogie des sources et une conception
+réflexive des espaces collaboratifs.
+
+Cette formulation appelle cependant trois clarifications, que nous
+traitons ici non comme des limites à minimiser mais comme des tensions
+constitutives du programme de recherche que nous proposons.
+
+\subsection*{6.1. Vers une activation explicite des trois boucles du
+design
+science}\label{vers-une-activation-explicite-des-trois-boucles-du-design-science}
+\addcontentsline{toc}{subsection}{6.1. Vers une activation explicite des
+trois boucles du design science}
+
+Nous avons situé nos travaux dans le cadre du design
+science\index{Design!science} research (DSR) tel que caractérisé par
+Hevner et al.~(2004) et Hevner (2007) autour de trois boucles
+d'activités interdépendantes. Il convient d'en préciser l'activation
+concrète dans notre démarche, afin d'en clarifier la portée et les
+prolongements.
+
+La « boucle de pertinence » a été activée dès le cadrage du problème :
+la question de l'inclusion\index{Inclusion} des profils
+neurodivergents\index{Inclusion} dans les pratiques de management
+responsable\index{Management responsable} est, comme nous l'avons
+établi, non pas un sujet neuf mais un sujet \emph{mal résolu}. Les
+pratiques existantes ne l'adressent pas de manière satisfaisante. C'est
+ce gap entre l'ambition déclarée d'inclusion\index{Inclusion} et sa
+traduction réelle dans les artefacts technologiques qui constitue le
+problème de design au sens de Van Aken (2005).
+
+La « boucle de rigueur » s'est appuyée sur deux corpus distincts : d'une
+part, les cadres conceptuels établis (Gardner, Hevner, Jeannin,
+Berthelot) ; d'autre part, les sources empiriques collectées via
+NoteBookLM. Cette double base n'est pas anodine : elle nous a
+précisément permis de \emph{mesurer l'écart} entre ce que la littérature
+pose comme exigences d'une IA inclusive et ce que les outils produisent
+effectivement, constituant ainsi une donnée de recherche à part entière.
+
+La « boucle de design », enfin, est celle qui reste la plus ouverte à ce
+stade. Notre expérimentation a produit un premier artefact, non pas un
+outil, mais un \emph{protocole d'interrogation réflexive} d'un outil
+d'IA existant, dont l'évaluation itérative reste à conduire dans
+d'autres contextes organisationnels. Les pistes tracées dans la section
+5 constituent les spécifications fonctionnelles de cet artefact en
+construction.
+
+\subsection*{6.2. Conclusions partielles sur la compatibilité entre
+management responsable et
+IA}\label{conclusions-partielles-sur-la-compatibilituxe9-entre-management-responsable-et-ia}
+\addcontentsline{toc}{subsection}{6.2. Conclusions partielles sur la
+compatibilité entre management responsable et IA}
+
+Au terme de cette exploration, nous sommes en mesure d'avancer des
+conclusions qui, sans prétendre à l'exhaustivité, s'affirment avec
+netteté sur trois points.
+
+Premièrement, la compatibilité entre IA et management
+responsable\index{Management responsable} n'est pas impossible, mais
+elle est conditionnelle. Elle suppose que les outils d'IA soient conçus
+dès leur architecture pour valoriser la divergence cognitive plutôt que
+pour la réduire à un consensus optimisé. Or, notre expérimentation
+montre que les outils actuels, même lorsqu'ils sont paramétrables,
+restent structurellement orientés vers la synthèse homogénéisante. La
+compatibilité n'est donc pas un état atteignable par simple usage
+responsable d'outils existants : elle requiert une refonte des logiques
+de conception.
+
+Deuxièmement, les intelligences respectueuse et
+éthique\index{Ethique@Éthique} au sens de Gardner constituent les angles
+morts systématiques des IA actuelles, y compris de celles qui se
+revendiquent « responsables ». Ce n'est pas un défaut corrigeable à la
+marge : c'est le symptôme d'une conception fondée sur des métriques de
+performance qui ne savent pas mesurer l'attention portée à l'autre, la
+vigilance face aux biais,\index{Biais} ou la prise en compte des
+temporalités\index{Temporalite@Temporalité} longues. Un management
+véritablement responsable ne peut s'appuyer sur de tels outils sans une
+instrumentation critique explicite.
+
+Troisièmement, la neurodivergence\index{Inclusion} demeure un impensé
+structurel de l'IA responsable, non par négligence délibérée, mais parce
+que les cadres d'évaluation dominants (biais\index{Biais} de genre,
+biais\index{Biais} raciaux) n'y incluent pas la diversité cognitive.
+Combler cet impensé n'est pas seulement une question d'équité : c'est
+une condition de la robustesse épistémique des systèmes d'IA, qui ne
+peuvent prétendre à la diversité des savoirs sans intégrer la diversité
+des modes de pensée qui les produisent.
+
+\subsection*{6.3. Distanciation critique face au risque de circularité
+épistémique}\label{distanciation-critique-face-au-risque-de-circularituxe9-uxe9pistuxe9mique}
+\addcontentsline{toc}{subsection}{6.3. Distanciation critique face au
+risque de circularité épistémique}
+
+Un lecteur attentif pourrait légitimement retourner contre notre propre
+démarche l'alerte formulée en section 5.1 : nous critiquons la
+circularité épistémique des IA qui s'alimentent de leurs propres
+productions, mais nous nous appuyons largement sur les synthèses
+générées par NoteBookLM pour construire nos résultats. Il nous
+appartient donc de marquer explicitement la distance critique qui
+structure notre rapport aux outputs de l'outil.
+
+Trois dispositifs méthodologiques ont encadré cette distanciation.
+D'abord, nous n'avons jamais traité les synthèses de NoteBookLM comme
+des résultats de recherche en tant que tels, mais comme des
+\emph{données} révélant le comportement de l'outil face à des questions
+précises. C'est le comportement de l'outil, et non son contenu, qui
+constitue notre objet d'analyse. Ensuite, chaque synthèse produite par
+l'IA a été systématiquement confrontée aux cadres conceptuels préétablis
+(Gardner, Jeannin, Hevner), permettant d'identifier non seulement ce que
+l'outil produit, mais surtout \emph{ce qu'il ne produit pas} : les
+silences, les déplacements de sens, les disparitions progressives de
+certaines questions. Enfin, aucun des deux approfondissements théoriques
+de la section 5 ne repose sur du contenu généré par l'IA : ils sont
+construits à partir des cadres disciplinaires existants, la production
+de l'IA n'y intervenant qu'à titre d'illustration du phénomène décrit.
+
+Cette posture de recherche qui mobilise un outil pour observer ses
+propres limites, sans lui déléguer la production des conclusions, est
+elle-même une réponse pratique au défi de la circularité épistémique.
+Elle constitue, en creux, une proposition méthodologique pour tout
+chercheur souhaitant instrumenter une IA dans une démarche qui prétend à
+la rigueur critique : il s'agit moins de ne pas utiliser ces outils que
+de ne jamais en faire des coauteurs silencieux.
+
+\section*{Bibliographie}\label{bibliographie-6}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
+Alcaraz, J. M., Wiktoria Marcinkowska, M., \& Thiruvattal, E. (2011).
+The UN‐Principles for Responsible Management Education: Sharing (and
+evaluating) information on progress.~\emph{Journal of Global
+Responsibility},~\emph{2}(2), 151-169.
 
 Arruda Filho, N. D. P., Hino, M. C., \& Przybylowicz Beuter, B. S.
 (2019). Including SDGs in the education of globally responsible
@@ -7902,6 +7790,9 @@ Issues}, 8(2), 5--21.
 Brown, T. (2009).~\emph{Change by Design: How Design Thinking Creates
 New Alternatives for Business and Society}. HarperBusiness
 
+Cardon, D. (2015). \emph{À quoi rêvent les algorithmes ? Nos vies à
+l'heure des big data}. Seuil.
+
 Carroll, A. B., Adler, N. J., Mintzberg, H., Cooren, F., Suddaby, R.,
 Freeman, R. E., \& Laasch, O. (2020). What are responsible management? A
 conceptual potluck. In~\emph{Research handbook of responsible
@@ -7909,23 +7800,21 @@ management}~(pp.~56-71). Edward Elgar Publishing.
 
 Changeux, J.-P. (2004). \emph{L'homme neuronal}. Odile Jacob.
 
-Cherif, M., \& Lemoine, J.-F. (2019). Design de
-l'intelligence\index{Design de lintelligence@Design de l'intelligence}
+Cherif, M., \& Lemoine, J.-F. (2019). Design de l'intelligence
 artificielle et responsabilités de l'organisation.~\emph{Management \&
 Datascience}, 3(2), 45--63.
 
-Chevalier F., Dejoux C. (2021), Intelligence
-artificielle\index{Intelligence artificielle} et Management des
-ressources humaines : pratiques d'entreprises, \emph{Le numérique et la
-refondation du système électrique}, pp.~ 94-105, Annales des Mines -
+Chevalier F., Dejoux C. (2021), Intelligence artificielle et Management
+des ressources humaines : pratiques d'entreprises, \emph{Le numérique et
+la refondation du système électrique}, pp.~94-105, Annales des Mines -
 Enjeux numériques
 
 Chiapello, È. (2017). La financiarisation des politiques
 publiques.~\emph{Mondes en développement},~\emph{178}(2), 23-40.
 
 Claeyé, F., \& Rousseau, A. (2024). Est-ce bien responsable d'enseigner
-le management responsable\index{Management responsable} en business
-school?. \emph{Management \& Avenir-PedagogiA}, \emph{2}(1), 65-86.
+le management responsable en business school?. \emph{Management \&
+Avenir-PedagogiA}, \emph{2}(1), 65-86.
 
 Clegg, S., Pina e Cunha, M., \& Berti, M. (2022). Research movements and
 theorizing dynamics in management and organization
@@ -7935,24 +7824,23 @@ Dehaene, S. (2014). \emph{Consciousness and the Brain: Deciphering How
 the Brain Codes Our Thoughts}. Viking.
 
 De Ridder, M., Durieux, C., \& Rousseau, A. (2023). Quelles pratiques
-managériales pour soutenir un management
-responsable?\index{Management responsable} Une revue systématique de la
-littérature. Conférence AIMS, Strasbourg.
+managériales pour soutenir un management responsable? Une revue
+systématique de la littérature. Conférence AIMS, Strasbourg.
 
 Desbiolles, J. (2019). IA et big data : L'ère de l'entreprise agile et
 collaborative. {[}Artificial Intelligence and Big Data: the era of the
 agile and collaborative enterprise{]}~\emph{Revue Française De
 Comptabilité,~}(537), 44-45. Retrieved from
-\href{https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2}{\emph{https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2}}
+\url{https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2}
 
 d'Iribarne, A. (2017). L'entreprise libérée et les «talents»: un
 avènement annonce?.~\emph{Revue internationale de psychosociologie et de
 gestion des comportements organisationnels}, (56), 247-264.
 
 Dubois, E., \& Rousseau, A. (2013, February). Service science: A service
-system design science\index{Design!science} research method?.
-In~\emph{International Conference on Exploring Services
-Science}~(pp.~100-113). Berlin, Heidelberg: Springer Berlin Heidelberg.
+system design science research method?. In~\emph{International
+Conference on Exploring Services Science}~(pp.~100-113). Berlin,
+Heidelberg: Springer Berlin Heidelberg.
 
 Dupuis, J. C. (2007). La RSE, de la gouvernance de la firme à la
 gouvernance de réseau.~\emph{Revue française de
@@ -7960,8 +7848,7 @@ gestion},~\emph{180}(11), 159-175.
 
 Findeli, A. (2001). Rethinking design education for the 21st century:
 Theoretical, methodological, and ethical discussion.~\emph{Design
-Issues}, 17(1),
-5--17.~\href{https://doi.org/10.1162/07479360152103731}{\emph{https://doi.org/10.1162/07479360152103731}}
+Issues}, 17(1), 5--17.~\url{https://doi.org/10.1162/07479360152103731}
 
 Findeli, A. (2010). Searching for Design Research Questions: Some
 Conceptual Clarifications. In \emph{Proceedings of the Swiss Design
@@ -7970,31 +7857,42 @@ Network Symposium}.
 Floridi, L. (2014). \emph{The Fourth Revolution: How the Infosphere is
 Reshaping Human Reality}. Oxford University Press.
 
+Foucault, M. (1971). Nietzsche, la généalogie, l'histoire. In \emph{Dits
+et écrits} (Vol. 2, pp.~136--156). Gallimard. (Texte original publié en
+1971)
+
+Friedman, B., Kahn, P. H., Jr., \& Borning, A. (2006). Value sensitive
+design and information systems. In P. Zhang \& D. Galletta (Eds.),
+\emph{Human-Computer Interaction in Management Information Systems:
+Foundations} (pp.~348--372). M.E. Sharpe.
+
 Gardner, H. (2009).~\emph{Les 5 formes de l'intelligence pour affronter
 l'avenir}~(trans. 1re édition). Odile Jacob.
 
 Godfrey-Smith, P. (2016). \emph{Other Minds: The Octopus, the Sea, and
 the Deep Origins of Consciousness}. Farrar, Straus and Giroux.
 
-Haraway, D. (2020). \emph{Vivre avec le trouble. }Les Editions Les
+Haraway, D. (1988). Situated knowledges: The science question in
+feminism and the privilege of partial perspective. \emph{Feminist
+Studies}, 14(3), 575--599. https://doi.org/10.2307/3178066
+
+Haraway, D. (2020). \emph{Vivre avec le trouble.} Les Editions Les
 Mondes à faire\emph{.}
 
-Hevner A., March S., Jinsoo P., Ram S., (2004), ~``Design Science in
-Information Systems Research'', ~MIS Quarterly, 28(1), 75-105
+Hevner, A. R., March, S. T., Park, J., \& Ram, S. (2004). Design science
+in information systems research.~\emph{MIS Quarterly}, 75-105.
 
-Hevner, A. R., March, S. T., Park, J., \& Ram, S. (2004). Design
-science\index{Design!science} in information systems research.~\emph{MIS
-quarterly}, 75-105.
+Jeanneret, Y. (2008). \emph{Penser la trivialité. Volume 1 : La vie
+triviale des êtres culturels}. Hermès-Lavoisier.
 
-Jeannin H. (2020) L'émergence\index{Emergence@Émergence} du mouvement IA
-responsable dans les organisations : structuration et enjeux,
-\emph{Intelligence artificielle et communication des organisations},
-n°2, pp.~105-120
+Jeannin H. (2020) L'émergence du mouvement IA responsable dans les
+organisations : structuration et enjeux, \emph{Intelligence artificielle
+et communication des organisations}, n°2, pp.~105-120
 
 Jelinek M., Romme G., Boland R., (2008), '' Introduction to the special
 issue: Organization studies as a science for design: Creating
-collaborative artifacts and research'', Organization Studies, 29(3),
-pp.~317-329
+collaborative artifacts and research'', \emph{Organization Studies},
+29(3), pp.~317-329
 
 Josserand, E., \& Perret, V. (2000). Logiques et enjeux des pratiques
 organisationnelles paradoxales.~\emph{Management
@@ -8006,14 +7904,14 @@ development}. Edward Elgar Publishing.
 
 Koenig G., Vandangeon-Derumez I., Marty M-C., Auroy Y., Dumond J-P.
 (2016) Le respect des règles élémentaires : enjeu d'un management
-dialogique, habilitant et disciplinant, Revue
-\emph{M@n(\textbf{gement?})}/1 (Vol. 19), pages 1 à 45
-
-Latour, B. (1999). Politiques de la nature. Comment faire entrer les
-sciences en démocratie ? Ed. La Découverte
+dialogique, habilitant et disciplinant, Revue \emph{M@n@gement}/1 (Vol.
+19), pages 1 à 45
 
 Laasch, O., \& Conaway, R. N. (2015).~\emph{Principles of responsible
 management:: glocal sustainability, responsibility, ethics}. Cengage.
+
+Latour, B. (1999). Politiques de la nature. Comment faire entrer les
+sciences en démocratie ? Ed. La Découverte
 
 Luo BN, Tang Y, Chen EW, Li S and Luo D (2020) Corporate Sustainability
 Paradox Management: A Systematic Review and Future Agenda. Front.
@@ -8025,11 +7923,16 @@ Stratégie},~\emph{11}, 39-66.
 
 Mohrman S.A, (2007), ``Having relevance and impact: The benefits of
 integrating the perspectives of design science and organizational
-development'', Journal of Applied Behavioural Science, 43 (1), pp.~12-22
+development'', \emph{Journal of Applied Behavioural Science}, 43 (1),
+pp.~12-22
 
 Peffers K., Tuunanen T., Rothenberger M., Chatterjee S., (2008), ``A
 Design Science Research Methodology for Information Systems Research'',
-~Journal of Management Information Systems, 24(3), pp 45-77
+Journal of Management Information Systems, 24(3), pp 45-77
+
+Rouvroy, A., \& Berns, T. (2013). Gouvernementalité algorithmique et
+perspectives d'émancipation. \emph{Réseaux}, 177(1), 163--196.
+https://doi.org/10.3917/res.177.0163
 
 Russell, S., \& Norvig, P. (2021). \emph{Artificial Intelligence: A
 Modern Approach} (4th ed.). Pearson.
@@ -8038,13 +7941,22 @@ Smith, W. K., Lewis, M. W., Jarzabkowski, P., \& Langley, A. (Eds.).
 (2017).~\emph{The Oxford handbook of organizational paradox}. Oxford
 University Press.
 
+Star, S. L., \& Griesemer, J. R. (1989). Institutional ecology,
+`translations' and boundary objects: Amateurs and professionals in
+Berkeley's Museum of Vertebrate Zoology, 1907--39. \emph{Social Studies
+of Science,} 19(3), 387--420.
+\url{https://doi.org/10.1177/030631289019003001}
+
+Suchman, L. (2007). \emph{Human-Machine Reconfigurations: Plans and
+Situated Actions} (2nd ed.). Cambridge University Press.
+
 Tremblay, D.-G., Psyché, V. et Yagoubi, A (2023). La mise en œuvre de
 l'IA dans les
 
-organisations est-elle compatible avec une société
-éthique?\index{Ethique@Éthique} \emph{Ad Machina}, 7(1), 166-187.
+organisations est-elle compatible avec une société éthique? \emph{Ad
+Machina}, 7(1), 166-187.
 
-\href{https://doi.org/10.1522/radm.no7.1663}{\emph{https://doi.org/10.1522/radm.no7.1663}}
+\url{https://doi.org/10.1522/radm.no7.1663}
 
 Trewavas, A. (2005). Green plants as intelligent organisms. \emph{Trends
 in Plant Science}, 10(9), 413--419.
@@ -8052,24 +7964,24 @@ in Plant Science}, 10(9), 413--419.
 Tomasello, F. (2016), \emph{A natural history of human morality}.
 Cambridge, MA: Harvard University Press.
 
-Van Aken, J. E. (2005). Management research as a design
-science:\index{Design!science} Articulating the research products of
-mode 2 knowledge production in management.~\emph{British journal of
-management},~\emph{16}(1), 19-36.
-
-Vial, S., \& Findeli, A. (2015). Les sciences du design : introduction
-et perspectives.~\emph{Sciences du Design}, 1, 11--25.
-
-Vial, S. (2015). Qu'est-ce que les sciences du design~? \emph{Sciences
-du Design}, 1, 22-36.
+Van Aken, J. E. (2005). Management research as a design science:
+Articulating the research products of mode 2 knowledge production in
+management.~\emph{British journal of management},~\emph{16}(1), 19-36.
 
 Vial, S. (2014). \emph{L'être et l'écran. Comment le numérique change la
 perception}. PUF.
 
+Vial, S. (2015). Qu'est-ce que les sciences du design ? \emph{Sciences
+du Design}, 1, 22-36.
+
+Vial, S., \& Findeli, A. (2015). Les sciences du design : introduction
+et perspectives.~\emph{Sciences du Design}, 1, 11--25.
+
 \chapter{Éthique située pour le co-design
 d'algorithmes}\label{uxe9thique-situuxe9e-pour-le-co-design-dalgorithmes}
 
-\chapterauteurs{Nicolas DUQUE-BUITRAGO et Jose Oviedo JOSE FABIAN}
+\chapterauteurs{Nicolas DUQUE-BUITRAGO (1,2) et Jose Oviedo JOSE FABIAN (1,2)}{1 Département de Philosophie de l'Universidad de Caldas (Manizales,
+Colombie)\\ 2 LHUMAIN, Université Paul-Valéry Montpellier 3}
 
 \textbf{Résumé.} L'éthique\index{Ethique@Éthique} de l'intelligence
 artificielle\index{Intelligence artificielle} (IA) est un domaine
@@ -8257,8 +8169,9 @@ l'exercice de la conception et de transformer les supports cognitifs
 espaces de délibération inter-épistémiques et d'éthique
 située.\index{Ethique@Éthique!situee@située}
 
-\textbf{\emph{Code technique : pourquoi nous devons évaluer critiquement
-les stratégies de visualisation}}
+\section{Code technique : pourquoi nous devons évaluer critiquement les
+stratégies de
+visualisation}\label{code-technique-pourquoi-nous-devons-uxe9valuer-critiquement-les-stratuxe9gies-de-visualisation}
 
 Tout algorithme\index{Algorithme} porte avec lui une promesse de vérité
 dans le sens logique et opérationnel. Cependant, dans le cœur de ces
@@ -8522,7 +8435,8 @@ médiation\index{Mediation@Médiation} et l'écoute. Une
 démocratique, créatrice d'environnements où les manières de sentir, de
 voir et d'habiter importent.
 
-\textbf{\emph{Des langages qui médiatisent des mondes}}
+\section{Des langages qui médiatisent des
+mondes}\label{des-langages-qui-muxe9diatisent-des-mondes}
 
 Un cas comme celui de ChatGPT\index{ChatGPT} ne peut difficilement
 rester en dehors de cette discussion. Puisque les Large Language Models
@@ -8589,7 +8503,8 @@ transformer en espaces de délibération éthique,\index{Ethique@Éthique}
 capables d'articuler le technique avec le social et le politique avec le
 co-design\index{Co-conception} de futurs partagés.
 
-\textbf{\emph{Méthodologies pour le co-design d'algorithmes}}
+\section{Méthodologies pour le co-design
+d'algorithmes}\label{muxe9thodologies-pour-le-co-design-dalgorithmes}
 
 Comme cela a été signalé, les propriétés des
 algorithmes\index{Algorithme} ne se réduisent pas à leur structure
@@ -8668,7 +8583,8 @@ outils non-linéaires comme HeAt
 (\href{https://aiact.cloud.ammagamma.com/home}{High-risk EU AIAct
 Toolkit}).
 
-\textbf{\emph{Un exemple de supports Cognitifs : Les Ethics cards}}
+\section{Un exemple de supports Cognitifs : Les Ethics
+cards}\label{un-exemple-de-supports-cognitifs-les-ethics-cards}
 
 Les «~ethics cards~» (Hollanek, 2024) émergent comme un outil adaptatif
 qui permet de surmonter des limitations et d'intégrer la réflexion
@@ -8761,13 +8677,18 @@ comme un « design conceptuel » est une alternative critique intéressante
 dans un monde techno-social qui nécessite de réfléchir au design à
 plusieurs échelles. Néanmoins, les designs conceptuels concrets
 (frameworks et toolkits) doivent faire l'objet d'une analyse critique
-afin d'éviter une nouvelle instrumentalisation. \#\# Bibliographie
-\{.unnumbered .bibliographie\} Barth, Adam D and Datta, Anupam and
-Mitchell, John and Nissenbaum, Helen F., Privacy and Contextual
-Integrity: Framework and Applications (2007). Showcased in "The Logic of
-Privacy," The Economist, January 2007, Proceedings of the IEEE Symposium
-on Security and Privacy, May 2006, Available at SSRN:
-\url{https://ssrn.com/abstract=2567438}
+afin d'éviter une nouvelle instrumentalisation.
+
+\section*{Bibliographie}\label{bibliographie-7}
+\addcontentsline{toc}{section}{Bibliographie}
+
+\markright{Bibliographie}
+
+Barth, Adam D and Datta, Anupam and Mitchell, John and Nissenbaum, Helen
+F., Privacy and Contextual Integrity: Framework and Applications (2007).
+Showcased in "The Logic of Privacy," The Economist, January 2007,
+Proceedings of the IEEE Symposium on Security and Privacy, May 2006,
+Available at SSRN: \url{https://ssrn.com/abstract=2567438}
 
 Besançon, A. (1994). L'image interdite: une histoire intellectuelle de
 l'iconoclasme. Fayard.
@@ -8806,10 +8727,10 @@ Hollanek, T. (2024). The ethico-politics of design toolkits: responsible
 AI tools, from big tech guidelines to feminist ideation cards. AI and
 Ethics. \url{https://doi.org/10.1007/s43681-024-00545-z}
 
-Kaptelinin, V., \& Nardi, B. (2012). Affordances\index{Affordance} in
-HCI: toward a mediated action perspective. In Proceedings of the SIGCHI
-Conference on Human Factors in Computing Systems (CHI '12). Association
-for Computing Machinery, New York, NY, USA, 967--976.
+Kaptelinin, V., \& Nardi, B. (2012). Affordances in HCI: toward a
+mediated action perspective. In Proceedings of the SIGCHI Conference on
+Human Factors in Computing Systems (CHI '12). Association for Computing
+Machinery, New York, NY, USA, 967--976.
 \url{https://doi.org/10.1145/2207676.2208541}
 
 Klenk, M. How Do Technological Artefacts Embody Moral Values? Philos.
@@ -8880,7 +8801,7 @@ ethnomethods of the algorithm. Big Data \& Society, 4(2).
 technologies de santé
 numérique}\label{co-concevoir-lintelligence-pour-un-design-participatif-des-technologies-de-santuxe9-numuxe9rique}
 
-\chapterauteurs{Balkis ELLOUZE}
+\chapterauteurs{Balkis ELLOUZE}{CES Lab - Computer \& Embedded Systems\\ ISAMS\\ Université de Sfax - University of Sfax}
 
 \textbf{Résumé.} Face à l'essor des technologies dites « intelligentes »
 dans le secteur de la santé (dispositifs connectés, plateformes de
@@ -9540,7 +9461,8 @@ pour suivre les patients}. OBJETCONNECTE.COM.
 \chapter{Une méthode de design de l'intelligence
 collective}\label{une-muxe9thode-de-design-de-lintelligence-collective}
 
-\chapterauteurs{Eric LACOMBE}
+\chapterauteurs{Eric LACOMBE}{Centre de Recherche sur les Sociétés et Environnements en Méditerranées
+(CRESEM)\\ Médiation, Information, Communication, Art (MICA)}
 
 \textbf{Résumé.} Le~ Centre National du Microfilm et de la Numérisation
 (CNMN) est la première institution culturelle à avoir signé, en 2022,
@@ -9698,7 +9620,8 @@ travaillent ensemble, souvent à l'aide de la technologie, pour mobiliser
 un éventail plus large d'informations, d'idées et de perspectives.
 L'intelligence collective\index{Intelligence collective} émerge lorsque
 ces contributions sont combinées pour devenir plus que la somme de leurs
-parties. »\footnote{} Par conséquent, « l'intelligence
+parties. »\footnote{\href{https://cci.mit.edu/research/cidesignlab/}{\emph{https://cci.mit.edu/research/cidesignlab/}}}
+Par conséquent, « l'intelligence
 collective\index{Intelligence collective} existe depuis au moins aussi
 longtemps que l'humanité, car les familles, les armées, les pays et les
 entreprises ont tous, au moins parfois, agi collectivement d'une manière
@@ -9716,11 +9639,12 @@ nous suivons en cela celle du \emph{laboratoire de design d'intelligence
 collective} (CIDL) : « nous ne nous concentrons pas uniquement sur la
 recherche de solutions aux problèmes, mais aussi sur la conception de
 nouveaux systèmes intelligents collectifs {[}...{]} capables de
-continuer à résoudre des problèmes similaires. »\footnote{} Précisons
-que l'objectif du CIDL est de « fournir des outils précis pouvant être
-utilisés pour réfléchir à de nouvelles façons de combiner les ressources
-humaines et informatiques afin d'accomplir des tâches importantes plus
-rapidement, à moindre coût ou avec une meilleure qualité. »\footnote{}
+continuer à résoudre des problèmes similaires. »\footnote{\emph{ibid}.}
+Précisons que l'objectif du CIDL est de « fournir des outils précis
+pouvant être utilisés pour réfléchir à de nouvelles façons de combiner
+les ressources humaines et informatiques afin d'accomplir des tâches
+importantes plus rapidement, à moindre coût ou avec une meilleure
+qualité. »\footnote{\href{https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence}{\emph{https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence}}}
 Si nous partageons partiellement cet objectif, nous montrerons en partie
 4 pourquoi nous y ajoutons d'autres intentions. Rappelons également que
 le collectif peut conduire à des \emph{décisions absurdes} (Morel, 2002)
@@ -9824,11 +9748,13 @@ relation d'\emph{opposition} est introduite en cas de divergence de
 points de vue.
 
 Si T!O dispose d'un système d'écriture à base de 60 logogrammes, 34
-\emph{percepts }et 26 \emph{concepts}\footnote{}, l'usage d'une partie
-des \emph{percepts}, les \emph{graines d'information}, est suffisant au
-démarrage, pour co-construire des représentations concrètes et
-opérationnelles. Utilisées pour organiser des connaissances, par exemple
-pour de la veille collaborative, de la gestion de projet, ou la
+\emph{percepts }et 26 \emph{concepts}\footnote{Si ce découpage évoque la
+  théorie CK de l'équipe d'Armand Hatchuel, sa genèse et son usage s'en
+  différencient.}, l'usage d'une partie des \emph{percepts}, les
+\emph{graines d'information}, est suffisant au démarrage, pour
+co-construire des représentations concrètes et opérationnelles.
+Utilisées pour organiser des connaissances, par exemple pour de la
+veille collaborative, de la gestion de projet, ou la
 co-construction\index{Co-conception} de référentiels de bonnes
 pratiques, les graines ont trouvé des premières applications en tourisme
 (Lacombe, 2016), puis en pédagogie de l'orientation (Pélissier \emph{et
@@ -10119,8 +10045,9 @@ profond ». \emph{Saltus }est l'un des trois grands modes d'occupation de
 l'espace hérités de la culture romaine. Désignant les landes, parcours
 et espaces du pastoralisme, il correspond à l'état actuel du terrain,
 succédant à l'\emph{ager}, le champ cultivé, et précédent \emph{silva},
-la forêt\footnote{}. Ce nom fait par ailleurs écho à « Hortus, jardin
-d'inspiration romaine » du musée Arles Antique, dans la ville voisine.
+la forêt\footnote{\href{https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva}{\emph{https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva}}}.
+Ce nom fait par ailleurs écho à « Hortus, jardin d'inspiration romaine »
+du musée Arles Antique, dans la ville voisine.
 
 Parmi les points marquant de l'animation nous avons relevé ces qualités
 des animatrices :
@@ -10182,23 +10109,25 @@ collective.
 \subsection*{Conditions initiales}\label{conditions-initiales}
 \addcontentsline{toc}{subsection}{Conditions initiales}
 
-La réussite\footnote{} de ce projet est évidemment multifactorielle.
-L'équipe projet considère que T!O a apporté, en plus d'une dimension
-ludique et heuristique, un guidage structurant, en particulier avec les
-notions centrales de \emph{rôles }et d'\emph{objectifs}. Précisons ce
-point précédemment évoqué. La distinction franche entre le rôle et la
-personne qui l'incarne offre plusieurs avantages. Les personnes invitées
-le sont d'après leur rôle, et acquièrent ainsi une légitimité dans leur
-domaine. Cela permet de pallier une faible disponibilité des
-participants. Ce renouvellement offre aussi une variété de points de vue
-pour un même rôle. L'équipe de pilotage peut s'appuyer sur les rôles,
-recadrer les rôles au lieu des personnes, en identifiant trois formes
-d'incarnation, trois des interactions organiques de T!O : la
-\emph{corrélation} (-\/-), relation neutre recherchée, l'\emph{unisson}
-(\textless\textgreater) également bénéfique si elle ne conduit pas à un
-surinvestissement qui peut conduire à un détachement douloureux lorsque
-la mission s'achève, l'\emph{opposition} (\textgreater\textless) qui
-peut être lié à un manque de formation ou à une surcharge.
+La réussite\footnote{Critères : projet terminé dans les délais, les
+  budgets et avec les résultats escomptés.} de ce projet est évidemment
+multifactorielle. L'équipe projet considère que T!O a apporté, en plus
+d'une dimension ludique et heuristique, un guidage structurant, en
+particulier avec les notions centrales de \emph{rôles }et
+d'\emph{objectifs}. Précisons ce point précédemment évoqué. La
+distinction franche entre le rôle et la personne qui l'incarne offre
+plusieurs avantages. Les personnes invitées le sont d'après leur rôle,
+et acquièrent ainsi une légitimité dans leur domaine. Cela permet de
+pallier une faible disponibilité des participants. Ce renouvellement
+offre aussi une variété de points de vue pour un même rôle. L'équipe de
+pilotage peut s'appuyer sur les rôles, recadrer les rôles au lieu des
+personnes, en identifiant trois formes d'incarnation, trois des
+interactions organiques de T!O : la \emph{corrélation} (-\/-), relation
+neutre recherchée, l'\emph{unisson} (\textless\textgreater) également
+bénéfique si elle ne conduit pas à un surinvestissement qui peut
+conduire à un détachement douloureux lorsque la mission s'achève,
+l'\emph{opposition} (\textgreater\textless) qui peut être lié à un
+manque de formation ou à une surcharge.
 
 \subsection*{Design de l'intelligence
 collective}\label{design-de-lintelligence-collective}
@@ -10207,11 +10136,14 @@ collective}\label{design-de-lintelligence-collective}
 Sur ce second point, nous faisons référence aux travaux du
 \emph{Laboratoire de Design de l'Intelligence Collective} (CIDL) de
 l'\emph{Institut de technologie du Massachusetts} (MIT), institut de
-recherche américain et université\footnote{}. Spécialisé dans les
-domaines de la science et de la technologie, il intègre la dimension
-humaine tant au niveau social que psychologique. La figure 7 représente
-ainsi les 5 processus cognitifs à l'œuvre dans un comportement dit
-intelligent, qu'ils soient individuels ou collectifs. (Malone, 2018:82)
+recherche américain et université\footnote{Considérée comme une des
+  meilleures du monde :
+  https://www.topuniversities.com/world-university-rankings/2024}.
+Spécialisé dans les domaines de la science et de la technologie, il
+intègre la dimension humaine tant au niveau social que psychologique. La
+figure 7 représente ainsi les 5 processus cognitifs à l'œuvre dans un
+comportement dit intelligent, qu'ils soient individuels ou collectifs.
+(Malone, 2018:82)
 
 \begin{figure}[H]
 
@@ -10372,161 +10304,93 @@ robustesse. L'IA nous donne accès à une mémoire, mais la fiabilité de
 celle-ci dépend de la qualité de ses sources, et la construction de sens
 à partir de cette mémoire restent à la charge de l'humain.
 
-\section*{Bibliographie}\label{bibliographie}
+\section*{Bibliographie}\label{bibliographie-8}
 \addcontentsline{toc}{section}{Bibliographie}
 
 \markright{Bibliographie}
 
-\begin{itemize}
-\tightlist
-\item
-  Acosta, A. (2014). \emph{Le Buen Vivir}. Utopia.
-\item
-  Aït-Touati F., Arènes A., Grégoire A. (2019). \emph{Terra Forma,
-  Manuel de cartographies potentielles}. B42.
-\item
-  Alexander C. (2002). \emph{The Nature of Order, The Phenomenon of
-  Life}. CFES.
-\item
-  Barruol G., Py M. (1978). « Recherches récentes sur la ville antique
-  d'Espeyran à Saint-Gilles-du-Gard ». \emph{Revue archéologique de
-  Narbonnaise}. Tome 11, p.~19-100.\\
-  \href{https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023}{\emph{https://www.persee.fr/doc/ran\_0557-7705\_1978\_num\_11\_1\_1023}}
-\item
-  Bertrand G., Favard M., dir. (2014). \emph{Poïetique du design, Vers
-  des nouveaux paradigmes de la conception ?} L'Harmattan.
-\item
-  Bridle J. (2023), \emph{Toutes les intelligences du monde}. Seuil.
-\item
-  Browayes C. (2019). \emph{La matérialité à l'ère digitale. L'humain
-  connecté à la matière}. PUG.
-\item
-  Chaudhary Y., Penn J. (2024). « Beware the Intention Economy:
-  Collection and Commodification of Intent via Large Language Models ».
-  \emph{HDSR, Harvard Data Science Review}. MIT Press.\\
-  \href{https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1}{\emph{https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1}}
-\item
-  CIDL, Collective Intelligence Design Lab (2021). \emph{Supermind
-  Design Primer}. MIT CCI, Center for Collective Intelligence.
-\item
-  Collard Dutilleul F., Negrutiu, I., Hamant, O. (2023). \emph{Manifeste
-  pour une santé commune.} Utopia.
-\item
-  Da Empoli G. (2019). \emph{Les ingénieurs du chaos}. Gallimard.
-\item
-  De Ceglie, A. , Pelissier, C., Moutouh J.-A. (2024). \emph{Quand le
-  numérique amène l'apprenant à se construire une orientation au
-  quotidien : un modèle théorique, des cartes heuristiques et des
-  graphes pour aider à s'orienter.} Ludovia 21, Ax-les-Thermes.
-\item
-  Descola P. (2005). \emph{Par-delà nature et culture}. Gallimard.
-\item
-  Estivals R. (2003). \emph{Théorie générale de la schématisation, tome
-  2. Sémiotique du schéma}. L'Harmattan.
-\item
-  FNH, Fondation pour la Nature et l'Homme (2015). \emph{Démocratie
-  Participative : guide des outils pour agir}.
-  \href{https://www.fnh.org/guide-democratie-participative/}{\emph{https://www.fnh.org/guide-democratie-participative/}}
-\item
-  Frechin J.-L. (2024). \emph{Le design des choses à l'heure du
-  numérique et de l'intelligence artificielle}. Fyp.
-\item
-  Guillaud H. (2025). « De la matérialisation des données ». Blog
-  \emph{Dans les Algorithmes}.
-  \href{https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/}{\emph{https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/}}
-\item
-  Guillaud H. (2025). « Design vs IA, la grande rivalité »\emph{.} Blog
-  \emph{Dans les algorithmes}.\\
-  \href{https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/}{\emph{https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/}}
-\item
-  Hamant O. (2022). \emph{La Troisième Voie du vivant}. Odile Jacob.
-\item
-  Harvey P.L. (2006). « Design communautique et coopération
-  organisationnelle », \emph{Intelligence collective}. Presses des
-  Mines. p.81-107.
-\item
-  Karaki S. (2025) « Le social est incalculable », interview de H.
-  Guillaud. Blog \emph{Dans les algorithmes}.\\
-  \href{https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/}{\emph{https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/}}
-\item
-  Lacombe, E. (2016). Sous les algorithmes, des « Graines d'Information
-  » : ouvrir le design numérique à un réseau d'acteurs du tourisme,
-  \emph{Sciences du Design}, n° 4, p.51-62.
-\item
-  Lacombe, E. (2021). Transformation numérique des organisations en
-  réseau : les potentiels d'une schématisation dynamique de
-  l'information. \emph{Thèse}. Université Bordeaux-Montaigne.
-\item
-  Lacombe, E. (2023). « Vers un langage pour exprimer la complexité,
-  Exemple d'usage, l'analyse des relations entre l'individu et le groupe
-  », \emph{Langage et pensée complexe}, \emph{LHUMAINE}, n°2.
-\item
-  Lacombe, E., Lukas, D., Durost, S. (2024). « The transformation of an
-  archaeological community and its resulting representations in the
-  context of the co-development of open Archaeological Information
-  Systems ». \emph{Peer Community In Archeology}, CAA 50, Amsterdam.
-\item
-  Lacombe E. (2024). « Les sens du code. La formidable métamorphose
-  numérique ». \emph{Engagement(s) et citoyenneté(s) numériques}.
-  Presses des Mines. p.131-150.
-\item
-  Lévy P. (1990). \emph{Les technologies de l'intelligence. L'avenir de
-  la pensée à l'ère informatique}. Seuil.
-\item
-  Lupasco, S. (1951). \emph{Le principe d'antagonisme et la logique de
-  l'énergie.} Hermann.
-\item
-  Macy J. (2021). Ecopsychologie pratique et rituels pour la Terre.
-  Revenir à la vie. Souffle d'Or.
-\item
-  Malone T. , Bernstein M. (2015). \emph{Handbook of Collective
-  Intelligence}. MIT Press.
-\item
-  Malone T. (2018). \emph{Superminds}. \emph{The Surprising Power of
-  People and Computers Thinking Together.} MIT Press.
-\item
-  Meadows D., Meadows D., Randers J. (2017). \emph{Les limites à la
-  croissance (dans un monde fini)}. Rue de l'échiquier.
-\item
-  Marsan C., Simon M., Lavens J., Chapelle G., Saint Girons S., Gérard
-  T. E. Julien E (2014). \emph{L'intelligence collective. Co-créons en
-  conscience le monde de demain}. Yves Michel.
-\item
-  Morel C. (2002). \emph{Les décisions absurdes}. Gallimard.
-\item
-  Pélissier, C. , Lacombe, E. , Moutouh, J.-A. (2023). Comment
-  accompagner l'individu dans une démarche réflexive pour un choix de
-  parcours de formation ? Colloque individu et formation, une relation
-  en complexité, INSPE Bourgogne, Dijon.
-\item
-  Starhawk (2015). \emph{Rêver l'obscur. Femmes, magie et politique}.
-  Cambourakis.
-\item
-  Valéry P. (2011). \emph{Le bilan de l'intelligence}. Allia.
-\end{itemize}
-
-\href{https://cci.mit.edu/research/cidesignlab/}{\emph{https://cci.mit.edu/research/cidesignlab/}}
-
-\emph{ibid}.
-
-\href{https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence}{\emph{https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence}}
-
-Si ce découpage évoque la théorie CK de l'équipe d'Armand Hatchuel, sa
-genèse et son usage s'en différencient.
-
-\href{https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva}{\emph{https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva}}
-
-Critères : projet terminé dans les délais, les budgets et avec les
-résultats escomptés.
-
-Considérée comme une des meilleures du monde :
-https://www.topuniversities.com/world-university-rankings/2024
+Acosta, A. (2014). \emph{Le Buen Vivir}. Utopia. Aït-Touati F., Arènes
+A., Grégoire A. (2019). \emph{Terra Forma, Manuel de cartographies
+potentielles}. B42. Alexander C. (2002). \emph{The Nature of Order, The
+Phenomenon of Life}. CFES. Barruol G., Py M. (1978). « Recherches
+récentes sur la ville antique d'Espeyran à Saint-Gilles-du-Gard ».
+\emph{Revue archéologique de Narbonnaise}. Tome 11, p.~19-100.
+\href{https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023}{\emph{https://www.persee.fr/doc/ran\_0557-7705\_1978\_num\_11\_1\_1023}}
+Bertrand G., Favard M., dir. (2014). \emph{Poïetique du design, Vers des
+nouveaux paradigmes de la conception ?} L'Harmattan. Bridle J. (2023),
+\emph{Toutes les intelligences du monde}. Seuil. Browayes C. (2019).
+\emph{La matérialité à l'ère digitale. L'humain connecté à la matière}.
+PUG. Chaudhary Y., Penn J. (2024). « Beware the Intention Economy:
+Collection and Commodification of Intent via Large Language Models ».
+\emph{HDSR, Harvard Data Science Review}. MIT Press.
+\href{https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1}{\emph{https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1}}
+CIDL, Collective Intelligence Design Lab (2021). \emph{Supermind Design
+Primer}. MIT CCI, Center for Collective Intelligence. Collard Dutilleul
+F., Negrutiu, I., Hamant, O. (2023). \emph{Manifeste pour une santé
+commune.} Utopia. Da Empoli G. (2019). \emph{Les ingénieurs du chaos}.
+Gallimard. De Ceglie, A. , Pelissier, C., Moutouh J.-A. (2024).
+\emph{Quand le numérique amène l'apprenant à se construire une
+orientation au quotidien : un modèle théorique, des cartes heuristiques
+et des graphes pour aider à s'orienter.} Ludovia 21, Ax-les-Thermes.
+Descola P. (2005). \emph{Par-delà nature et culture}. Gallimard.
+Estivals R. (2003). \emph{Théorie générale de la schématisation, tome 2.
+Sémiotique du schéma}. L'Harmattan. FNH, Fondation pour la Nature et
+l'Homme (2015). \emph{Démocratie Participative : guide des outils pour
+agir}.
+\href{https://www.fnh.org/guide-democratie-participative/}{\emph{https://www.fnh.org/guide-democratie-participative/}}
+Frechin J.-L. (2024). \emph{Le design des choses à l'heure du numérique
+et de l'intelligence artificielle}. Fyp. Guillaud H. (2025). « De la
+matérialisation des données ». Blog \emph{Dans les Algorithmes}.
+\href{https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/}{\emph{https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/}}
+Guillaud H. (2025). « Design vs IA, la grande rivalité »\emph{.} Blog
+\emph{Dans les algorithmes}.
+\href{https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/}{\emph{https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/}}
+Hamant O. (2022). \emph{La Troisième Voie du vivant}. Odile Jacob.
+Harvey P.L. (2006). « Design communautique et coopération
+organisationnelle », \emph{Intelligence collective}. Presses des Mines.
+p.81-107. Karaki S. (2025) « Le social est incalculable », interview de
+H. Guillaud. Blog \emph{Dans les algorithmes}.
+\href{https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/}{\emph{https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/}}
+Lacombe, E. (2016). Sous les algorithmes, des « Graines d'Information »
+: ouvrir le design numérique à un réseau d'acteurs du tourisme,
+\emph{Sciences du Design}, n° 4, p.51-62. Lacombe, E. (2021).
+Transformation numérique des organisations en réseau : les potentiels
+d'une schématisation dynamique de l'information. \emph{Thèse}.
+Université Bordeaux-Montaigne. Lacombe, E. (2023). « Vers un langage
+pour exprimer la complexité, Exemple d'usage, l'analyse des relations
+entre l'individu et le groupe », \emph{Langage et pensée complexe},
+\emph{LHUMAINE}, n°2. Lacombe, E., Lukas, D., Durost, S. (2024). « The
+transformation of an archaeological community and its resulting
+representations in the context of the co-development of open
+Archaeological Information Systems ». \emph{Peer Community In
+Archeology}, CAA 50, Amsterdam. Lacombe E. (2024). « Les sens du code.
+La formidable métamorphose numérique ». \emph{Engagement(s) et
+citoyenneté(s) numériques}. Presses des Mines. p.131-150. Lévy P.
+(1990). \emph{Les technologies de l'intelligence. L'avenir de la pensée
+à l'ère informatique}. Seuil. Lupasco, S. (1951). \emph{Le principe
+d'antagonisme et la logique de l'énergie.} Hermann. Macy J. (2021).
+Ecopsychologie pratique et rituels pour la Terre. Revenir à la vie.
+Souffle d'Or. Malone T. , Bernstein M. (2015). \emph{Handbook of
+Collective Intelligence}. MIT Press. Malone T. (2018).
+\emph{Superminds}. \emph{The Surprising Power of People and Computers
+Thinking Together.} MIT Press. Meadows D., Meadows D., Randers J.
+(2017). \emph{Les limites à la croissance (dans un monde fini)}. Rue de
+l'échiquier. Marsan C., Simon M., Lavens J., Chapelle G., Saint Girons
+S., Gérard T. E. Julien E (2014). \emph{L'intelligence collective.
+Co-créons en conscience le monde de demain}. Yves Michel. Morel C.
+(2002). \emph{Les décisions absurdes}. Gallimard. Pélissier, C. ,
+Lacombe, E. , Moutouh, J.-A. (2023). Comment accompagner l'individu dans
+une démarche réflexive pour un choix de parcours de formation ? Colloque
+individu et formation, une relation en complexité, INSPE Bourgogne,
+Dijon. Starhawk (2015). \emph{Rêver l'obscur. Femmes, magie et
+politique}. Cambourakis. Valéry P. (2011). \emph{Le bilan de
+l'intelligence}. Allia.
 
 \chapter{Habiter les écosystèmes hybrides : design des intelligences
 collectives, artificielles et
 environnementales}\label{habiter-les-uxe9cosystuxe8mes-hybrides-design-des-intelligences-collectives-artificielles-et-environnementales}
 
-\chapterauteurs{Samuel SZONIECKY et Khaldoun ZREIK}
+\chapterauteurs{Samuel SZONIECKY et Khaldoun ZREIK}{Laboratoire Paragraphe, CITU, Université Paris 8}
 
 \textbf{Résumé.} Ce chapitre examine les mutations des rapports que nous
 entretenons au sein d'écosystèmes
@@ -10647,7 +10511,7 @@ co-concepteur et co-énonciateur des flux d'information qui traversent
 l'écosystème. Dès lors, au regard du colloque 01Design interrogeant le «
 Design de
 l'Intelligence\index{Design de lintelligence@Design de l'intelligence}
-», le végétal\index{Vegetal@Végétal} fourni un exemple ontologique
+», le végétal\index{Vegetal@Végétal} fournit un exemple ontologique
 fondamental pour penser d'autres formes d'intelligences. Face aux
 risques d'abstraction désincarnée et d'autonomisation des systèmes
 algorithmiques,\index{Algorithme} il constitue un repère critique qui
@@ -10661,20 +10525,20 @@ vivant,\index{Vivant} retrouve un usage situé, partagé et soutenable.
 
 Pour opérationnaliser cette perspective, ce chapitre s'articule en trois
 temps. Nous explorerons d'abord les fondements épistémologiques de la
-sensibilité environnementale à travers l'exemple du végétale et le
-basculement sémiotique\index{Semiose@Sémiose} qu'elle impose aux SIC, de
-la neurobiologie controversée vers une
-écosémiotique\index{Semiose@Sémiose} de la co-énonciation. Nous
-modéliserons ensuite un métamodèle onto-éthique fondé sur l'économie des
-affects et la cinématique d'une mémoire topologique. Enfin, nous
-déploierons les applications concrètes de ce design d'intelligence
-hybride,\index{Intelligence!hybride} à la croisée de la
-phyto-informatique, de l'informatique quantique et de l'orchestration
-des activités collectives de recherche.
+sensibilité environnementale à travers l'exemple du
+végétal\index{Vegetal@Végétal} et le basculement
+sémiotique\index{Semiose@Sémiose} qu'elle impose aux SIC, de la
+neurobiologie controversée vers une écosémiotique\index{Semiose@Sémiose}
+de la co-énonciation. Nous modéliserons ensuite un métamodèle
+onto-éthique fondé sur l'économie des affects et la cinématique d'une
+mémoire topologique. Enfin, nous déploierons les applications concrètes
+de ce design d'intelligence hybride,\index{Intelligence!hybride} à la
+croisée de la phyto-informatique, de l'informatique quantique et de
+l'orchestration des activités collectives de recherche.
 
-\section{Epistémologie du végétal et décentrement de la communication en
+\section{Épistémologie du végétal et décentrement de la communication en
 SIC : de la neurobiologie à la
-co-énonciation}\label{epistuxe9mologie-du-vuxe9guxe9tal-et-duxe9centrement-de-la-communication-en-sic-de-la-neurobiologie-uxe0-la-co-uxe9nonciation}
+co-énonciation}\label{uxe9pistuxe9mologie-du-vuxe9guxe9tal-et-duxe9centrement-de-la-communication-en-sic-de-la-neurobiologie-uxe0-la-co-uxe9nonciation}
 
 \subsection{De la controverse de la neurobiologie végétale à la
 phytosémiotique : la fin du dualisme
@@ -11491,7 +11355,7 @@ sémiose\index{Semiose@Sémiose} et de la co-énonciation hybride :
 
 \centering{
 
-\includegraphics[width=8.92in,height=7.9in]{chapitres/13-szoniecky_files/figure-latex/mermaid-figure-1.png}
+\includegraphics[width=8.88in,height=7.9in]{chapitres/12-szoniecky_files/figure-latex/mermaid-figure-1.png}
 
 }
 
@@ -11579,7 +11443,7 @@ d'\texttt{AttenduAPP}.
 
 \centering{
 
-\includegraphics[width=8.81in,height=10.69in]{chapitres/13-szoniecky_files/figure-latex/mermaid-figure-4.png}
+\includegraphics[width=8.89in,height=10.69in]{chapitres/12-szoniecky_files/figure-latex/mermaid-figure-4.png}
 
 }
 
@@ -11637,7 +11501,7 @@ discussion. Tout est enregistré dans Omeka S.
 
 \centering{
 
-\includegraphics[width=14.34in,height=3.26in]{chapitres/13-szoniecky_files/figure-latex/mermaid-figure-3.png}
+\includegraphics[width=14.31in,height=3.26in]{chapitres/12-szoniecky_files/figure-latex/mermaid-figure-3.png}
 
 }
 
@@ -11812,7 +11676,7 @@ Albert (Mermaid), à partir des mêmes citations et diapos \\
 
 \centering{
 
-\includegraphics[width=12.45in,height=4.95in]{chapitres/13-szoniecky_files/figure-latex/mermaid-figure-2.png}
+\includegraphics[width=12.49in,height=4.95in]{chapitres/12-szoniecky_files/figure-latex/mermaid-figure-2.png}
 
 }
 
@@ -12003,7 +11867,7 @@ l'intelligence\index{Design de lintelligence@Design de l'intelligence}
 cesse d'être un instrument de déterritorialisation pour devenir
 l'expérimentation délicate d'habiter ensemble la Terre.
 
-\section*{Bibliographie}\label{bibliographie-1}
+\section*{Bibliographie}\label{bibliographie-9}
 \addcontentsline{toc}{section}{Bibliographie}
 
 \markright{Bibliographie}

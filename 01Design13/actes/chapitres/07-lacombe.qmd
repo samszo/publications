@@ -4,6 +4,7 @@
 Eric LACOMBE
 
 Centre de Recherche sur les Sociétés et Environnements en Méditerranées (CRESEM)
+
 Médiation, Information, Communication, Art (MICA)
 :::
 
@@ -191,12 +192,12 @@ Malgré l’apparent succès de cette expérimentation, dont nous avons noté de
 Acosta, A. (2014). *Le Buen Vivir*. Utopia.
 Aït-Touati F., Arènes A., Grégoire A. (2019). *Terra Forma, Manuel de cartographies potentielles*. B42.
 Alexander C. (2002). *The Nature of Order, The Phenomenon of Life*. CFES.
-Barruol G., Py M. (1978). « Recherches récentes sur la ville antique d’Espeyran à Saint-Gilles-du-Gard ». *Revue archéologique de Narbonnaise*. Tome 11, p. 19-100.\
+Barruol G., Py M. (1978). « Recherches récentes sur la ville antique d’Espeyran à Saint-Gilles-du-Gard ». *Revue archéologique de Narbonnaise*. Tome 11, p. 19-100.
     [*https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023*](https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023)
 Bertrand G., Favard M., dir. (2014). *Poïetique du design, Vers des nouveaux paradigmes de la conception ?* L’Harmattan.
 Bridle J. (2023), *Toutes les intelligences du monde*. Seuil.
 Browayes C. (2019). *La matérialité à l’ère digitale. L’humain connecté à la matière*. PUG.
-Chaudhary Y., Penn J. (2024). « Beware the Intention Economy: Collection and Commodification of Intent via Large Language Models ». *HDSR, Harvard Data Science Review*. MIT Press.\
+Chaudhary Y., Penn J. (2024). « Beware the Intention Economy: Collection and Commodification of Intent via Large Language Models ». *HDSR, Harvard Data Science Review*. MIT Press.
     [*https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1*](https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1)
 CIDL, Collective Intelligence Design Lab (2021). *Supermind Design Primer*. MIT CCI, Center for Collective Intelligence.
 Collard Dutilleul F., Negrutiu, I., Hamant, O. (2023). *Manifeste pour une santé commune.* Utopia.
@@ -207,11 +208,11 @@ Estivals R. (2003). *Théorie générale de la schématisation, tome 2. Sémioti
 FNH, Fondation pour la Nature et l’Homme (2015). *Démocratie Participative : guide des outils pour agir*. [*https://www.fnh.org/guide-democratie-participative/*](https://www.fnh.org/guide-democratie-participative/)
 Frechin J.-L. (2024). *Le design des choses à l’heure du numérique et de l’intelligence artificielle*. Fyp.
 Guillaud H. (2025). « De la matérialisation des données ». Blog *Dans les Algorithmes*. [*https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/*](https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/)
-Guillaud H. (2025). « Design vs IA, la grande rivalité »*.* Blog *Dans les algorithmes*.\
+Guillaud H. (2025). « Design vs IA, la grande rivalité »*.* Blog *Dans les algorithmes*.
     [*https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/*](https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/)
 Hamant O. (2022). *La Troisième Voie du vivant*. Odile Jacob.
 Harvey P.L. (2006). « Design communautique et coopération organisationnelle », *Intelligence collective*. Presses des Mines. p.81-107.
-Karaki S. (2025) « Le social est incalculable », interview de H. Guillaud. Blog *Dans les algorithmes*.\
+Karaki S. (2025) « Le social est incalculable », interview de H. Guillaud. Blog *Dans les algorithmes*.
     [*https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/*](https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/)
 Lacombe, E. (2016). Sous les algorithmes, des « Graines d’Information » : ouvrir le design numérique à un réseau d’acteurs du tourisme, *Sciences du Design*, n° 4, p.51-62.
 Lacombe, E. (2021). Transformation numérique des organisations en réseau : les potentiels d’une schématisation dynamique de l’information. *Thèse*. Université Bordeaux-Montaigne.

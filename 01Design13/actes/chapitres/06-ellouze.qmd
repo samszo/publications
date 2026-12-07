@@ -4,8 +4,11 @@
 Balkis ELLOUZE
 
 CES Lab - Computer & Embedded Systems
+
 ISAMS
+
 Université de Sfax - University of Sfax
+
 :::
 
 ::: {.resume}

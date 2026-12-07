@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Une méthode de design de l’intelligence collective – Design de l'intelligence</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapitres/12-szoniecky.html" rel="next">
+<link href="../chapitres/06-ellouze.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
+  }
+}</script>
+<script type="application/json" class="js-hypothesis-config">
+{
+  "theme": "clean"
+}
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    document.body.classList.add('hypothesis-enabled');
+  });
+</script>
+
+
+<link rel="stylesheet" href="../style/01d.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/07-lacombe.html">Intelligences collectives et écosystèmes hybrides</a></li><li class="breadcrumb-item"><a href="../chapitres/07-lacombe.html"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Design de l’intelligence</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Recherche"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Préface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/00-introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Penser l’intelligence : cognition, abduction, épistémologie</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/02-blanes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/10-pequignot.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">« Cueillir entre » : discrimination abductive, esthétique et intelligence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">IA générative : discours, apprentissages et métiers</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/01-ben-amor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Du génératif à l’agentique dans un contexte d’accélération : effets sur les métiers de la communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/08-mace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Les 3 C : Création, connexion, cognition ou comment rêver une hybridité éthique en didactique des langues</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/09-noy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">L’intelligence artificielle et la temporalité de la recherche doctorale : Entre processus de réflexion et immédiateté algorithmique</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/11-perea.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Co-concevoir avec les acteurs : éthique, organisations, soin</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/03-bonu.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/04-choquet.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/05-duque-buitrago.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/06-ellouze.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Intelligences collectives et écosystèmes hybrides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/07-lacombe.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/12-szoniecky.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Habiter les écosystèmes hybrides : design des intelligences collectives, artificielles et environnementales</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Sur cette page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#contexte-et-enjeux" id="toc-contexte-et-enjeux" class="nav-link active" data-scroll-target="#contexte-et-enjeux">Contexte et enjeux</a></li>
+  <li><a href="#to-transformation-information-organisation" id="toc-to-transformation-information-organisation" class="nav-link" data-scroll-target="#to-transformation-information-organisation">T!O, Transformation information Organisation</a></li>
+  <li><a href="#mise-en-œuvre-et-résultats" id="toc-mise-en-œuvre-et-résultats" class="nav-link" data-scroll-target="#mise-en-œuvre-et-résultats">Mise en œuvre et résultats</a></li>
+  <li><a href="#vers-un-nouveau-paradigme-de-conception" id="toc-vers-un-nouveau-paradigme-de-conception" class="nav-link" data-scroll-target="#vers-un-nouveau-paradigme-de-conception">Vers un nouveau paradigme de conception</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
+  <li><a href="#bibliographie" id="toc-bibliographie" class="nav-link" data-scroll-target="#bibliographie">Bibliographie</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/07-lacombe.html">Intelligences collectives et écosystèmes hybrides</a></li><li class="breadcrumb-item"><a href="../chapitres/07-lacombe.html"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="auteurs">
+<p>Eric LACOMBE</p>
+<div class="affiliation">
+<p>Centre de Recherche sur les Sociétés et Environnements en Méditerranées (CRESEM)</p>
+</div>
+<div class="affiliation">
+<p><span id="idx-1" class="idx" data-entree="Médiation">Médiation,</span> Information, Communication, Art (MICA)</p>
+</div>
+</div>
+<div class="resume">
+<p><strong>Résumé.</strong> Le&nbsp; Centre National du Microfilm et de la Numérisation (CNMN) est la première institution culturelle à avoir signé, en 2022, une convention d’Obligation Réelle Environnementale (ORE), dispositif foncier de protection de l’environnement qui l’engage pour 50 ans à prendre en compte le <span id="idx-2" class="idx" data-entree="Vivant">vivant</span> dans chacune de ses actions.&nbsp; Le CNMN est un site patrimonial qui comporte en plus du silo de conservation des microfilms et d’un laboratoire photographique, un musée, constitué par le château et ses dépendances, dont une <strong>réserve archéologique</strong>.</p>
+<p>Un premier travail collaboratif, initié en 2023 et mobilisant plus de 60 personnes, a permis de réaliser le <strong>Cadre de Gestion de l’ORE</strong>. Parmi les 39 actions, 2 projets : 1. La conception et mise en œuvre d’un <strong>archéo-jardin</strong> pour transmettre des savoirs sur les vestiges archéologiques enfouis et sensibiliser les visiteurs à la protection de la biodiversité, 2. le prototypage d’un <strong>Laboratoire d’Espeyrance</strong>, au fonctionnement pluridisciplinaire pour accélérer les projets, expérimenter des solutions et essaimer.</p>
+</div>
+<div class="motscles genere">
+<p><strong>Mots-clés.</strong> <span id="idx-3" class="idx" data-entree="Intelligence collective">intelligence collective,</span> méthode T!O, obligation réelle environnementale, <span id="idx-4" class="idx" data-entree="Archéo-jardin">archéo-jardin,</span> biodiversité, patrimoine</p>
+</div>
+<div class="abstract genere" lang="en">
+<p><strong>Abstract.</strong> The Centre National du Microfilm et de la Numérisation (CNMN, the French national microfilm and digitisation centre) is the first cultural institution to have signed, in 2022, an Environmental Real Obligation (ORE) agreement, a land-based environmental protection scheme that commits it for 50 years to taking living things into account in each of its actions. The CNMN is a heritage site which, in addition to the microfilm conservation silo and a photographic laboratory, includes a museum made up of the château and its outbuildings, among them an <strong>archaeological reserve</strong>.</p>
+<p>A first collaborative effort, launched in 2023 and involving more than 60 people, produced the <strong>ORE Management Framework</strong>. Among its 39 actions are two projects: 1. the design and implementation of an <strong>archaeo-garden</strong> to pass on knowledge about buried archaeological remains and raise visitors’ awareness of biodiversity protection; 2. the prototyping of a <strong>Laboratoire d’Espeyrance</strong>, operating in a multidisciplinary way to speed up projects, experiment with solutions and spread them.</p>
+</div>
+<div class="keywords genere" lang="en">
+<p><strong>Keywords.</strong> Collective intelligence, T!O method, environmental real obligation, archaeo-garden, biodiversity, heritage</p>
+</div>
+<p>Le Centre National du Microfilm et de la Numérisation (CNMN-Château d’Espeyran) est la première institution culturelle à avoir signé, en 2022, une convention d’Obligation Réelle Environnementale (ORE), dispositif foncier de protection de l’environnement qui l’engage pour 50 ans à prendre en compte le <span id="idx-5" class="idx" data-entree="Vivant">vivant</span> dans chacune de ses actions, en intégrant le questionnement du rapport nature-culture (Descola, 2005) et en mobilisant <span id="idx-6" class="idx" data-entree="Intelligence collective">l’intelligence collective.</span> Le CNMN-Château d’Espeyran est un site patrimonial qui comporte en plus du silo de conservation des microfilms et d’un laboratoire photographique, un musée, constitué par le château et ses dépendances, dont une <em>réserve archéologique</em>.</p>
+<p>Un premier travail collaboratif, initié en 2023 et mobilisant plus de 60 personnes, a permis de réaliser le <em>Cadre de Gestion de l’ORE</em>. Parmi les 39 actions, 2 projets, financés par des crédits <em>recherche-action</em> obtenus en 2024 : le premier, de prototypage d’un <em>Laboratoire d’Espeyrance</em>, au fonctionnement pluridisciplinaire pour accélérer les projets, expérimenter des solutions et essaimer; le second centré sur la conception et mise en œuvre d’un <em>archéo-jardin</em> pour transmettre des savoirs sur les vestiges archéologiques enfouis et sensibiliser les visiteurs à la protection de la biodiversité. Privilégiant une innovation responsable et inclusive qui favorise la collaboration interdisciplinaire, une question s’est alors posée, celle d’un langage commun pour accompagner archéologues, écologues, artistes, responsables d’association, citoyens et élus, dans un processus de <span id="idx-7" class="idx" data-entree="Co-conception">co-création,</span> entre le sensible et l’intelligible. L’enjeu était de structurer les savoirs dans une logique de <span id="idx-8" class="idx" data-entree="Science ouverte">science ouverte,</span> en intégrant de multiples formes du design, en particulier design social, d’espace, d’objet, d’interaction, et de service. L’article présente la première phase de ce projet, la réalisation du Cahier des Charges de l’<em>archéo-jardin</em>.</p>
+<p>Une première partie aborde la problématique du projet, le contexte et ses enjeux, sous l’angle du rapport entre design et intelligence, à l’heure du numérique et de <span id="idx-9" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> (Frechin, 2024). La deuxième partie présente succinctement la méthode utilisée, T!O, pour Transformation information Organisation. La troisième partie résume la mise en œuvre de T!O dans ce projet, lors de 4 <span id="idx-10" class="idx" data-entree="Atelier">ateliers,</span> qui explorent aussi bien le besoin de reconnection à la matière (Browayes, 2019) que de nouvelles formes cartographiques du sensible (Aït Touati <em>et al.</em>, 2019) ou d’organisation des données (Guillaud, 2025). Elle présente également les résultats obtenus. La quatrième partie questionne cette approche par rapport à un modèle de <span id="idx-11" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> collective. Elle analyse le rapport entre les différentes formes d’intelligences convoquées et les propositions retenues, dans un processus d’innovation sociale ouverte et de design génératif (Alexander, 2002). Elle questionne également l’inscription de T!O dans les nouveaux paradigmes de la conception (Bertrand &amp; Favard, 2014) et de la robustesse (Hamant, 2022). « Il s’agit d’interroger les enjeux du processus complet depuis l’idéation jusqu’à la création et leurs incidences sur les écosystèmes. »</p>
+<section id="contexte-et-enjeux" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="contexte-et-enjeux">Contexte et enjeux</h2>
+<section id="le-design-dun-jardin-du-xxie-siècle" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="le-design-dun-jardin-du-xxie-siècle">Le design d’un jardin du XXIe siècle…</h3>
+<p>Le château d’Espeyran se pare d’un parc paysager de plus de 13 hectares aménagé à l’anglaise au milieu du XIXe siècle. Ce jardin d’agrément est un témoignage de la vie et des réalités d’une riche famille bourgeoise dans son siècle. Il est aujourd’hui un témoignage historique, un conservatoire naturel, réserve ornithologique qui s’inscrit dans le grand paysage de la Camargue gardoise. Il accueille des visites scolaires et extra-scolaires en particulier de Saint-Gilles, ainsi que des groupes sur demande. En écho à ce patrimoine, l’intention du directeur est de concevoir un jardin du XXIe siècle qui intègre les problématiques actuelles, d’une part la contrainte de conservation de la réserve archéologique de 7 hectares du lieu-dit l’Argentière, uniquement explorée par sondages stratigraphiques (Barruol &amp; Py, 1978), et, d’autre part, les enjeux environnementaux de la protection de la biodiversité au XIXe siècle. Reliés par un chemin d’accès, ces deux jardins viendront dialoguer du point de vue de ces nouveaux enjeux. S’agissant de la création d’un commun via une commande publique, <span id="idx-12" class="idx" data-entree="Intelligence collective">l’intelligence collective</span> est logiquement mobilisée, sa mise en œuvre étant accompagnée par un cabinet de conseil spécialisé, retenu lors d’un précédent appel d’offre. Un binôme expérimenté a piloté ce projet sous la direction du directeur, accompagné d’un chercheur, auteur de T!O, la méthode <span id="idx-13" class="idx" data-entree="Intelligence collective">d’intelligence collective</span> utilisée.</p>
+</section>
+<section id="en-sollicitant-lintelligence-collective" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="en-sollicitant-lintelligence-collective">… en sollicitant l’intelligence collective…</h3>
+<p>D’après la définition des Nations Unies, « dans sa forme la plus simple, <span id="idx-14" class="idx" data-entree="Intelligence collective">l’intelligence collective</span> peut être comprise comme la capacité accrue qui se crée lorsque des personnes travaillent ensemble, souvent à l’aide de la technologie, pour mobiliser un éventail plus large d’informations, d’idées et de perspectives. <span id="idx-15" class="idx" data-entree="Intelligence collective">L’intelligence collective</span> émerge lorsque ces contributions sont combinées pour devenir plus que la somme de leurs parties. »<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Par conséquent, « <span id="idx-16" class="idx" data-entree="Intelligence collective">l’intelligence collective</span> existe depuis au moins aussi longtemps que l’humanité, car les familles, les armées, les pays et les entreprises ont tous, au moins parfois, agi collectivement d’une manière qui semble intelligente. » (Malone &amp; Bernstein, 2015). Cependant, depuis la fin du XXe siècle, un nouveau type <span id="idx-17" class="idx" data-entree="Intelligence collective">d’intelligence collective</span> a vu le jour avec des groupes interconnectés de personnes et d’ordinateurs qui accomplissent collectivement des tâches intelligentes. (Lévy, 1990). Ainsi, différentes formes <span id="idx-18" class="idx" data-entree="Intelligence collective">d’intelligence collective</span> sont à considérer, de par la variété des intelligences utilisées, la diversité des problèmes et champs d’application, la taille des groupes, ou les finalités recherchées. Avec une intention de diffusion de la méthode utilisée, nous suivons en cela celle du <em>laboratoire de design d’intelligence collective</em> (CIDL) : « nous ne nous concentrons pas uniquement sur la recherche de solutions aux problèmes, mais aussi sur la conception de nouveaux systèmes intelligents collectifs [...] capables de continuer à résoudre des problèmes similaires. »<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Précisons que l’objectif du CIDL est de « fournir des outils précis pouvant être utilisés pour réfléchir à de nouvelles façons de combiner les ressources humaines et informatiques afin d’accomplir des tâches importantes plus rapidement, à moindre coût ou avec une meilleure qualité. »<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Si nous partageons partiellement cet objectif, nous montrerons en partie 4 pourquoi nous y ajoutons d’autres intentions. Rappelons également que le collectif peut conduire à des <em>décisions absurdes</em> (Morel, 2002) et que ce risque est amplifié par un usage inapproprié de la technologie. Les formes <span id="idx-19" class="idx" data-entree="Intelligence collective">d’intelligence collective</span> dans lesquelles la technologie joue un rôle central présentent en effet un risque de manipulations à grande échelle, les <span id="idx-20" class="idx" data-entree="Intelligence artificielle">intelligences artificielles</span> étant aujourd’hui massivement déployées dans une intention de contrôle et de défense des intérêts d’une minorité (Da Empoli, 2019). Pilotées « hors-sol », elles ne tiennent pas réellement compte des limites à la croissance (Meadows et al., 2017).</p>
+</section>
+<section id="au-service-du-vivant" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="au-service-du-vivant">… au service du vivant</h3>
+<p>En mettant la biodiversité au cœur du projet, ORE oblige, deux enjeux émergent : établir un lien au terrain et intégrer une diversité de profils. Dans ce contexte, <span id="idx-21" class="idx" data-entree="Intelligence collective">l’intelligence collective</span> est considérée comme « la fertilisation croisée de multiples intelligences d’un groupe, où chacun manifeste la volonté de contribuer et de coopérer équitablement au service du <span id="idx-22" class="idx" data-entree="Vivant">vivant</span> » (Marsan et al., 2014). Pour faciliter <span id="idx-23" class="idx" data-entree="Intelligence collective">l’intelligence collective,</span> il existe une large palette d’outils – forum ouvert, world café, design thinking, co-développement, théâtre forum, débats mouvants… – qui se distinguent en fonction des échelles participatives (consultation, codécision) et géographiques (local, national), de la visée (politique, organisation des échanges), du public, de la durée et du coût, comme ceux présentés dans le guide de la <em>démocratie participative</em> (FNH, 2015). Notre cas se distingue cependant de celui de la démocratie participative par l’appel à un nombre réduit de participants, l’intervention de spécialistes de différentes disciplines et de représentants des citoyens. Deux leviers principaux ont été actionnés pour mener à bien cette consultation, l’<em>animation de groupe</em> pour maximiser l’implication des acteurs et l’<em>architecture de l’information</em> pour assurer une collecte d’unités d’information issues de différentes disciplines mais surtout leur mise en relation. Tous les objectifs de ce projet n’étaient pas entièrement définis à l’avance, mais les idées devaient être générées collectivement, suivant en cela le paradigme du <em>design communautique</em> (Harvey, 2006). Nous nous en distinguons cependant car la communauté ne s’est pas constituée en ligne mais ses membres ont été invités à participer par le directeur (cf.&nbsp;infra). Mais avant d’aborder la démarche suivie, présentons la méthode utilisée.</p>
+</section>
+</section>
+<section id="to-transformation-information-organisation" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="to-transformation-information-organisation">T!O, Transformation information Organisation</h2>
+<p>T!O est issue d’une recherche sur l’<em>organisation de l’information</em> pour accompagner la <em>transformation des organisations </em>(Lacombe, 2021), qui a pris la forme d’une langue minimaliste pour gérer la <span id="idx-24" class="idx" data-entree="Complexité">complexité</span> (Lacombe, 2023). Utilisée comme nouvelle méthode <span id="idx-25" class="idx" data-entree="Intelligence collective">d’intelligence collective,</span> elle s’inscrit dans le paradigme de la <em>robustesse </em>(Hamant, 2022), étant au service d’une <em>santé commune</em> – naturelle, sociale, humaine, en interdépendance (Collard Dutilleul <em>et al.</em>, 2023) – pour un bien vivre, <em>Buen Vivir</em> (Acosta, 2014). L’encadré 1 en donne une présentation succincte.</p>
+<p><strong>Encadré 1.</strong> <em>Présentation succincte de T!O</em></p>
+<p>T!O s’appuie sur la logique de l’énergie (Lupasco, 1951) qui considère un antagonisme entre actualisation et potentialisation, ainsi que leur intégration dans un équilibre dynamique instable (tiers inclus). T!O traduit cette logique en termes d’<em>attracteurs de forme</em>, modélisés par des opérateurs mathématiques, 3 attracteurs associés au processus de transformation et, symétriquement, 3 attracteurs associés à celui d’organisation. L’information est définie au croisement de ces deux processus, en s’appuyant sur le concept de <em>graine d’information</em>, unité élémentaire de sens, dont seulement 10 espèces (3x3+1) sont nécessaires et suffisantes pour construire toute représentation. La mise en œuvre des graines est résumée sur la figure 1 : T!O permet d’exprimer (informer !), construire ou co-construire (Organiser), puis partager et aligner des représentations, prenant en compte d’éventuelles divergences. Cette mise en commun enrichit en retour notre point de vue personnel (Transformer).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/100000010000043800000224EF5CE468.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Figure 1. Principe de mise en œuvre de T!O</figcaption>
+</figure>
+</div>
+<p>Les graines sont reliées par 6 types d’<em>interactions organiques</em>, dérivées des <em>interactions biotiques</em>, décrivant des relations entre des individus ou espèces dans un écosystème ou entre des individus d’une même population (relations inter et intra spécifiques). La relation de <em>corrélation </em>(neutralisme) est utilisée par défaut, la relation d’<em>opposition</em> est introduite en cas de divergence de points de vue.</p>
+<p>Si T!O dispose d’un système d’écriture à base de 60 logogrammes, 34 <em>percepts </em>et 26 <em>concepts</em><a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>, l’usage d’une partie des <em>percepts</em>, les <em>graines d’information</em>, est suffisant au démarrage, pour co-construire des représentations concrètes et opérationnelles. Utilisées pour organiser des connaissances, par exemple pour de la veille collaborative, de la gestion de projet, ou la <span id="idx-26" class="idx" data-entree="Co-conception">co-construction</span> de référentiels de bonnes pratiques, les graines ont trouvé des premières applications en tourisme (Lacombe, 2016), puis en pédagogie de l’orientation (Pélissier <em>et al.</em>, 2023; De Ceglie <em>et al.</em>, 2024) ainsi qu’en archéologie (Lacombe <em>et al.</em>, 2024).</p>
+<p>Rappelons en quelques points clés.</p>
+<ul>
+<li>T!O se distingue par la <em>concision </em>extrême de son vocabulaire puisque seuls dix termes appelés <em>graines d’information</em>, codées de 0 à 9, sont nécessaires pour décrire toute situation. Leur logique est illustrée dans la figure 2</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/100000010000041600000348BC506AC6.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Figure 2. Logique des 10 espèces de graines</figcaption>
+</figure>
+</div>
+<ul>
+<li>Pour contextualiser cette abstraction, une étape préliminaire à son utilisation est la <em>traduction </em>des 10 codes dans le contexte d’usage. Le contexte général de l’archéo-jardin étant celui de la gestion de projet nous avons par exemple utilisé les termes et synonymes du tableau 1.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 28%">
+<col style="width: 64%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>Espèce</td>
+<td>Termes &amp; Synonymes</td>
+<td>Exemples</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>individu, être vivant…</td>
+<td>chacun des intervenants</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>moment vécu</td>
+<td>chaque réunion de l’équipe interne, chaque atelier</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>ressource, ingrédient</td>
+<td>le site de la réserve archéologique, le cahier des charges</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>service, recette, méthode</td>
+<td>le futur service de gestion de l’archéo-jardin, T!O</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>projet</td>
+<td>le projet d’archéo-jardin</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>équipe, groupe, communauté</td>
+<td>l’équipe d’animation du projet, un groupe d’oiseaux migrateurs</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>rôle, capacité, aptitude</td>
+<td>directeur actuel du CNMN-Château d’Espeyran</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>déclencheur, décision</td>
+<td>signature de l’ORE</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>objectif, intention, but</td>
+<td>accueillir les vivants</td>
+</tr>
+<tr class="odd">
+<td>0</td>
+<td>concept, thème</td>
+<td>la biodiversité, le design, l’intelligence collective</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li></li>
+</ul>
+<p><strong>Tableau 1.</strong> <em>Traduction des codes des 10 espèces de graines et exemples</em></p>
+<ul>
+<li>S’il n’existe pas de graine de lieu ni de temps, chacune des graines peut être contextualisée spatio-temporellement, ce qui peut amener à créer par exemple plusieurs graines semblables avec des périmètres et temporalités différentes (Exemple : rôle animateur).</li>
+<li>Les graines servent à construire des <em>graphes</em>, produisant un <em>langage non linéaire</em> puisqu’il n’existe pas d’ordre imposé dans la lecture d’un graphe.</li>
+<li>Ainsi, les graines offrent une <em>diversité de points d’entrées</em> dans la représentation. Une lecture par espèce de graines est également facilitée par la coloration. Les parcours des graphes sont multiples, fonction des intérêts des participants.</li>
+<li>L’enjeu est de produire des schémas de synthèse, qui ne contiennent que les informations utiles et servent de support à un <em>processus d’actualisation</em> itératif.</li>
+</ul>
+<p>Plusieurs points de vigilance sont à prendre en compte.</p>
+<ul>
+<li>Une graine représente une <em>unité sémantique</em> : un ET dans la formulation invite à un découpage en plusieurs graines</li>
+<li>Une <em>différence d’interprétation</em> de l’espèce ne constitue pas une erreur mais un point de vue différent qui peut converger en précisant le vocabulaire ou donner lieu à une divergence de représentations qui s’éclairent en développant un graphe à partir de cette opposition. La représentation accepte et respecte les différences, même si un choix doit être fait au final. L’exemple souvent donné est celui de l’arbre, codé 3 s’il est uniquement considéré comme une ressource (bois utilisé en combustion ou en construction) mais codé 1 s’il est perçu comme l’agent d’un service écosystémique.</li>
+</ul>
+<p>Le processus se découpe en différentes phases :</p>
+<ul>
+<li>Collecte de graines individuelle (pendant les séances, voire après à partir d’enregistrements)</li>
+<li>Groupement en ensembles logiques, avec fusion des éventuels doublons</li>
+<li>Construction du graphe, schéma organisé qui crée du sens, faisant émerger des primitives comme la séquence, l’arborescence, le cycle (Estivals, 2003).</li>
+<li>Présentation du résultat pour validation.</li>
+<li>Actualisation du schéma.</li>
+</ul>
+<p>Enfin, signalons quelques bonnes pratiques.</p>
+<ul>
+<li>Une gestion fine des <em>rôles</em> (graine 7) est primordiale pour le bon fonctionnement de l’organisation. Le parallèle avec le fonctionnement des équipes sportives est pertinent : les rôles sont divers, définis (objectif à atteindre, moyens, périmètre, temporalité, protocoles d’interactions), connus, confiés à des personnes aptes à les tenir (c’est-à-dire formées), les rôles critiques ont des remplaçants.</li>
+<li>Les <em>objectifs</em> (graines 9) apportent du sens au projet. Le sens étant personnel et construit, il doit faire l’objet d’une attention particulière et être régulièrement rappelé afin de capter d’éventuels changements.</li>
+<li>Il est recommandé de garder l’<em>historique</em> de construction des schémas pour tracer la progression de la transformation, même si seule la synthèse est présentée aux participants de la session suivante.</li>
+<li>La vérification de l’homogénéité de la répartition des espèces présentes sur le schéma permet de s’assurer de ne pas oublier des points essentiels. C’est une dimension heuristique de T!O.</li>
+</ul>
+</section>
+<section id="mise-en-œuvre-et-résultats" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="mise-en-œuvre-et-résultats">Mise en œuvre et résultats</h2>
+<p>Le projet s’est déroulé en trois phases : préparation, production, synthèse.</p>
+<section id="préparation" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="préparation">Préparation</h3>
+<p>La préparation s’est faite suite à une présentation de T!O au directeur puis au prestataire, principalement réalisée sous la forme d’un cas d’application. Après présentation de la logique (cf.&nbsp;figure 1), elle a consisté à co-décrire le projet avec des graines d’information. Cette première prise de contact a mis en évidence l’importance des rôles dans l’organisation des <span id="idx-27" class="idx" data-entree="Atelier">ateliers.</span> La caractérisation de ces graines a facilité l’identification des participants, renforcé leur légitimité et légitimé la rotation : en fonction de leur disponibilité, certains ont suivi les 4 <span id="idx-28" class="idx" data-entree="Atelier">ateliers,</span> d’autres ne sont intervenus que partiellement.</p>
+<p>Les consultantes animatrices se sont appropriées la première ébauche produite lors de la formation, la synthétisant pour produire la figure 3. Ce schéma de présentation du projet sous forme de <em>graines d’information</em> a servi de support introductif à chacun des <span id="idx-29" class="idx" data-entree="Atelier">ateliers</span> de production.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/100000010000080000000374FEF1F9D5.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Figure 3. Présentation du projet à son démarrage</figcaption>
+</figure>
+</div>
+</section>
+<section id="production" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="production">Production</h3>
+<p>La production s’est déroulée sous la forme de 4 <span id="idx-30" class="idx" data-entree="Atelier">ateliers</span> mensuels d’une demi-journée, en présentiel. La figure 4 illustre la synthèse issue du premier <span id="idx-31" class="idx" data-entree="Atelier">atelier,</span> porteur d’un triple objectif : se connaître, partager la méthode, initier des premiers échanges sur <span id="idx-32" class="idx" data-entree="Archéo-jardin">l’archéo-jardin.</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/1000000100000322000004740C319CA9.png" class="img-fluid figure-img" style="width:8.467cm"></p>
+<figcaption>Figure 4. Synthèse du premier atelier</figcaption>
+</figure>
+</div>
+<p>Après chaque <span id="idx-33" class="idx" data-entree="Atelier">atelier,</span> deux à trois séances intermédiaires en ligne avec l’équipe de pilotage avaient pour objectif de produire la synthèse de <span id="idx-34" class="idx" data-entree="Atelier">l’atelier</span> passé, de préciser l’objectif du suivant, et de préparer son organisation pratique. Un élément important dans la réussite du projet a sans doute été le déroulement sur site. Si pour le premier <span id="idx-35" class="idx" data-entree="Atelier">atelier,</span> la visite de la réserve n’a constitué qu’une séquence de la matinée, les trois suivants se sont principalement déroulés sur site, l’occasion de s’imprégner de l’ambiance (activités humaines voisines, passage d’oiseaux migrateurs), des variations météorologiques (forte présence du vent, ensoleillement) et de l’évolution du couvert <span id="idx-36" class="idx" data-entree="Végétal">végétal.</span></p>
+<p>Autre point important, deux temps conviviaux d’échanges informels encadraient chaque <span id="idx-37" class="idx" data-entree="Atelier">atelier,</span> un petit-déjeuner d’accueil et un buffet léger le midi, tous deux debout. De même les déplacement du site à la réserve, distante d’environ 500 m, se sont fait en marchant, donnant l’occasion de poursuivre les échanges.</p>
+<p>Le principal outil informatique utilisé fut un tableau blanc (Miro), en parallèle au logiciel de visioconférence. Quelques feuilles imprimées, des carnets et crayons étaient proposés aux participants pour noter ou dessiner leurs idées. Une captation audio des synthèses complétait les prises de notes de l’équipe de pilotage. Notons également qu’un axe low-tech dans la gestion du site a émergé du premier <span id="idx-38" class="idx" data-entree="Atelier">atelier.</span></p>
+<p>Le second <span id="idx-39" class="idx" data-entree="Atelier">atelier</span> combinait l’usage de supports cartographiques représentant le terrain et la vue archéologique du site, avec des calques pour déployer des propositions mixant dessins et graines d’information. Ses objectifs étaient d’aborder les activités possibles sur le site, en s’appuyant sur les lignes directrices identifiées lors du premier. Les propositions collectées ont surtout permis de relever la nature cyclique du projet, comme l’illustre la figure 5.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/10000001000008000000034616F1ACEF.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Figure 5. Synthèse du second atelier</figcaption>
+</figure>
+</div>
+<p>Le troisième <span id="idx-40" class="idx" data-entree="Atelier">atelier</span> s’est focalisé sur la spatialisation des activités, proposant plusieurs alternatives complémentaires. Ces propositions étaient compatibles avec la nature expérimentale du projet et son phasage, tel qu’identifié précédemment. La figure 6 présente la synthèse de <span id="idx-41" class="idx" data-entree="Atelier">l’atelier.</span> On notera l’adjonction d’une carte et d’un schéma réalisées par deux participants.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/1000000100000590000003308D268576.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Figure 6. Synthèse du troisième atelier</figcaption>
+</figure>
+</div>
+<p>Le quatrième <span id="idx-42" class="idx" data-entree="Atelier">atelier</span> avait pour objectif d’approfondir les propositions les plus pertinentes précédemment proposées. Il s’est tenu sur un espace aménagé sur un point d’intérêt présumé, à l’orée de la ripisylve, accessible par un chemin spécialement prototypé pour <span id="idx-43" class="idx" data-entree="Atelier">l’atelier</span> 4, qui serpentait dans le champ. Un nom potentiel a été proposé par le collectif d’artistes, inspiré par un échange avec l’archéologue présent : « Saltus, le jardin du temps profond ». <em>Saltus </em>est l’un des trois grands modes d’occupation de l’espace hérités de la culture romaine. Désignant les landes, parcours et espaces du pastoralisme, il correspond à l’état actuel du terrain, succédant à l’<em>ager</em>, le champ cultivé, et précédent <em>silva</em>, la forêt<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>. Ce nom fait par ailleurs écho à « Hortus, jardin d’inspiration romaine » du musée Arles Antique, dans la ville voisine.</p>
+<p>Parmi les points marquant de l’animation nous avons relevé ces qualités des animatrices :</p>
+<ul>
+<li>une agilité, illustrée par la capacité de réorganiser un atelier à son démarrage, en fonction de la disponibilité réduite de participants clés</li>
+<li>une distance adéquate entre cadrage (maîtrise du temps) et espace de liberté propice à la créativité des participants</li>
+<li>l’écoute, la bienveillance, sources d’une ambiance sereine et constructive</li>
+</ul>
+</section>
+<section id="synthèse" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="synthèse">Synthèse</h3>
+<p>La synthèse consiste en la rédaction du Cahier des charges, en cours de finalisation. Celui-ci sera présenté pour validation à l’ensemble des participants, puis servira de guide à la phase deux du projet. Celle-ci est déjà enclenchée suite aux bons retours des premiers <span id="idx-44" class="idx" data-entree="Atelier">ateliers.</span> En effet, les traces laissées par les graines ont permis d’accélérer le processus de financement avec l’obtention de nouveaux crédits <em>recherche-action</em> pour travailler en 2026 sur, d’une part, de nouveaux outils de l’<em>Enseignement Artistique, Culturel et Écologique</em> (EACE) et, d’autre part, de commencer une phase opérationnelle pour débuter l’implémentation d’une haie forestière, premier élément de <span id="idx-45" class="idx" data-entree="Archéo-jardin">l’archéo-jardin.</span> Après définition du profil de <span id="idx-46" class="idx" data-entree="Archéo-jardin">l’archéo-jardin,</span> vient la définition des usages, via l’EACE et toujours avec T!O, qui se présente donc comme un nouveau paradigme de conception.</p>
+</section>
+</section>
+<section id="vers-un-nouveau-paradigme-de-conception" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="vers-un-nouveau-paradigme-de-conception">Vers un nouveau paradigme de conception</h2>
+<p>Si les racines de T!O sont à chercher du côté du pragmatisme de Dewey et du constructivisme de Piaget et Vygotsky, ce langage s’inscrit pleinement dans les nouveaux courants de la systémique, qui intègre des notions comme l’ago-antagonisme de Bernard-Weil et d’autopoïèse de Varela. Mixant sensibilité et intelligibilité, le projet a fait sens. Il a permis la satisfaction des participants et a conduit à une production structurée et modulaire, qui garde ouverte des options, s’inscrivant ainsi dans le paradigme de la <em>robustesse</em>. Afin de renforcer ce positionnement et sécuriser de futurs déploiements, nous appliquons un <em>test de robustesse</em>. Pour cela nous proposons une analyse plus poussée des conditions initiales ainsi qu’une confrontation aux travaux d’experts en <span id="idx-47" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> collective.</p>
+<section id="conditions-initiales" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="conditions-initiales">Conditions initiales</h3>
+<p>La réussite<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> de ce projet est évidemment multifactorielle. L’équipe projet considère que T!O a apporté, en plus d’une dimension ludique et heuristique, un guidage structurant, en particulier avec les notions centrales de <em>rôles </em>et d’<em>objectifs</em>. Précisons ce point précédemment évoqué. La distinction franche entre le rôle et la personne qui l’incarne offre plusieurs avantages. Les personnes invitées le sont d’après leur rôle, et acquièrent ainsi une légitimité dans leur domaine. Cela permet de pallier une faible disponibilité des participants. Ce renouvellement offre aussi une variété de points de vue pour un même rôle. L’équipe de pilotage peut s’appuyer sur les rôles, recadrer les rôles au lieu des personnes, en identifiant trois formes d’incarnation, trois des interactions organiques de T!O : la <em>corrélation</em> (--), relation neutre recherchée, l’<em>unisson</em> (&lt;&gt;) également bénéfique si elle ne conduit pas à un surinvestissement qui peut conduire à un détachement douloureux lorsque la mission s’achève, l’<em>opposition</em> (&gt;&lt;) qui peut être lié à un manque de formation ou à une surcharge.</p>
+</section>
+<section id="design-de-lintelligence-collective" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="design-de-lintelligence-collective">Design de l’intelligence collective</h3>
+<p>Sur ce second point, nous faisons référence aux travaux du <em>Laboratoire de Design de l’Intelligence Collective</em> (CIDL) de l’<em>Institut de technologie du Massachusetts</em> (MIT), institut de recherche américain et université<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>. Spécialisé dans les domaines de la science et de la technologie, il intègre la dimension humaine tant au niveau social que psychologique. La figure 7 représente ainsi les 5 processus cognitifs à l’œuvre dans un comportement dit intelligent, qu’ils soient individuels ou collectifs. (Malone, 2018:82)</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/07-lacombe/Pictures/10000001000004B30000021FDA3D5687.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Figure 7. Processus cognitifs supports de l’intelligence (traduction de l’auteur)</figcaption>
+</figure>
+</div>
+<p>Notons que ce schéma est en mesure de représenter plusieurs formes d’intelligence selon les prédominances de l’un ou l’autre de ces processus. Pour modéliser le <span id="idx-48" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> collective, le CIDL s’appuie sur un enchaînement de « dynamiques de conception » (<em>design moves</em>) dont l’ordre dépend du problème à résoudre. Il en distingue trois basiques que nous traduisons par le focus (<em>zoom-in</em>), la perspective (<em>zoom-out</em>), et l’analogie. Signalons qu’ils correspondent aux effets des trois <em>attracteurs de transformation</em> de T!O, respectivement le <em>réducteur </em>(-), le <em>multiplicateur </em>(×) et l’<em>intégrateur</em> (∫). Ce dernier établit un équilibre dynamique instable (comme une analogie), en intégrant les deux précédents, sources de dynamiques centripètes, homogénéisantes, et centrifuges, hétérogénéisantes. Le CIDL considère également trois « dynamiques de conception » de niveau <em>supermind</em>. Ce terme, difficilement traduisible en français, qualifie un groupe d’individus agissant ensemble d’une manière qui semble intelligente. Le design de ces collectifs s’appuie sur trois stratégies complémentaires : “groupifier” (<em>groupify</em>), “cognifier” (<em>cognify</em>), “technifier” (<em>technify</em>) (MIT CCI, 2021). “Groupifier” répond à la question « Quels types de groupes pourraient atteindre l’objectif ? ». Cela consiste à faire appel à un groupe dont le mode de décision prendra différentes formes selon sa structure : hiérarchie, démocratie, marché, communauté, écosystème. Par exemple, les décisions de la communauté sont prises par une sorte de consensus informel fondé sur des normes et des réputations communes. Notons que l’évolution des groupes a permis d’élargir et d’ajuster les contributions, même si le mode de gouvernance était invariant. “Cognifier” répond à la question « Quels processus cognitifs sont nécessaires pour atteindre l’objectif ? ». Cela consiste à se concentrer sur l’un des 5 processus cognitifs, supports de l’intelligence (cf.&nbsp;supra). Notons que le déroulement des <span id="idx-49" class="idx" data-entree="Atelier">ateliers</span> <em>in situ</em> a permis de solliciter différents sens, et que l’historique des schémas, conservant la trace des apports successifs, facilite <span id="idx-50" class="idx" data-entree="Apprentissage">l’apprentissage.</span> “Technifier” répond à la question « Comment les technologies pourraient-elles aider à atteindre l’objectif ? ». Cela consiste par exemple à utiliser des capteurs de sensibilité plus fine que celle de l’humain, des mémoires de plus grande capacité et fidélité que la mémoire humaine, et des capacités de calculs supérieures, servant à analyser les nombreuses données (<em>big data</em>) des interconnexions numériques (<em>Réseaux Sociaux</em> pour les liens entre individus et <em>Objets Connectés</em> pour les liens à l’environnement). Cette sixième dynamique a volontairement très peu été sollicitée dans le projet, qui donnait la priorité à l’humain. Rappelons que les effets des approches techniques sur la gestion de groupes sont bien documentés aujourd’hui. Le champ d’application économique a ainsi donné lieu à l’économie de l’attention, qui évolue vers une économie de l’intention (Chaudhary et Penn, 2024). Dans les années 2010, ce champ s’est étendu au politique, déployé par les ingénieurs du chaos (Da Empoli, 2019). Pour atteindre les objectifs associés, maximiser les gains ou se faire élire, les méthodes employées s’appuient sur les <span id="idx-51" class="idx" data-entree="Biais">biais</span> cognitifs, afin d’obtenir un engagement dans le sens souhaité. Or l’engagement se produit autant sur un accord qu’un désaccord. Or comme ce dernier accélère la diffusion, il est favorisé par les <span id="idx-52" class="idx" data-entree="Algorithme">algorithmes,</span> rendant ce techno système toxique. De plus, la direction induite sera profitable à un individu ou à un groupe, de taille variable. C’est là que le contradictoire entre en jeu, générant des interactions organiques, relations que T!O modélise : l’<em>appropriation</em> (&lt;&lt;) par les uns conduit à la <em>privation </em>(&lt;&lt;) pour les autres, elle appelle un comportement de <em>domination </em>(-&lt;) des premiers, intrinsèquement liée à la <em>soumission</em> (&gt;-) des derniers. De tout cela, nous retenons deux effets. Celui de l’intelligence en général, qui peut être autant constructif que destructif. Celui de <span id="idx-53" class="idx" data-entree="Intelligence collective">l’intelligence collective</span> en particulier qui émerge par alignement des intentions d’un accord, tout autant implicite qu’explicite, favorisant le collectif à la source de ces interactions, au détriment des autres.</p>
+<p>C’est pourquoi il est semble pertinent d’adopter le point de vue des neurosciences : « En neuroscience, on parle d’ailleurs plutôt d’aptitudes que d’intelligence. » (Karaki, 2025). Et celles-ci sont multiples (Bridle, 2023). Le <span id="idx-54" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> consiste alors à <em>architecturer des aptitudes</em>, qui se traduit par <em>organiser des graines d’information</em> dans la langue T!O.</p>
+</section>
+<section id="architecturer-des-aptitudes" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="architecturer-des-aptitudes">Architecturer des aptitudes</h3>
+<p>C’est là que nous retrouvons les 3 composantes principales du processus : la sélection des <em>graines d’information</em> pertinentes pour construire les représentations des participants, l’identification des <em>interactions organiques</em> associées permettant de caractériser d’éventuels conflits (usage très limité sur ce projet), puis tester la robustesse des représentations sous l’influence des <em>attracteurs de forme</em>. Le <em>test de robustesse</em> a pour objectif de s’adapter à un monde fluctuant, ces attracteurs sont générateurs des dynamiques organisationnelles (recherche de stabilité) et transformationnelles (déstabilisation). Notons la neutralité axiologique du dispositif, qui peut être utilisé avec différentes intentions. Si nous avons poursuivi celle de bienveillance, nous manquons de recul pour mesurer la pertinence de nos actions, et les effets systémiques, surtout ceux à long terme. T!O codifie ce rapport par deux <em>interactions organiques</em> antagonistes, l’<em>effection</em> (-&gt;) et l’<em>affection</em> (&lt;-). La première correspond à la relation causale. La seconde est propre au fonctionnement interne du <span id="idx-55" class="idx" data-entree="Vivant">vivant,</span> et généralement occultée par les intermédiations techniques. Refaire le bilan de l’intelligence (Valéry, 2011) à l’heure de la prédominance des <span id="idx-56" class="idx" data-entree="Algorithme">algorithmes</span> nous donnerait une vision contrastée du rôle des codes (Lacombe, 2024) et des bienfaits de la technologie. Une piste d’amélioration consiste à alors à travailler explicitement la composante affective. Les acquis des mouvements féministes non violents (Starhawk, 2015) et de l’écologie profonde (Macy, 2021) sont de potentielles sources d’inspiration.</p>
+</section>
+</section>
+<section id="conclusion" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>L’expérimentation conduite au château d’Espeyran dans le cadre de son <em>Obligation Réelle Environnementale</em> a posé la question de l’opérationnalité d’un nouveau langage organisationnel qui s’inscrit dans le paradigme de la robustesse. Cet article expose la méthode T!O, rend compte d’un cas d’application, à la croisée de l’archéologie, de la biodiversité et de la gestion d’un site patrimonial, et questionne le <span id="idx-57" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> collective au regard de cette nouvelle méthode.</p>
+<p>La première étape de ce projet exploratoire s’achève dans les délais, avec l’obtention d’un cahier des charges porté par un collectif enthousiaste. Le Ministère de la Culture a renouvelé son soutien en finançant une première phase opérationnelle. Ce projet a également vocation à essaimer dans le réseau des sites archéologiques de la région, voire d’autres sites culturels. La licence creative commons CC-BY-SA 4.0 de T!O et la production d’un livrable au statut de commun devraient faciliter cette diffusion.</p>
+<p>Malgré l’apparent succès de cette expérimentation, dont nous avons noté des causes multifactorielles, il pourrait être tentant d’associer à ce projet une réflexion sur l’apport conjoint des humains et des ordinateurs pour améliorer le <span id="idx-58" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> collective (Malone, 2018). La reformulation des intelligences en aptitudes conduit cependant à être prudent sur les transferts opérés entre celles de l’humain et celles de la machine. Une aptitude ne s’acquiert et se développe que si elle est sollicitée. Cette approche pose également la question du coût environnemental et financier, et de la compatibilité avec le contexte de l’ORE. Les gains de temps sont liés à la perte d’autonomie, il s’agit d’équilibrer performance et robustesse. L’IA nous donne accès à une mémoire, mais la fiabilité de celle-ci dépend de la qualité de ses sources, et la construction de sens à partir de cette mémoire restent à la charge de l’humain.</p>
+</section>
+<section id="bibliographie" class="level2 unnumbered bibliographie">
+<h2 class="unnumbered bibliographie anchored" data-anchor-id="bibliographie">Bibliographie</h2>
+<p>Acosta, A. (2014). <em>Le Buen Vivir</em>. Utopia. Aït-Touati F., Arènes A., Grégoire A. (2019). <em>Terra Forma, Manuel de cartographies potentielles</em>. B42. Alexander C. (2002). <em>The Nature of Order, The Phenomenon of Life</em>. CFES. Barruol G., Py M. (1978). « Recherches récentes sur la ville antique d’Espeyran à Saint-Gilles-du-Gard ». <em>Revue archéologique de Narbonnaise</em>. Tome 11, p.&nbsp;19-100. <a href="https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023"><em>https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023</em></a> Bertrand G., Favard M., dir. (2014). <em>Poïetique du design, Vers des nouveaux paradigmes de la conception ?</em> L’Harmattan. Bridle J. (2023), <em>Toutes les intelligences du monde</em>. Seuil. Browayes C. (2019). <em>La matérialité à l’ère digitale. L’humain connecté à la matière</em>. PUG. Chaudhary Y., Penn J. (2024). « Beware the Intention Economy: Collection and Commodification of Intent via Large Language Models ». <em>HDSR, Harvard Data Science Review</em>. MIT Press. <a href="https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1"><em>https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1</em></a> CIDL, Collective Intelligence Design Lab (2021). <em>Supermind Design Primer</em>. MIT CCI, Center for Collective Intelligence. Collard Dutilleul F., Negrutiu, I., Hamant, O. (2023). <em>Manifeste pour une santé commune.</em> Utopia. Da Empoli G. (2019). <em>Les ingénieurs du chaos</em>. Gallimard. De Ceglie, A. , Pelissier, C., Moutouh J.-A. (2024). <em>Quand le numérique amène l’apprenant à se construire une orientation au quotidien : un modèle théorique, des cartes heuristiques et des graphes pour aider à s’orienter.</em> Ludovia 21, Ax-les-Thermes. Descola P. (2005). <em>Par-delà nature et culture</em>. Gallimard. Estivals R. (2003). <em>Théorie générale de la schématisation, tome 2. Sémiotique du schéma</em>. L’Harmattan. FNH, Fondation pour la Nature et l’Homme (2015). <em>Démocratie Participative : guide des outils pour agir</em>. <a href="https://www.fnh.org/guide-democratie-participative/"><em>https://www.fnh.org/guide-democratie-participative/</em></a> Frechin J.-L. (2024). <em>Le design des choses à l’heure du numérique et de l’intelligence artificielle</em>. Fyp. Guillaud H. (2025). « De la matérialisation des données ». Blog <em>Dans les Algorithmes</em>. <a href="https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/"><em>https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/</em></a> Guillaud H. (2025). « Design vs IA, la grande rivalité »<em>.</em> Blog <em>Dans les algorithmes</em>. <a href="https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/"><em>https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/</em></a> Hamant O. (2022). <em>La Troisième Voie du vivant</em>. Odile Jacob. Harvey P.L. (2006). « Design communautique et coopération organisationnelle », <em>Intelligence collective</em>. Presses des Mines. p.81-107. Karaki S. (2025) « Le social est incalculable », interview de H. Guillaud. Blog <em>Dans les algorithmes</em>. <a href="https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/"><em>https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/</em></a> Lacombe, E. (2016). Sous les algorithmes, des « Graines d’Information » : ouvrir le design numérique à un réseau d’acteurs du tourisme, <em>Sciences du Design</em>, n° 4, p.51-62. Lacombe, E. (2021). Transformation numérique des organisations en réseau : les potentiels d’une schématisation dynamique de l’information. <em>Thèse</em>. Université Bordeaux-Montaigne. Lacombe, E. (2023). « Vers un langage pour exprimer la complexité, Exemple d’usage, l’analyse des relations entre l’individu et le groupe », <em>Langage et pensée complexe</em>, <em>LHUMAINE</em>, n°2. Lacombe, E., Lukas, D., Durost, S. (2024). « The transformation of an archaeological community and its resulting representations in the context of the co-development of open Archaeological Information Systems ». <em>Peer Community In Archeology</em>, CAA 50, Amsterdam. Lacombe E. (2024). « Les sens du code. La formidable métamorphose numérique ». <em>Engagement(s) et citoyenneté(s) numériques</em>. Presses des Mines. p.131-150. Lévy P. (1990). <em>Les technologies de l’intelligence. L’avenir de la pensée à l’ère informatique</em>. Seuil. Lupasco, S. (1951). <em>Le principe d’antagonisme et la logique de l’énergie.</em> Hermann. Macy J. (2021). Ecopsychologie pratique et rituels pour la Terre. Revenir à la vie. Souffle d’Or. Malone T. , Bernstein M. (2015). <em>Handbook of Collective Intelligence</em>. MIT Press. Malone T. (2018). <em>Superminds</em>. <em>The Surprising Power of People and Computers Thinking Together.</em> MIT Press. Meadows D., Meadows D., Randers J. (2017). <em>Les limites à la croissance (dans un monde fini)</em>. Rue de l’échiquier. Marsan C., Simon M., Lavens J., Chapelle G., Saint Girons S., Gérard T. E. Julien E (2014). <em>L’intelligence collective. Co-créons en conscience le monde de demain</em>. Yves Michel. Morel C. (2002). <em>Les décisions absurdes</em>. Gallimard. Pélissier, C. , Lacombe, E. , Moutouh, J.-A. (2023). Comment accompagner l’individu dans une démarche réflexive pour un choix de parcours de formation ? Colloque individu et formation, une relation en complexité, INSPE Bourgogne, Dijon. Starhawk (2015). <em>Rêver l’obscur. Femmes, magie et politique</em>. Cambourakis. Valéry P. (2011). <em>Le bilan de l’intelligence</em>. Allia.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><a href="https://cci.mit.edu/research/cidesignlab/"><em>https://cci.mit.edu/research/cidesignlab/</em></a><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><em>ibid</em>.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><a href="https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence"><em>https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence</em></a><a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Si ce découpage évoque la théorie CK de l’équipe d’Armand Hatchuel, sa genèse et son usage s’en différencient.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><a href="https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva"><em>https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva</em></a><a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Critères : projet terminé dans les délais, les budgets et avec les résultats escomptés.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Considérée comme une des meilleures du monde : https://www.topuniversities.com/world-university-rankings/2024<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copié");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copié");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapitres/06-ellouze.html" class="pagination-link" aria-label="Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapitres/12-szoniecky.html" class="pagination-link" aria-label="Habiter les écosystèmes hybrides : design des intelligences collectives, artificielles et environnementales">
+        <span class="nav-page-text"><span class="chapter-title">Habiter les écosystèmes hybrides : design des intelligences collectives, artificielles et environnementales</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

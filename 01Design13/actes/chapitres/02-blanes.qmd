@@ -2,10 +2,15 @@
 
 ::: {.auteurs}
 Christian BLANES (1, 2, 3, 4) et Christelle LEMAIRE (1, 5)
+
 1 AMU - Aix Marseille Université
+
 2 LNB - Laboratoire de Neurobiologie
+
 3 LPC - Laboratoire de psychologie cognitive
+
 4 École Nationale Supérieure de Physique de Marseille (ENSPM)
+
 5 AMU IAE - Institut d'Administration des Entreprises (IAE) - Aix-en-Provence
 :::
 

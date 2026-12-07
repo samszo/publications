@@ -12,3 +12,7 @@
 - `outils/build_chapters.py` puis `outils/harmonise.py` : chaîne de conversion .odt → .qmd (relançable).
 
 Rendu : `quarto render` (PDF + DOCX dans `_book/`). Les diagrammes Mermaid demandent Chrome/Chromium.
+
+python3 outils/chapitres.py pour tous les chapitres dans les 3 formats (environ 5 minutes)
+python3 outils/chapitres.py 04 12 pour seulement certains chapitres (numéro ou nom de fichier)
+python3 outils/chapitres.py --to pdf ou --to docx,html pour choisir les formats

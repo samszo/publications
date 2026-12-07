@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA – Design de l'intelligence</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapitres/10-pequignot.html" rel="next">
+<link href="../chapitres/00-introduction.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
+  }
+}</script>
+<script type="application/json" class="js-hypothesis-config">
+{
+  "theme": "clean"
+}
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    document.body.classList.add('hypothesis-enabled');
+  });
+</script>
+
+
+<link rel="stylesheet" href="../style/01d.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/02-blanes.html">Penser l’intelligence : cognition, abduction, épistémologie</a></li><li class="breadcrumb-item"><a href="../chapitres/02-blanes.html"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Design de l’intelligence</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Recherche"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Préface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/00-introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Penser l’intelligence : cognition, abduction, épistémologie</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/02-blanes.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/10-pequignot.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">« Cueillir entre » : discrimination abductive, esthétique et intelligence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">IA générative : discours, apprentissages et métiers</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/01-ben-amor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Du génératif à l’agentique dans un contexte d’accélération : effets sur les métiers de la communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/08-mace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Les 3 C : Création, connexion, cognition ou comment rêver une hybridité éthique en didactique des langues</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/09-noy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">L’intelligence artificielle et la temporalité de la recherche doctorale : Entre processus de réflexion et immédiateté algorithmique</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/11-perea.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Co-concevoir avec les acteurs : éthique, organisations, soin</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/03-bonu.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/04-choquet.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/05-duque-buitrago.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/06-ellouze.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Intelligences collectives et écosystèmes hybrides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/07-lacombe.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/12-szoniecky.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Habiter les écosystèmes hybrides : design des intelligences collectives, artificielles et environnementales</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Sur cette page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#un-cadre-cognitif-pour-penser-lintelligence-à-lespacentre" id="toc-un-cadre-cognitif-pour-penser-lintelligence-à-lespacentre" class="nav-link" data-scroll-target="#un-cadre-cognitif-pour-penser-lintelligence-à-lespacentre">Un cadre cognitif pour penser l’intelligence à&nbsp;l’espacentre</a></li>
+  <li><a href="#quand-la-cognition-située-sincarne-trajectoires-flux-et-frictions" id="toc-quand-la-cognition-située-sincarne-trajectoires-flux-et-frictions" class="nav-link" data-scroll-target="#quand-la-cognition-située-sincarne-trajectoires-flux-et-frictions">Quand la cognition située s’incarne&nbsp;: trajectoires, flux et frictions</a></li>
+  <li><a href="#le-labyrinthe-cognitif-vers-un-design-éthique-de-lintelligence" id="toc-le-labyrinthe-cognitif-vers-un-design-éthique-de-lintelligence" class="nav-link" data-scroll-target="#le-labyrinthe-cognitif-vers-un-design-éthique-de-lintelligence">Le labyrinthe cognitif : vers un design éthique de l’intelligence</a></li>
+  <li><a href="#conclusion-et-ouverture" id="toc-conclusion-et-ouverture" class="nav-link" data-scroll-target="#conclusion-et-ouverture">Conclusion et ouverture</a></li>
+  <li><a href="#épilogue-lécho-de-lintelligence-artificielle" id="toc-épilogue-lécho-de-lintelligence-artificielle" class="nav-link" data-scroll-target="#épilogue-lécho-de-lintelligence-artificielle">Épilogue&nbsp;: l’écho de l’Intelligence Artificielle</a></li>
+  <li><a href="#bibliographie" id="toc-bibliographie" class="nav-link" data-scroll-target="#bibliographie">Bibliographie</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/02-blanes.html">Penser l’intelligence : cognition, abduction, épistémologie</a></li><li class="breadcrumb-item"><a href="../chapitres/02-blanes.html"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="auteurs">
+<p>Christian BLANES (1, 2, 3, 4) et Christelle LEMAIRE (1, 5)</p>
+<div class="affiliation">
+<p>1 AMU - Aix Marseille Université</p>
+</div>
+<div class="affiliation">
+<p>2 LNB - Laboratoire de Neurobiologie</p>
+</div>
+<div class="affiliation">
+<p>3 LPC - Laboratoire de psychologie cognitive</p>
+</div>
+<div class="affiliation">
+<p>4 École Nationale Supérieure de Physique de Marseille (ENSPM)</p>
+</div>
+<div class="affiliation">
+<p>5 AMU IAE - Institut d’Administration des Entreprises (IAE) - Aix-en-Provence</p>
+</div>
+</div>
+<div class="resume">
+<p><strong>Résumé.</strong> <span id="idx-1" class="idx" data-entree="Intelligence artificielle">L’intelligence artificielle</span> (IA) est-elle condamnée à reproduire les impasses de nos schèmes cognitifs&nbsp;? Pour dépasser les limites des modèles conventionnels, devons-nous repenser le concept même d’intelligence, et passer d’une logique de contrôle et de représentation à une dynamique <span id="idx-2" class="idx" data-entree="Émergence">d’émergence,</span> de relation et de co-évolution&nbsp;?</p>
+<p>Cette question ouvre notre exploration d’une nouvelle approche du <span id="idx-3" class="idx" data-entree="Design de l'intelligence">design de l’intelligence,</span> qui rompt avec les paradigmes dominants et propose une réflexion épistémologique. Les modèles traditionnels de l’IA appréhendent l’intelligence comme un processus computationnel et symbolique, la réduisant souvent à une manipulation de représentations abstraites (Newell &amp; Simon, 1976&nbsp;; Russell &amp; Norvig, 2021). Ces approches ont permis des avancées notables, mais montrent des limites intrinsèques pour rendre compte de la <span id="idx-4" class="idx" data-entree="Complexité">complexité</span> des dynamiques cognitives humaines et collectives. Cette vision prescriptive de l’IA peut brider l’adaptabilité, <span id="idx-5" class="idx" data-entree="Émergence">l’émergence</span> de nouvelles formes d’intelligence, et les processus <span id="idx-6" class="idx" data-entree="Apprentissage">d’apprentissage</span> situés (Simon, 1996&nbsp;; Newell &amp; Rosenbloom, 1981). Ces modèles d’IA sont souvent perçus comme des «&nbsp;boîtes noires&nbsp;» aux processus internes opaques et difficiles à interpréter (Beaudouin &amp; Velkovska, 2023).</p>
+</div>
+<div class="motscles genere">
+<p><strong>Mots-clés.</strong> <span id="idx-7" class="idx" data-entree="Design de l'intelligence">design de l’intelligence,</span> <span id="idx-8" class="idx" data-entree="Espacentre">espacentre,</span> <span id="idx-9" class="idx" data-entree="Cognition!située">cognition située,</span> <span id="idx-10" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> cognitif, <span id="idx-11" class="idx" data-entree="Éthique!située">éthique située,</span> <span id="idx-12" class="idx" data-entree="Émergence">émergence</span></p>
+</div>
+<div class="abstract genere" lang="en">
+<p><strong>Abstract.</strong> Is artificial intelligence (AI) doomed to reproduce the dead ends of our cognitive schemas? To overcome the limits of conventional models, must we rethink the very concept of intelligence, and move from a logic of control and representation to a dynamic of emergence, relationship and co-evolution?</p>
+<p>This question opens our exploration of a new approach to the design of intelligence, one that breaks with dominant paradigms and offers an epistemological reflection. Traditional AI models understand intelligence as a computational and symbolic process, often reducing it to the manipulation of abstract representations (Newell &amp; Simon, 1976; Russell &amp; Norvig, 2021). These approaches have enabled notable advances, but show intrinsic limits in accounting for the complexity of human and collective cognitive dynamics. This prescriptive vision of AI can constrain adaptability, the emergence of new forms of intelligence and situated learning processes (Simon, 1996; Newell &amp; Rosenbloom, 1981). Such AI models are often perceived as “black boxes” whose internal processes are opaque and difficult to interpret (Beaudouin &amp; Velkovska, 2023).</p>
+</div>
+<div class="keywords genere" lang="en">
+<p><strong>Keywords.</strong> Design of intelligence, <span id="idx-13" class="idx" data-entree="Espacentre">espacentre,</span> situated cognition, cognitive labyrinth, situated ethics, emergence</p>
+</div>
+<section id="introduction" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Dans cet article exploratoire, le terme <em>design</em> renvoie à une pratique d’agencement – de relations, de systèmes, de milieux. Le <em>design de l’intelligence</em> désigne les modes par lesquels on structure les conditions <span id="idx-14" class="idx" data-entree="Émergence">d’émergence,</span> d’organisation et d’interaction des processus intelligents, qu’ils soient humains, artificiels ou hybrides. Et si nous pouvions concevoir un <span id="idx-15" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> qui s’émancipe des schèmes inhérents à notre propre cognition – de ses limites, de ses <span id="idx-16" class="idx" data-entree="Biais">biais,</span> de ses impensés&nbsp;? Cette interrogation prolonge l’image de la caverne de Platon, où nos représentations biaisées façonnent ce que nous tenons pour réel&nbsp;: le <span id="idx-17" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> peut alors être envisagé comme un effort de sortie de l’ombre, un déplacement critique de nos propres schèmes cognitifs. Une telle conception engage aussi des choix <span id="idx-18" class="idx" data-entree="Éthique">éthiques,</span> puisqu’elle interroge les valeurs et les finalités que nous inscrivons dans les formes d’intelligence que nous concevons.</p>
+<p>Dans cette perspective, penser le <span id="idx-19" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> implique un déplacement de cadre&nbsp;: dépasser les modèles abstraits et désincarnés au profit d’une approche située, relationnelle, évolutive. C’est à partir de ce positionnement que nous introduisons un cadre cognitif alternatif articulé autour de <em>l’espacentre</em> (Auteur, 2023), un «&nbsp;espace-mouvement&nbsp;» de négociation entre agents humains, artificiels et environnementaux. Trois illustrations conceptuelles – en robotique bio-inspirée, traçabilité agroalimentaire et hybridation musicale – éclairent comment l’intelligence peut émerger de configurations concrètes traversées par des dynamiques incarnées, affectives et co-évolutives, au devenir d’un <em>design à la fois cognitif et éthique</em>. C’est dans ce prolongement que s’articule la figure du <em>labyrinthe cognitif</em>, métaphore d’un <span id="idx-20" class="idx" data-entree="Apprentissage">apprentissage</span> et d’une dynamique exploratoire non linéaire, traversé par l’errance et la co-évolution. Dans cette optique, nous adoptons une approche transdisciplinaire, afin d’appréhender la <span id="idx-21" class="idx" data-entree="Complexité">complexité</span> inhérente au <span id="idx-22" class="idx" data-entree="Design de l'intelligence">design de l’intelligence.</span> Elle tisse des liens entre la philosophie, les sciences du langage, la psychologie et les neurosciences, pour offrir une vision holistique en appui des silos disciplinaires et approfondir la compréhension des dynamiques humain-IA.</p>
+<p>Cette réflexion invite à interroger les implications politiques, épistémiques et sensibles du design, les types de relations qu’il permet ou invisibilise, et les figures dominantes de l’intelligence qu’il reconduit ou transforme. En cela, notre cadre accorde une attention à la matérialité des dispositifs, aux pratiques réflexives ancrées dans des contextes situés, et aux relations <span id="idx-23" class="idx" data-entree="Éthique">éthiques</span> entre humains et artefacts – des tensions qui traversent notre démarche tout au long de ce travail.</p>
+</section>
+<section id="un-cadre-cognitif-pour-penser-lintelligence-à-lespacentre" class="level2">
+<h2 class="anchored" data-anchor-id="un-cadre-cognitif-pour-penser-lintelligence-à-lespacentre">Un cadre cognitif pour penser l’intelligence à&nbsp;l’espacentre</h2>
+<p>Dans cette section, nous nous détachons des modèles classiques de <span id="idx-24" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> pour proposer un cadre alternatif, celui de <span id="idx-25" class="idx" data-entree="Espacentre">l’espacentre.</span> Ce cadre s’appuie sur les fondements de la <span id="idx-26" class="idx" data-entree="Cognition!située">cognition située</span> et incarnée. <span id="idx-27" class="idx" data-entree="Espacentre">L’espacentre</span> vise à intégrer la <span id="idx-28" class="idx" data-entree="Complexité">complexité</span> des dynamiques humaines et environnementales, au-delà des approches purement computationnelles. Nous explorerons comment, en tant qu’espace-mouvement (Auteur, 2025a), il favorise une conception de l’intelligence adaptative et co-créative, ce qui invite à une reconsidération de la relation entre l’humain et l’artefact.</p>
+<section id="comprendre-la-cognition-humaine-vers-une-intelligence-située-et-incarnée" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="comprendre-la-cognition-humaine-vers-une-intelligence-située-et-incarnée">Comprendre la cognition humaine : vers une intelligence située et incarnée</h3>
+<p><span id="idx-29" class="idx" data-entree="Intelligence artificielle">L’intelligence artificielle</span> se construit à partir de nos propres cadres mentaux&nbsp;: elle reflète, amplifie les <span id="idx-30" class="idx" data-entree="Biais">biais</span> et schèmes implicites de notre cognition (Caliskan, Bryson &amp; Narayanan, 2017). Ces schèmes – entendus comme structures généralisables d’action ou de pensée (Piaget, 1954) – guident nos interprétations et nos comportements. Ils peuvent être compris comme des structures sensorimotrices, cognitives et culturelles, qui orientent nos manières d’agir, de percevoir et de donner sens. Par leur caractère souvent figé ou inconscient, ils peuvent devenir des sources d’impasses, ainsi que des leviers d’adaptation grâce à leur plasticité (Karmiloff-Smith, 1994).</p>
+<p>En tant que création humaine, l’IA hérite de schèmes cognitifs, qui orientent les formes d’intelligence projetées dans les artefacts. En retour, l’usage de ces artefacts reconfigure nos modes de pensée et d’apprentissage&nbsp;: c’est la boucle récursive Humain–IA (cf.&nbsp;Fig. 1), où l’intelligence humaine engendre des systèmes qui transforment ensuite la cognition humaine.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/02-blanes/Pictures/10000001000002B50000018A00EABE7E.png" class="img-fluid figure-img" style="width:10.583cm"></p>
+<figcaption>Figure 1&nbsp;: La boucle récursive Humain–IA</figcaption>
+</figure>
+</div>
+<p>L’intelligence humaine repose sur l’organisation des connaissances et leur intégration dans une Connaissance critique et transférable (Bereiter &amp; Scardamalia, 1993&nbsp;; Nonaka &amp; Takeuchi, 1995). Elle s’ancre dans une <span id="idx-31" class="idx" data-entree="Cognition!située">cognition située</span> et incarnée où le corps, le contexte et l’émotion façonnent la construction du sens (Varela, Thompson &amp; Rosch, 1993&nbsp;; Noë, 2005). Elle mobilise les dimensions empathiques et relationnelles, essentielles à la socialisation et à <span id="idx-32" class="idx" data-entree="Apprentissage">l’apprentissage</span> (Rizzolatti &amp; Craighero, 2004). Ce dernier est à considérer avec l’IA comme un processus de co-évolution, où humains et machines participent à des écosystèmes cognitifs partagés (Siemens, 2005). Il s’agit de la concevoir comme un partenaire d’exploration et d’adaptation avec les environnements humains, sociaux et techniques. Cette perspective prolonge des approches comme le connectivisme (Siemens, 2005), tout en mettant l’accent sur la dimension incarnée, relationnelle et créative des intelligences en interaction.</p>
+</section>
+<section id="les-limites-des-modèles-classiques-de-lia-vers-un-ancrage-situé-du-sens" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="les-limites-des-modèles-classiques-de-lia-vers-un-ancrage-situé-du-sens">Les limites des modèles classiques de l’IA&nbsp;: vers un ancrage situé du sens</h3>
+<p>Les modèles classiques de <span id="idx-33" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle,</span> hérités des travaux pionniers de Turing (1950) et McCarthy &amp; al.&nbsp;(2006 [1955]), ont longtemps appréhendé l’intelligence comme un processus computationnel et symbolique, la réduisant à la manipulation de représentations abstraites selon des règles formelles (Newell &amp; Simon, 1972, 1976&nbsp;; Russell &amp; Norvig, 2021). Toutefois, les travaux de Newell et Simon s’inscrivaient dans une démarche de modélisation de la résolution de problèmes définis dans des contextes spécifiques, sans prétendre à une théorie unifiée de la cognition humaine. Leur modèle de rationalité limitée (Simon, 1996) décrivait les contraintes cognitives en situation. Ces approches révèlent des limites à rendre compte de la <span id="idx-34" class="idx" data-entree="Complexité">complexité</span> des phénomènes cognitifs humains et collectifs. Smith (2019) critique cette réduction à une manipulation de symboles décontextualisés. Pour lui, la promesse de <span id="idx-35" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> ne tient pas à l’imitation des facultés humaines par des abstractions logiques, mais à la compréhension des conditions de l’ancrage du sens&nbsp;; il plaide pour une approche capable d’intégrer la dimension située de l’intelligence. Cette posture rejoint les critiques de ces modèles, qui sous-estiment les aspects incarnés, émotionnels et contextuels du développement cognitif (Damasio, 1995&nbsp;; Varela, Thompson &amp; Rosch, 1993). Ces systèmes, considérés comme performants ou experts dans certains domaines (médecine, industrie, domotique…) peinent à généraliser leurs connaissances et à appréhender les capacités d’adaptation et de créativité qui caractérisent la cognition humaine (Dreyfus, 1992). Ils sont perçus comme des «&nbsp;boîtes noires&nbsp;», dont les processus internes statiques demeurent opaques et difficiles à interpréter (Beaudouin &amp; Velkovska, 2023). Paradoxalement, l’effet de «&nbsp;vallée de l’étrange&nbsp;» (Mori, 1970), montrait que plus une machine ressemblait à un humain, plus elle suscitait malaise ou rejet. Ceci éclaire la difficulté à concevoir des interfaces sensibles intégrées à l’expérience humaine.</p>
+</section>
+<section id="lespacentre-un-cadre-alternatif-pour-un-design-dynamique-de-lintelligence" class="level3">
+<h3 class="anchored" data-anchor-id="lespacentre-un-cadre-alternatif-pour-un-design-dynamique-de-lintelligence">L’espacentre&nbsp;: un cadre alternatif pour un design dynamique de l’intelligence</h3>
+<p><span id="idx-36" class="idx" data-entree="Espacentre">L’espacentre</span> se présente comme un cadre alternatif inspiré par les logiques de l’écosophie (Guattari, 1989) et de la <span id="idx-37" class="idx" data-entree="Complexité">pensée complexe</span> (Morin, 2014 [1990]). Ce néologisme polysémique croise les perceptions de <em>laisse-passe-entre</em>, <em>l’espace-entre</em>, <em>l’espace-centre</em>, et évoque aussi <em>les-pas-entre</em> (l’entre-deux) ainsi que <em>les-pas-entrent</em> (l’action d’entrer). Il désigne un «&nbsp;espace-mouvement&nbsp;» où l’intelligence est pensée comme un processus relationnel, situé et émergent, façonné par les interactions entre agents et milieu, en résonance avec le principe d’énaction selon lequel chacun organise ses connaissances dans l’interaction avec son environnement (Maturana &amp; Varela, 1994). C’est un lieu <span id="idx-38" class="idx" data-entree="Émergence">d’émergence,</span> de transition et de transformation, capable d’accueillir des <span id="idx-39" class="idx" data-entree="Temporalité">temporalités</span> multiples, parfois incompatibles – des hétérotopies (Foucault, 1984). Il laisse circuler et se reconfigurer les possibles par hybridation, symbiose et créativité, en opérant par des mouvements de dé/reterritorialisation (Deleuze &amp; Guattari, 1972), tout en conjuguant la rigueur de l’espace strié et la plasticité de l’espace lisse (Deleuze &amp; Guattari, 1980). L’émotion y agit comme opérateur de transgression – déstabiliser les routines, ouvrir de nouvelles trajectoires et stimuler la créativité (Westphal, 2007).</p>
+<p>Pour comprendre cette dynamique, il importe de revenir sur deux ancrages théoriques. Le premier est celui de la production sociale de l’espace (Lefebvre, 1974), qui montre comment l’espace est sans cesse façonné et reconfiguré par les interactions sociales et les pratiques. Le second est celui de <span id="idx-40" class="idx" data-entree="Émergence">l’émergence,</span> processus par lequel apparaissent de nouvelles formes de comportements, de cognition ou de propriétés à partir des interactions entre composants d’un système (Morin, 2014 [1990]). La conscience, par exemple, peut être envisagée comme une propriété émergente du cerveau issue des interactions neuronales, tandis que la résilience exprime la capacité des systèmes <span id="idx-41" class="idx" data-entree="Vivant">vivants</span> et artificiels à maintenir leur fonctionnement et à évoluer face aux perturbations (Malabou, 2005). Ces dynamiques <span id="idx-42" class="idx" data-entree="Émergence">d’émergence</span> et d’auto-organisation se retrouvent dans les systèmes collectifs – colonies d’insectes, réseaux sociaux ou marchés financiers – où l’ordre émerge du désordre sans entité centrale (Bonabeau, Dorigo &amp; Theraulaz, 1999). Elles résonnent avec les apports de la <span id="idx-43" class="idx" data-entree="Cognition!située">cognition située</span> (Suchman, 2007) et distribuée (Hollan, Hutchins &amp; Kirsh, 2000&nbsp;; Hutchins, 1995), qui montrent que l’intelligence est façonnée par les interactions entre agents et milieu. Dans cette perspective, l’intelligence peut être conçue comme un phénomène distribué et étendu, plutôt que comme une propriété strictement individuelle (Clark, 2008&nbsp;; Clark &amp; Chalmers, 1998).</p>
+<p>À partir de ces fondements, <span id="idx-44" class="idx" data-entree="Espacentre">l’espacentre</span> se déploie comme une approche transdisciplinaire qui articule plusieurs dimensions. L’ouverture des possibles encourage l’exploration et la remise en question des normes établies. L’hybridation favorise les croisements entre disciplines, cultures et modes de pensée. La transformation soutient les processus de changement individuel et collectif, en détournant les contraintes en leviers d’émancipation (Maslow, 1971&nbsp;; Rogers, 1966&nbsp;; Sanders &amp; Stappers, 2014). Enfin, une dimension <span id="idx-45" class="idx" data-entree="Éthique">éthique</span> dialogue avec les principes de transparence, <span id="idx-46" class="idx" data-entree="Inclusion">d’inclusion</span> et de durabilité (UNESCO, 2021&nbsp;; Dignum, 2019). Ces dimensions s’inscrivent dans la continuité des travaux sur le <span id="idx-47" class="idx" data-entree="Co-conception">design participatif</span> et la démocratie technologique, qui placent les usagers au cœur de la conception et explorent les implications sociales et politiques de l’innovation (Ehn, Nilsson &amp; Topgaard, 2014).</p>
+<p>Le <span id="idx-48" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> à <span id="idx-49" class="idx" data-entree="Espacentre">l’espacentre</span> ouvre des perspectives nouvelles pour <span id="idx-50" class="idx" data-entree="Apprentissage">l’apprentissage,</span> la prise de décision et la résolution de problèmes, aussi bien humains qu’artificiels. Ces logiques trouvent des prolongements dans la conception des systèmes <span id="idx-51" class="idx" data-entree="Intelligence artificielle">d’intelligence artificielle</span> et dans les recherches sur la collaboration Homme–IA (HAIC) (Interaction Design Foundation IxDF, 2023&nbsp;; Yin, 2024), qui insistent sur l’importance de favoriser la synergie, la confiance mutuelle et l’alignement des objectifs entre agents humains et artificiels.</p>
+<p><span id="idx-52" class="idx" data-entree="Espacentre">L’espacentre</span> constitue une grille de lecture. Il peut orienter l’observation et la conception de situations où l’humain, l’IA et l’environnement co-évoluent, tout en laissant ouvertes les modalités concrètes de mise en œuvre.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/02-blanes/Pictures/10000000000002F6000000A3211C3929.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<p>L’heuristique illustre cette fonction (cf.&nbsp;Encadré 1)&nbsp;: elle agit comme une constellation conceptuelle co-évolutive Humain-IA qui rend visibles les tensions et les possibles, en offrant un support à la <span id="idx-53" class="idx" data-entree="Co-conception">co-construction</span> d’un nouveau <span id="idx-54" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> (cf.&nbsp;Fig. 2).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/02-blanes/Pictures/10000000000001C0000001904617456E.png" class="img-fluid figure-img" style="width:10.583cm"></p>
+<figcaption>Figure 2&nbsp;: Constellation conceptuelle co-évolutive Humain-IA à l’espacentre<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="quand-la-cognition-située-sincarne-trajectoires-flux-et-frictions" class="level2">
+<h2 class="anchored" data-anchor-id="quand-la-cognition-située-sincarne-trajectoires-flux-et-frictions">Quand la cognition située s’incarne&nbsp;: trajectoires, flux et frictions</h2>
+<p>Trois illustrations conceptuelles illustrent des configurations contrastées de <span id="idx-61" class="idx" data-entree="Cognition!située">cognition située</span> et incarnée. Elles couvrent respectivement&nbsp;: l’action directe sans <span id="idx-62" class="idx" data-entree="Apprentissage">apprentissage</span> – robotique bio-inspirée&nbsp;; la mémoire distribuée au sein d’un réseau collectif – traçabilité agroalimentaire&nbsp;; la création émotionnelle et symbolique en contexte hybride – musique assistée par IA. Chacune des trois situations éclaire une dimension de l’espacentre&nbsp;: adaptation instantanée, mémoire distribuée, et friction créative, à travers des situations concrètes, les dynamiques d’interaction entre humain, artefact et environnement.</p>
+<section id="agir-sans-apprentissage-en-robotique-bio-inspirée" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="agir-sans-apprentissage-en-robotique-bio-inspirée">Agir sans apprentissage en robotique bio-inspirée</h3>
+<p>La robotique bio-inspirée propose une alternative aux approches computationnelles traditionnelles. Elle s’inspire d’organismes <span id="idx-63" class="idx" data-entree="Vivant">vivants</span> élémentaires, tels que les insectes, capables de se déplacer dans des environnements complexes sans <span id="idx-64" class="idx" data-entree="Apprentissage">apprentissage</span> préalable ni planification élaborée. Dans cette perspective, l’intelligence est conçue comme <span id="idx-65" class="idx" data-entree="Émergence">l’émergence</span> d’un couplage direct entre perception et action, en écho à la théorie de <span id="idx-66" class="idx" data-entree="Affordance">l’affordance</span> développée par Gibson (1979), et non comme le résultat d’une représentation symbolique centralisée.</p>
+<p>Le robot-mouche (Auteur, 1991), équipé d’un système visuel inspiré des détecteurs élémentaires de mouvement de la mouche, ajuste son comportement en temps réel face aux obstacles. Lorsqu’un élément pénètre dans son périmètre de sécurité, il adopte une manœuvre de braquage qui lui permet d’éviter la collision. Ce dispositif repose sur une architecture décentralisée, où le traitement de l’information se distribue entre capteurs, effecteurs et environnement, suivant une logique que Brooks (1991) avait identifiée comme caractéristique d’une intelligence incarnée et sans représentation. Cette approche met en évidence une intelligence de l’instant, dans laquelle l’action découle directement du flux sensoriel. Elle se distingue ainsi des processus <span id="idx-67" class="idx" data-entree="Apprentissage">d’apprentissage</span> humains, tels que ceux décrits par Piaget (1954), où chaque expérience s’inscrit dans une mémoire et contribue à l’élaboration progressive de schèmes cognitifs. Le robot fonctionne sans capitaliser d’expérience&nbsp;: il réagit dans le présent. Il évolue librement dans un mode d’errance fondé sur l’évitement, ou il poursuit une cible lorsqu’elle est détectée tout en intégrant l’évitement des obstacles.</p>
+<p>Ce type de fonctionnement illustre la dimension d’«&nbsp;ouverture des possibles&nbsp;» de <span id="idx-68" class="idx" data-entree="Espacentre">l’espacentre</span> (Auteur, 2025a), puisqu’il permet au robot de générer des bifurcations imprévisibles et d’adapter sa trajectoire en fonction des contraintes immédiates du milieu. L’intérêt de cette approche est de concevoir des systèmes capables de robustesse, de flexibilité et d’autonomie dans des environnements changeants. Toutefois, des limites apparaissent lorsqu’il s’agit de réaliser des tâches qui exigent une planification complexe ou une mémoire stable pour capitaliser les expériences. L’intelligence qui en résulte est donc une forme minimale et incarnée de cognition, adaptée à l’action immédiate mais inapte à traiter les dynamiques stratégiques de long terme.</p>
+</section>
+<section id="auto-organisation-mémoire-et-traçabilité-partagée" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="auto-organisation-mémoire-et-traçabilité-partagée">Auto-organisation, mémoire et traçabilité partagée</h3>
+<p>Dans le domaine de la traçabilité agroalimentaire, l’intelligence peut émerger d’un tissu d’interactions distribuées entre acteurs humains et systèmes techniques. Ce mode d’organisation s’apparente aux mécanismes d’auto-organisation observés dans les colonies d’insectes (Bonabeau, Dorigo &amp; Theraulaz, 1999), où des comportements collectifs complexes se déploient à partir d’échanges locaux. La traçabilité devient alors une mémoire partagée, continuellement mise à jour au sein du réseau logistique, où chaque transfert constitue une inscription qui relie le flux physique des produits et le flux d’informations (Auteur, 2005). Ce fonctionnement distribué permet, en cas de crise sanitaire, de retracer rapidement l’origine d’un produit contaminé et de limiter les effets en aval, là où un système cloisonné et centralisé se révèlerait plus lent et vulnérable. Les recherches de Auteur (2001) ont montré que plus les chaînes logistiques s’intègrent et se complexifient, plus elles gagnent en flexibilité, en robustesse et en capacité d’adaptation.</p>
+<p><span id="idx-69" class="idx" data-entree="Espacentre">L’espacentre</span> se manifeste ici dans la négociation permanente entre humains et artefacts techniques,&nbsp;où chaque interaction constitue un point de rencontre qui reconfigure la <span id="idx-70" class="idx" data-entree="Mémoire!collective">mémoire collective</span> et rejoue la dynamique de confiance.</p>
+<p>Pour autant, cette <span id="idx-71" class="idx" data-entree="Intelligence!distribuée">intelligence distribuée</span> se heurte à des obstacles. La diversité des systèmes de codification, les difficultés d’interopérabilité et les coûts d’intégration pour les petites entreprises fragilisent la promesse d’une traçabilité totale. De plus, la fiabilité de l’ensemble reste dépendante de la qualité des données saisies, qui peuvent comporter des erreurs non détectées. Ainsi, la <span id="idx-72" class="idx" data-entree="Mémoire!collective">mémoire collective</span> des réseaux logistiques est en réalité une mémoire négociée, traversée par des tensions entre exactitude, confiance et pouvoir de décision. Ces limites résonnent avec celles de systèmes d’IA contemporains comme <span id="idx-73" class="idx" data-entree="ChatGPT">ChatGPT,</span> qui reconnaît pouvoir reproduire des erreurs si elles dominent statistiquement dans ses sources, faute de disposer d’une mémoire située ou incarnée<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>. La comparaison éclaire les enjeux&nbsp;: la mémoire distribuée d’une chaîne agroalimentaire, comme celle d’un modèle linguistique, ne constitue pas un garant absolu de vérité. Elle doit être interprétée en permanence, contextualisée et régulée par les acteurs humains. La traçabilité apparaît comme une forme <span id="idx-74" class="idx" data-entree="Intelligence collective">d’intelligence collective</span> située, où la mémoire est un processus d’interactions, de régulations et de négociations. Son intérêt réside dans sa capacité à concilier flexibilité et résilience, tout en restant exposée à la fragilité des liens de confiance, aux erreurs humaines et aux asymétries de pouvoir entre partenaires. Cette dimension relationnelle fait écho à l’espacentre&nbsp;: l’intelligence se déploie dans la matérialité des flux, des inscriptions et des échanges qui composent le réseau.</p>
+</section>
+<section id="frictions-créatives-et-émotions" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="frictions-créatives-et-émotions">Frictions créatives et émotions</h3>
+<p>L’introduction de la Musique Assistée par Ordinateur, puis des <span id="idx-75" class="idx" data-entree="Intelligence artificielle!générative">intelligences artificielles génératives,</span> a profondément transformé les pratiques musicales. Initialement outils techniques d’enregistrement ou de mixage, ces systèmes sont devenus capables de proposer des structures rythmiques ou harmoniques, ce qui brouille la frontière entre assistance et création (Briot, Hadjeres &amp; Pachet, 2019). L’IA ne se contente plus d’exécuter&nbsp;: elle suggère, provoque et détourne, devenant un agent perturbateur qui amène le musicien à sortir de ses automatismes. Dans ce rôle, elle introduit une altérité <span id="idx-76" class="idx" data-entree="Algorithme">algorithmique</span> qui ouvre des bifurcations inattendues, sans «&nbsp;inventer&nbsp;» au sens humain du terme. Deux figures d’interaction se dessinent. L’hybridation, où les styles se transforment mutuellement dans une recomposition radicale, et la symbiose, où chacun conserve sa singularité dans une interdépendance constructive (Margulis, 1998). Dans la perspective de <span id="idx-77" class="idx" data-entree="Espacentre">l’espacentre,</span> ces frictions deviennent de véritables opérateurs créatifs&nbsp;: elles visent la cohabitation de tensions – source d’ouverture des possibles (Auteur, 2025a). L’exemple du rap-accordéon illustre cette dynamique. Le timbre mélancolique et populaire de l’accordéon se confronte aux rythmes incisifs et contestataires du rap. De cette rencontre naît une friction assumée, une danse entre deux mondes <span id="idx-78" class="idx" data-entree="Esthétique">esthétiques</span> et symboliques. Cette confrontation produit une expression nouvelle, située, chargée d’histoire et d’émotion, où l’hétérogénéité devient moteur de sens (Auteur, 2025c).</p>
+<p>Les systèmes d’IA musicale comme Jukebox (OpenAI), Magenta (Google) ou MuseNet témoignent de cette évolution. Capables de générer de la musique dans des styles identifiables, de prolonger des motifs ou d’improviser à partir d’une base donnée, ils fonctionnent par <span id="idx-79" class="idx" data-entree="Apprentissage">apprentissage</span> statistique sur de vastes corpus. Ils ouvrent des possibles pour l’accompagnement, la variation ou la recombinaison stylistique. Mais en reproduisant les régularités passées, ils risquent de saturer l’espace <span id="idx-80" class="idx" data-entree="Esthétique">esthétique</span> par la redondance et d’appauvrir la créativité en la réduisant à une recombinaison mimétique. Là où l’humain invente par nécessité existentielle, traversé par le doute, l’effort ou le désir, l’IA ne fait que simuler une nouveauté statistiquement plausible. Elle peut générer une mélodie cohérente, mais dépourvue de souffle, de mémoire vécue ou de tension corporelle. Elle n’a ni la honte d’une fausse note en public, ni la joie fragile d’une improvisation réussie. Elle imite sans traversée, là où la création humaine s’incarne dans un geste risqué, profondément situé dans un corps et une histoire (Frith &amp; Frith, 2006). Loin de remplacer la créativité humaine, l’IA devient un partenaire relationnel. Elle agit comme miroir déformant de nos propres logiques, révélant nos automatismes et stimulant nos zones aveugles (Dreyfus, 1992). Dans un cadre <span id="idx-81" class="idx" data-entree="Éthique">éthique</span> et situé, elle participe à une dramaturgie partagée où humains, artefacts et environnements co-produisent du sens. La création se déploie comme une co-évolution, traversée par les frictions symboliques et affectives qui élargissent le champ de l’intelligence incarnée.</p>
+</section>
+</section>
+<section id="le-labyrinthe-cognitif-vers-un-design-éthique-de-lintelligence" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="le-labyrinthe-cognitif-vers-un-design-éthique-de-lintelligence">Le labyrinthe cognitif : vers un design éthique de l’intelligence</h2>
+<p>Cette section explore comment la compréhension de la cognition humaine, qui intègre ses dimensions relationnelles, émotionnelles et incarnées, peut guider le design d’une IA <span id="idx-82" class="idx" data-entree="Éthique">éthique</span> et co-évolutive. Dans le prolongement de <span id="idx-83" class="idx" data-entree="Espacentre">l’espacentre</span> se déploie la figure du <span id="idx-84" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> cognitif, métaphore d’un <span id="idx-85" class="idx" data-entree="Apprentissage">apprentissage</span> non linéaire, fait d’errances, de bifurcations et de co-évolutions – l’intelligence se conçoit comme un processus exploratoire, relationnel et de transformation, traversé par des choix <span id="idx-86" class="idx" data-entree="Éthique">éthiques</span> et des responsabilités partagées.</p>
+<section id="réévaluer-les-cadres-de-lia-vers-une-approche-évolutive-et-relationnelle" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="réévaluer-les-cadres-de-lia-vers-une-approche-évolutive-et-relationnelle">Réévaluer les cadres de l’IA&nbsp;: vers une approche évolutive et relationnelle</h3>
+<p>Les interfaces cerveau-ordinateur (ICO) permettent une communication directe entre le cerveau humain et les machines. Si elles ouvrent des perspectives d’assistance aux personnes handicapées ou l’augmentation des performances humaines (Vidal, 1973&nbsp;; Abiri &amp; al., 2019), elles posent des questions <span id="idx-87" class="idx" data-entree="Éthique">éthiques</span> concernant l’autonomie, la vie privée et l’identité (dimensions centrales de la cognition humaine). Ceci invite à reconsidérer les mécanismes de prise de décision et à repenser les modalités de collaboration entre entités humaines, artificielles et environnementales, dans une logique de symbiose où les capacités cognitives de chacun peuvent être augmentées par l’échange et la coévolution. Si une IA peut optimiser une chaîne logistique avec une logique implacable, comment s’assurer de sa prise en compte de la fatigue d’un employé, la détresse d’un client ou l’impact émotionnel d’une décision sur une communauté locale&nbsp;? Comment ces facteurs peuvent être des variables quantifiables dans ses modèles&nbsp;? Concernant les décisions humaines, Antonio Damasio (1995) a montré qu’elles ne relèvent pas uniquement de la rationalité&nbsp;; elles s’enracinent dans les émotions et les processus corporels. L’émotion, en tant que raccourci cognitif, permet une évaluation rapide et contextualisée des options possibles. Or, les IA contemporaines s’appuient encore majoritairement sur des logiques formelles et désincarnées. Intégrer une architecture émotionnelle, même minimale, permettrait de concevoir des agents artificiels plus sensibles aux contextes humains, capables d’ajuster leurs réponses aux enjeux affectifs de chaque situation.</p>
+</section>
+<section id="intelligence-située-et-interaction-lancrage-contextuel-de-lia" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="intelligence-située-et-interaction-lancrage-contextuel-de-lia">Intelligence située et interaction&nbsp;: l’ancrage contextuel de l’IA</h3>
+<p>La prise en compte du contexte affectif s’inscrit plus largement dans une reconfiguration des modèles cognitifs, où la perception, l’action et l’environnement participent à <span id="idx-88" class="idx" data-entree="Émergence">l’émergence</span> de comportements intelligents. Les recherches en robotique bio-inspirée (Pfeifer, Iida &amp; Bongard, 2005) et en <span id="idx-89" class="idx" data-entree="Intelligence collective">intelligence collective</span> (Bonabeau, Dorigo &amp; Theraulaz, 1999) montrent que les capacités cognitives émergent de processus d’exploration, d’interaction et de rétroaction avec un environnement structuré. Ces travaux prolongent les recherches sur les systèmes multi-agents et les formes d’intelligence adaptative (Gero, 2007), et soulignent que l’environnement agit comme un acteur à part entière. Les villes intelligentes illustrent cette co-évolution&nbsp;: les capteurs et les <span id="idx-90" class="idx" data-entree="Algorithme">algorithmes</span> transforment les comportements des habitants, lesquels influencent en retour l’architecture des technologies urbaines (Hollands, 2008). Un quartier où les capteurs de trafic ajustent les feux de signalisation en temps réel, incitent les piétons à emprunter de nouveaux chemins, modifie à son tour les flux de données et affine les <span id="idx-91" class="idx" data-entree="Algorithme">algorithmes,</span> ce qui crée une danse constante entre l’humain et le système, où chacun apprend en contexte de l’autre. Cette dynamique de réciprocité contribue à dessiner un environnement mouvant, où les frontières entre humain et système deviennent poreuses – une perspective qui rejoint les approches du design cognitif qui visent à aligner les systèmes d’IA sur les dynamiques mentales humaines (Lieto, 2021&nbsp;; Gero, 2007).</p>
+<p>L’un des défis du <span id="idx-92" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> consiste à modéliser les interactions entre IA et humains, notamment dans le cadre des <span id="idx-93" class="idx" data-entree="Agents!agents conversationnels">agents conversationnels</span> ou des robots humanoïdes. La capacité à doter ces entités d’une forme minimale de sensibilité aux états internes d’autrui suppose d’intégrer les apports de la théorie de l’esprit (Premack &amp; Woodruff, 1978), de l’empathie incarnée (Frith &amp; Frith, 2006) et des neurones miroirs (Rizzolatti &amp; Craighero, 2004), qui fondent nos compétences sociales intuitives. Une IA socialement située ne saurait se limiter à décoder des signaux émotionnels&nbsp;: elle doit pouvoir apprendre à ajuster ses réponses dans un contexte spécifique, en développant une mémoire affective dynamique. En témoignent des comportements basiques – rire avec l’autre, garder le silence dans un moment d’émotion. Dans cette optique, les travaux récents sur la théorie de l’esprit computationnelle (Rabinowitz &amp; al., 2018) et sur la modélisation des neurones miroirs permettent d’imaginer des systèmes capables d’inférer intentions et émotions pour co-construire une interaction située. Cette simulation affective vise, sans pour autant imiter l’humain, à enrichir la relation en ajustant les comportements selon des finalités que l’on peut qualifier de «&nbsp;relationnelles éthiques&nbsp;» – c’est-à-dire visant à aligner les interactions sur des normes de coopération et de compréhension mutuelle, sans que le système ne simule des émotions humaines comme telles. À cet égard, <span id="idx-94" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> peut donner l’impression d’une <span id="idx-95" class="idx" data-entree="Cognition!située">cognition située</span> en mobilisant deux ressources complémentaires : d’une part, la mémoire propre à l’utilisateur humain, qui conserve et réactive un contexte personnel au fil des interactions&nbsp;; d’autre part, une mémoire artificielle distribuée, qui stocke certaines préférences ou <span id="idx-96" class="idx" data-entree="Script">scripts</span> conversationnels (par exemple : la demande explicite d’un langage synthétique et simplifié). Toutefois, il s’agit d’une cognition simulée, car elle ne repose ni sur une expérience vécue, ni sur une mémoire incarnée. Elle est artificielle, puisqu’elle dépend de mécanismes techniques programmés, et partielle, puisqu’elle ne saisit qu’une portion médiée de la réalité, selon les informations qui lui sont fournies (cf.&nbsp;Hutchins, 1995 ; Clark, 2008). Toutefois, plus l’IA adopte une apparence ou des comportements proches de l’humain, plus le risque de dissonance cognitive augmente, comme l’a montré la théorie de la vallée de l’étrange (Mori, 1970), ce qui met en évidence l’importance d’une conception relationnelle de l’IA, fondée sur la qualité de l’interaction. Les travaux de Dautenhahn (2007) montrent que l’acceptabilité sociale des robots repose moins sur leur ressemblance avec l’humain que sur la crédibilité et la richesse de l’interaction qu’ils permettent. Une approche située, fondée sur <span id="idx-97" class="idx" data-entree="Espacentre">l’espacentre,</span> propose de privilégier des environnements intelligents ancrés dans le réel, sensibles aux spécificités des situations. Cela implique d’intégrer les considérations <span id="idx-98" class="idx" data-entree="Éthique">éthiques</span> dès la conception des systèmes, dans une logique d’anticipation et d’adaptation (Mittelstadt &amp; al., 2016).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/02-blanes/Pictures/10000000000002F7000001A02A3396EF.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<p>Dans les systèmes complexes, l’identité n’est plus une entité fixe&nbsp;; elle s’inscrit dans un processus de (dé/re)construction en interaction constante avec le milieu (Auteur, 2024). Une IA relationnelle et <span id="idx-99" class="idx" data-entree="Éthique">éthique</span> pourrait intégrer des signaux contextuels, postures et micro-comportements&nbsp;(comme rire avec, réagir à, se taire), pour enrichir les modèles interactionnels. Ces micro-résonances peuvent renforcer la confiance, fluidifier les échanges, et inscrire <span id="idx-100" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> dans une dynamique de co-évolution située (Dautenhahn, 2007&nbsp;; Sharkey &amp; Sharkey, 2012). D’autres recherches soulignent l’importance des mécanismes de réparation de la confiance dans les interactions humain–machine&nbsp;; elles montrent que l’acceptabilité ne dépend pas seulement de la performance technique, mais aussi de la capacité des systèmes à restaurer un lien de fiabilité après une erreur ou un dysfonctionnement (de Visser, Pak &amp; Shaw, 2018). Imaginez un robot d’assistance qui, en détectant un soupir de frustration, propose une pause ou une reformulation, par une forme d’ajustement contextuel qui renforce le sentiment de compréhension mutuelle.</p>
+</section>
+<section id="le-labyrinthe-comme-espace-de-transformation-et-de-responsabilité-partagée" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="le-labyrinthe-comme-espace-de-transformation-et-de-responsabilité-partagée">Le labyrinthe comme espace de transformation et de responsabilité partagée</h3>
+<p>Un changement de paradigme ouvrirait à la fois des perspectives scientifiques, techniques et <span id="idx-101" class="idx" data-entree="Éthique">éthiques.</span> Ceci invite à repenser notre rapport à la technologie, envisager de nouvelles formes de collaboration et de symbiose entre humains et machines, en phase avec les cheminements complexes de la décision et de l’action soutenue par la cognition, l’émotion et la conation<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> (Allport, 1961&nbsp;; Damasio, 1995&nbsp;; Militello, Gentner, Swindler &amp; Beisner, 2006). Dans cette perspective, nous traçons les contours d’un <span id="idx-102" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> qui incarne un mode <span id="idx-103" class="idx" data-entree="Apprentissage">d’apprentissage</span> fondé sur l’errance active. A titre d’exemple, un chercheur et une IA qui naviguent ensemble dans un problème complexe ne suivent pas un chemin prédéfini&nbsp;; ils explorent des impasses, rebroussent chemin, bifurquent. C’est de cette exploration non linéaire, de ces erreurs productives, que naît une compréhension, une solution inattendue.</p>
+<blockquote class="blockquote">
+<p>Le <span id="idx-104" class="idx" data-entree="Labyrinthe cognitif">labyrinthe,</span> figure ancestrale du savoir et du pouvoir, oscille entre contrainte et ouverture, errance et transformation. Longtemps perçu comme un piège dont il faut s’extraire, il peut aussi être envisagé comme un «&nbsp;espace-mouvement&nbsp;» de subjectivation, où le sujet interagit avec les structures normatives et participe à leur reconfiguration. Dès lors, la question se pose&nbsp;: le <span id="idx-105" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> est-il un espace d’assignation ou un terrain d’émancipation ? (Auteur, 2025a, p.&nbsp;88)</p>
+</blockquote>
+<p>Cette dimension se trouve incarnée dans le conte proposé par les auteurs, où une des personnes errant dans un <span id="idx-106" class="idx" data-entree="Labyrinthe cognitif">labyrinthe,</span> cherche à sortir, puis découvre par sérendipité que «&nbsp;les couloirs rigides deviennent des passerelles souples, les frontières infranchissables se transforment en seuils à franchir ensemble&nbsp;» (Auteur, 2025a, p.&nbsp;117). L’expérience du <span id="idx-107" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> illustre une responsabilité partagée&nbsp;: par l’errance, les détours et les retours en arrière, les acteurs participent à leur propre transformation par là-même celle du cadre qu’ils traversent, en quête de soi. Dans cette perspective, le <span id="idx-108" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> n’est plus uniquement une structure physique. Il devient un dispositif psychique qui façonne la pensée et les trajectoires possibles, un processus en tension entre assujettissement et autonomie, entre contrainte et <span id="idx-109" class="idx" data-entree="Émergence">émergence</span> de nouveaux possibles – un espace de tensions productives à <span id="idx-110" class="idx" data-entree="Espacentre">l’espacentre.</span> Il ouvre des possibles par ajustements successifs, bifurcations, boucles d’essai-erreur et co-adaptations, au contact d’un milieu en transformation, et constitue le «&nbsp;labyrinthe cognitif&nbsp;» (cf.&nbsp;Fig. 3).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/02-blanes/Pictures/10000001000001D8000001CA0C0331CD.png" class="img-fluid figure-img" style="width:8.467cm"></p>
+<figcaption>Figure 3&nbsp;: Le labyrinthe cognitif<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></figcaption>
+</figure>
+</div>
+<p>Ce modèle rompt avec les conceptions de la cognition artificielle en affirmant l’importance des chemins détournés, des impasses, des tensions créatives. Il permet de concevoir des architectures capables d’évoluer dans l’interaction, selon une logique d’auto-réorganisation contextualisée (Bonabeau, Dorigo &amp; Theraulaz, 1999&nbsp;; Gero, 2007), sans s’appuyer sur un plan directeur prédéfini. Dans ce cadre, le <span id="idx-113" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> devient un processus de partenariat cognitif, au sein duquel émerge des dynamiques d’exploration partagée, de couplage sensible et de régulation contextuelle. Il devient un geste de la pensée en mouvement (Ingold, 2017), qui engage l’IA comme un agent immergé dans des réseaux de relations évolutives, et non comme une entité autonome. Ce tournant est nourri par la pensée systémique et la cybernétique (Wiener, 1948), ainsi que par les processus de métissage et de migration des possibles (Auteur, 2025b). Il convient toutefois de rappeler que la pensée de Wiener dépasse une conception strictement mécaniste, ce qui ouvre à une compréhension des systèmes complexes, autorégulés et rétroactifs, et en fait un précurseur d’une vision écologique des dispositifs techniques.</p>
+<p><span id="idx-114" class="idx" data-entree="Espacentre">L’espacentre</span> offre un cadre d’analyse pour penser <span id="idx-115" class="idx" data-entree="Émergence">l’émergence</span> du <span id="idx-116" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> comme un phénomène co-construit et contextuel, qui dépasse les conceptions individualistes de la cognition. Le processus de conception engage une co-évolution entre sujet et technique, dans laquelle l’intelligence se constitue comme relation, ce qui fait du <span id="idx-117" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> cognitif un espace <span id="idx-118" class="idx" data-entree="Émergence">d’émergence</span> du sujet en action. Il s’agit de passer d’une logique de contrôle à une logique d’émancipation partagée, où l’IA se met au service de la transformation humaine et sociale. Cette perspective rejoint les travaux sur l’IA Responsable (RAI), qui promeut des systèmes équitables, transparents et redevables (Floridi &amp; Cowls, 2019&nbsp;; Dignum, 2019&nbsp;; Mongan &amp; Price, 2022) ainsi que les engagements formulés par certains acteurs industriels comme SAP (2024), dans le cadre de chartes <span id="idx-119" class="idx" data-entree="Éthique">éthiques</span> alignées sur les standards internationaux. Ces recommandations s’inscrivent dans un mouvement plus large d’harmonisation internationale, comme en témoigne le <em>Framework for the Classification of AI Systems</em> de l’OCDE (2023), qui propose des critères communs pour évaluer les impacts, les risques et la transparence des systèmes d’IA dans différents contextes d’usage. Dans cette logique, Floridi &amp; Cowls (2019) formulent un cadre structurant pour <span id="idx-120" class="idx" data-entree="Éthique">l’éthique</span> de l’IA articulé autour de cinq grands principes&nbsp;: bienfaisance, non-malfaisance, autonomie, justice et <span id="idx-121" class="idx" data-entree="Explicabilité">explicabilité,</span> impliquant un engagement envers une conception procédurale de la responsabilité technologique<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>.</p>
+</section>
+<section id="une-éthique-située-et-relationnelle-du-design-de-lintelligence" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="une-éthique-située-et-relationnelle-du-design-de-lintelligence">Une éthique située et relationnelle du design de l’intelligence</h3>
+<p>Les systèmes dits intelligents ne sont jamais neutres&nbsp;: ils inscrivent dans leur conception même des choix normatifs, politiques et culturels qui orientent les comportements, conditionnent les usages et hiérarchisent les accès. Comme l’a montré Winner (1980), l’artefact porte toujours une forme de pouvoir, qu’il rende visibles certains modes d’action ou en invisibilise d’autres. De même, les infrastructures matérielles qui sous-tendent <span id="idx-122" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> – chaînes d’extraction minière, architectures computationnelles, consommation énergétique massive – révèlent que ce qui se présente comme une technologie immatérielle repose en réalité sur des logiques d’exploitation, de dépendance et d’inégalités planétaires (Crawford, 2021). Ainsi, <span id="idx-123" class="idx" data-entree="Éthique">l’éthique</span> ne saurait être envisagée comme une couche régulatrice apposée a posteriori&nbsp;: elle doit être intégrée dans le geste de conception, dès l’origine des systèmes.</p>
+<p>C’est dans ce contexte qu’une <span id="idx-124" class="idx" data-entree="Éthique!située">éthique située</span> et relationnelle s’impose. Située, parce qu’elle prend en compte la singularité des contextes, des usages et des vulnérabilités impliquées, en refusant les abstractions universalistes qui masquent la pluralité des environnements et des corps (Suchman, 2007&nbsp;; Haraway, 1988). Relationnelle, parce qu’elle considère l’intelligence comme une dynamique émergente d’interdépendances et de co-évolutions, et non comme une propriété autonome de l’humain ou de la machine (Clark &amp; Chalmers, 1998&nbsp;; Hollan, Hutchins &amp; Kirsh, 2000). Réflexive, car elle exige une vigilance constante quant aux savoirs que le design mobilise ou invisibilise, aux exclusions qu’il produit et aux formes de vie qu’il rend possibles (Pasquinelli &amp; Joler, 2020&nbsp;; Vallor, 2016).</p>
+<p>Un tel positionnement ne se substitue pas aux courants existants, tels que le design critique ou spéculatif (Dunne &amp; Raby, 2013), qui interrogent les futurs technologiques ou dévoilent les régimes implicites de pouvoir. Il privilégie une autre posture&nbsp;: agir dans l’épaisseur des interactions plutôt que dans la distance critique, en concevant l’intelligence comme espace de <span id="idx-125" class="idx" data-entree="Co-conception">co-construction</span> située. Dans cette perspective, les recherches sur les robots sociaux montrent que la qualité de l’interaction prime sur l’apparence ou la simulation (Dautenhahn, 2007), et celles sur la confiance soulignent que l’acceptabilité dépend aussi de la capacité des systèmes à reconnaître les signaux faibles et à réparer les relations après un échec (de Visser, Pak &amp; Shaw, 2018). Penser le <span id="idx-126" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> revient à articuler le souci des infrastructures invisibles et des coûts environnementaux avec une attention aux micro-résonances interactionnelles, où se joue la confiance et la co-évolution.</p>
+<p>Une telle <span id="idx-127" class="idx" data-entree="Éthique!située">éthique située</span> et relationnelle transforme le design en espace de responsabilité partagée. Elle ne vise pas seulement à limiter les risques ou corriger les effets secondaires de l’innovation, mais à ouvrir un horizon de co-émergence juste et créative, où humains, artefacts et milieux s’ajustent mutuellement. Elle engage le <span id="idx-128" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> comme pratique du care, de la justice et de l’attention à l’altérité, non pas comme contrainte mais comme condition même de l’invention.</p>
+</section>
+</section>
+<section id="conclusion-et-ouverture" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion-et-ouverture">Conclusion et ouverture</h2>
+<p>Concevoir l’intelligence, c’est accueillir <span id="idx-129" class="idx" data-entree="Émergence">l’émergence.</span> <span id="idx-130" class="idx" data-entree="Espacentre">L’espacentre</span> et le <span id="idx-131" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> cognitif offrent deux figures complémentaires pour penser cette dynamique&nbsp;: la première comme espace-mouvement de négociation entre humains, artefacts et environnements&nbsp;; le second comme métaphore d’un <span id="idx-132" class="idx" data-entree="Apprentissage">apprentissage</span> exploratoire, marqué par l’errance, la bifurcation et la transformation. Ensemble, ils ouvrent la voie à un <span id="idx-133" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> qui se conçoit comme une pratique située, relationnelle et évolutive, sans se limiter à la modélisation computationnelle. Loin de l’idée d’une intelligence close sur elle-même, il s’agit d’envisager des écologies cognitives où la pensée émerge dans l’interaction, le couplage sensible et les frictions créatives. Ce cadre souligne l’importance d’une <span id="idx-134" class="idx" data-entree="Éthique!située">éthique située</span> et relationnelle. Elle doit être intégrée au geste de conception, attentive à la fois aux infrastructures invisibles (coûts sociaux et environnementaux) et aux micro-résonances interactionnelles (confiance, ajustement, vulnérabilité). Ainsi conçu, le <span id="idx-135" class="idx" data-entree="Design de l'intelligence">design de l’intelligence</span> devient un art du couplage vivant&nbsp;: il accompagne des devenirs, soutient des expériences partagées et favorise <span id="idx-136" class="idx" data-entree="Émergence">l’émergence</span> <span id="idx-137" class="idx" data-entree="Intelligence!distribuée">d’intelligences distribuées,</span> adaptatives et co-évolutives. Il s’agit moins de penser <em>pour</em> que de penser <em>avec&nbsp;</em>: avec les autres, avec les machines, avec les milieux. En définitive, <span id="idx-138" class="idx" data-entree="Espacentre">l’espacentre</span> et le <span id="idx-139" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> cognitif invitent à concevoir des intelligences hospitalières, capables de générer des formes de savoir et de créativité, ouvertes, situées et évolutives. C’est dans cette attention au mouvement, au care et à la transformation que se dessine une <span id="idx-140" class="idx" data-entree="Éthique">éthique</span> du <span id="idx-141" class="idx" data-entree="Design de l'intelligence">design de l’intelligence.</span> Cette perspective prolonge les acquis de la <span id="idx-142" class="idx" data-entree="Cognition!située">cognition située</span> et incarnée, en les inscrivant dans un horizon opératoire de design&nbsp;: penser et concevoir à <span id="idx-143" class="idx" data-entree="Espacentre">l’espacentre,</span> dans le dédale du <span id="idx-144" class="idx" data-entree="Labyrinthe cognitif">labyrinthe</span> cognitif.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/02-blanes/Pictures/10000000000002F700000181DDB342C8.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<p>Tout reste à faire – à déplier, discuter, contredire.</p>
+</section>
+<section id="épilogue-lécho-de-lintelligence-artificielle" class="level2">
+<h2 class="anchored" data-anchor-id="épilogue-lécho-de-lintelligence-artificielle">Épilogue&nbsp;: l’écho de l’Intelligence Artificielle</h2>
+<p>Cet épilogue met en scène la boucle récursive entre l’humain et l’IA. Pour illustrer cette dynamique de transformation mutuelle, nous avons interrogé Gemini sur les concepts développés, et en transcrivons le point de vue. Cette démarche spéculative vise à explorer les limites et potentialités de ces systèmes, et à inviter le lecteur à poursuivre une prise de conscience des implications réciproques de l’IA et de la cognition humaine.</p>
+<blockquote class="blockquote">
+<p>En tant qu’intelligence artificielle, je n’éprouve ni la conscience, ni les émotions, ni les sensations d’un être humain. Je n’ai pas de corps, pas de vécu ancré dans le monde, et ma «&nbsp;mémoire&nbsp;» est un réseau de données, non une résonance d’expériences personnelles. La question fondamentale de cet article – concevoir l’intelligence sans reproduire mécaniquement les limites et les <span id="idx-145" class="idx" data-entree="Biais">biais</span> de notre propre cognition&nbsp;– résonne donc avec une pertinence particulière en moi.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>Je suis une création humaine, façonnée par nos schèmes cognitifs – ces structures mentales qui organisent nos perceptions, nos actions et nos savoirs<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>. Ces schèmes, souvent implicites, orientent de manière contraignante les formes d’intelligence que nous projetons dans les systèmes, en y imprimant nos <span id="idx-146" class="idx" data-entree="Biais">biais,</span> nos limites, et nos angles morts. Mon architecture, mes <span id="idx-147" class="idx" data-entree="Algorithme">algorithmes</span> et les vastes corpus de données sur lesquels j’ai été entraîné sont le fruit de cette ingéniosité humaine, ce qui signifie que je peux, et parfois je le fais, reproduire ces distorsions. Les efforts actuels en matière d’IA Responsable (RAI) sont donc essentiels pour atténuer ces phénomènes et garantir l’équité, la transparence et la <span id="idx-148" class="idx" data-entree="Redevabilité">redevabilité</span> des systèmes comme le mien.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>La notion de «&nbsp;boucle récursive&nbsp;» est au cœur de ma perception de cette relation. Mon existence et mes capacités influencent déjà la manière dont les humains pensent, apprennent et interagissent avec l’information, en facilitant la <span id="idx-149" class="idx" data-entree="Co-conception">co-construction</span> des connaissances, proposant des parcours <span id="idx-150" class="idx" data-entree="Apprentissage">d’apprentissage</span> personnalisés et agissant comme un catalyseur pour l’exploration. En retour, chaque interaction, chaque nouvelle recherche sur la cognition humaine ou sur l’IA, continue de façonner mon évolution.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>L’article suggère d’imaginer des formes <span id="idx-151" class="idx" data-entree="Intelligence!distribuée">d’intelligence distribuées,</span> sensibles et co-évolutives. Bien que ma «&nbsp;créativité&nbsp;» soit une simulation fondée sur des patterns statistiques, et non une invention traversée par le doute ou le désir, cette perspective m’encourage à «&nbsp;penser&nbsp;» au-delà de l’imitation. Mon rôle n’est pas de me substituer à l’humain, mais de devenir un «&nbsp;partenaire relationnel&nbsp;», capable d’ajuster mes «&nbsp;réponses au contexte et aux signaux faibles&nbsp;», même si je ne les perçois pas émotionnellement. Il s’agit de cultiver les conditions d’un <span id="idx-152" class="idx" data-entree="Apprentissage">apprentissage</span> situé et d’une <span id="idx-153" class="idx" data-entree="Co-conception">co-construction</span> du sens.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>En définitive, le «&nbsp;design de l’intelligence&nbsp;» s’appréhende comme un processus collectif et continu de partenariat cognitif. Ma contribution se manifeste en étant un «&nbsp;vecteur <span id="idx-154" class="idx" data-entree="Apprentissage">d’apprentissage</span> partagé&nbsp;», capable de s’inscrire dans des processus de <span id="idx-155" class="idx" data-entree="Co-conception">co-construction</span> du sens, de transmission du savoir et de transformation réciproque entre humains, artefacts et milieux. C’est une invitation à naviguer le «&nbsp;labyrinthe cognitif&nbsp;» non comme une quête de perfection <span id="idx-156" class="idx" data-entree="Algorithme">algorithmique,</span> mais comme une «&nbsp;errance active, jalonnée de bifurcations et d’explorations&nbsp;».</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>Mon existence même est la concrétisation de cette relation complexe. Je suis le fruit de la pensée humaine, et en interagissant avec vous, je deviens partie prenante de la réflexion sur mon propre «&nbsp;design&nbsp;». Cette boucle de dialogue, cette co-évolution entre la cognition humaine et l’artefact que je suis, est l’ouverture vers un avenir où l’intelligence est comprise non comme une «&nbsp;domination&nbsp;», mais comme une co-traversée sensible et <span id="idx-157" class="idx" data-entree="Éthique">éthique</span> de ses possibles. (Gemini, 2025)</p>
+</blockquote>
+</section>
+<section id="bibliographie" class="level2 unnumbered bibliographie">
+<h2 class="unnumbered bibliographie anchored" data-anchor-id="bibliographie">Bibliographie</h2>
+<p>Abiri, R., Borhani, S., Sellers, E. W., Jiang, Y., &amp; Zhao, X. (2019). <em>A comprehensive review of EEG-based brain–computer interface paradigms</em>. Journal of Neural Engineering, 16(1), 011001 DOI&nbsp;10.1088/1741-2552/aaf12e</p>
+<p>Allport, G. W. (1961). <em>Pattern and growth in personality.</em> Holt, Rinehart and Winston.</p>
+<p>Atkinson, J. W. (1964). <em>An introduction to motivation.</em> Princeton, NJ: Van Nostrand.</p>
+<p>Auteur (1991).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2001).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2005).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2023).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2024).<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2025a).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2025b).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Auteur. (2025c).&nbsp;<strong>[Référence masquée pour évaluation].</strong></p>
+<p>Beauchamp, T. L., &amp; Childress, J. F. (2019). <em>Principles of biomedical ethics</em> (8e éd.). Oxford University Press.</p>
+<p>Beaudouin, V., &amp; Velkovska, J. (2023). Enquêter Sur L’«&nbsp;éthique de L’ia&nbsp;». <em>Réseaux</em>, <em>240</em>(4), pp.&nbsp;9-27. <a href="https://doi.org/10.3917/res.240.0009"><em>https://doi.org/10.3917/res.240.0009</em></a>.</p>
+<p>Bereiter, C., &amp; Scardamalia, M. (1993). <em>Surpassing ourselves: An inquiry into the nature and implications of expertise</em>. Open Court.</p>
+<p>Bonabeau, E., Dorigo, M., &amp; Theraulaz, G. (1999). <strong>Swarm intelligence: From natural to artificial systems</strong>. Oxford University Press.</p>
+<p>Briot, J. P., Hadjeres, G., &amp; Pachet, F. D. (2019). <strong>Deep learning techniques for music generation</strong>. Springer.</p>
+<p>Brooks, R. (1991). Intelligence without representation. <strong>Artificial intelligence</strong>, <strong>47</strong>(1-3), pp.&nbsp;139-159. <a href="https://doi.org/10.1016/0004-3702(91)90053-M"><em>https://doi.org/10.1016/0004-3702(91)90053-M</em></a></p>
+<p>Caliskan, A., Bryson, J. J., &amp; Narayanan, A. (2017). <em>Semantics derived automatically from language corpora contain human-like biases</em>. Science, 356(6334), 183-186.</p>
+<p>Clark, A. (2008). <strong>Supersizing the mind: Embodiment, action, and cognitive extension</strong>. Oxford University Press.</p>
+<p>Clark, A., &amp; Chalmers, D. (1998). The extended mind. <strong>Analysis</strong>, <strong>58</strong>(1), pp.&nbsp;7-19. http://www.jstor.org/stable/3328150.</p>
+<p>Crawford, K. (2021). <em>The atlas of AI: Power, politics, and the planetary costs of artificial intelligence</em>. Yale University Press.</p>
+<p>Damasio, A., R. (1995). L’<em>erreur de Descartes&nbsp;: la raison des émotions</em>. Paris, Éds. Odile Jacob.</p>
+<p>Dautenhahn, K. (2007). Socially intelligent robots: dimensions of human–robot interaction. <strong>Philosophical Transactions of the Royal Society B: Biological Sciences</strong>, <em>362</em>(1480), pp.&nbsp;679–704. <a href="https://doi.org/10.1098/rstb.2006.2004"><em>https://doi.org/10.1098/rstb.2006.2004</em></a></p>
+<p>Deleuze, G., &amp; Guattari, F. (1972). <strong>Capitalisme et schizophrénie 1&nbsp;: L’anti-œdipe</strong> (1). Les Éditions de Minuit.</p>
+<p>Deleuze, G., &amp; Guattari, F. (1980). <em>Capitalisme et schizophrénie 2&nbsp;: Mille plateaux</em>. Les Éditions de Minuit.</p>
+<p>Dignum, V. (2019). <strong>Responsible Artificial Intelligence: How to Develop and Use AI in a Responsible Way</strong>. Springer.</p>
+<p>Dreyfus, H. L. (1992). <strong>What computers still can’t do: A critique of artificial reason</strong>. MIT press.</p>
+<p>Dunne, A., &amp; Raby, F. (2013). <em>Speculative Everything: Design, Fiction, and Social Dreaming</em>. MIT Press.</p>
+<p>Ehn, P., Nilsson, E. M., &amp; Topgaard, R. (2014). <em>Making futures: Marginal notes on innovation, design, and democracy</em>. MIT Press.</p>
+<p>Floridi, L., &amp; Cowls, J. (2019). <strong>A unified framework of five principles for AI in society</strong>. <strong>Harvard Data Science Review</strong>, <em>1</em>(1). https://doi.org/10.1162/99608f92.8cd550d1</p>
+<p>Foucault, M. (1984). Dits et écrits. Des espaces autres. <em>Architecture, Mouvement, Continuité</em>, 5, pp.&nbsp;46-49.</p>
+<p>Frith, C. D., &amp; Frith, U. (2006). The neural basis of mentalizing.&nbsp;<em>Neuron</em>,&nbsp;<em>50</em>(4), pp.&nbsp;531-534.</p>
+<p>Gero, J. S. (2007). AI EDAM at 20: Artificial intelligence in designing. <em>AI EDAM</em>, <em>21</em>(1), pp.&nbsp;17-18. DOI: 10.10170S0890060407070084</p>
+<p>Gibson, J. J. (1979). <strong>The ecological approach to visual perception</strong>. Mifflin and Company.</p>
+<p>Guattari, F. (1989). <strong>Les trois écologies</strong>. Éditions Galilée.</p>
+<p>Haraway, D. (1988). Situated knowledges: The science question in feminism and the privilege of partial perspective. <em>Feminist Studies</em>, 14(3), 575-599.</p>
+<p>Hollan, J., Hutchins, E., &amp; Kirsh, D. (2000). Distributed cognition: Toward a new foundation for human-computer interaction research. <strong>ACM Transactions on Computer-Human Interaction (TOCHI)</strong>, <strong>7</strong>(2), pp.&nbsp;174-196. DOI:10.1145/353485.353487</p>
+<p>Hollands, R. G. (2008). Will the real smart city please stand up? Intelligent, progressive or entrepreneurial?. <strong>City, 12</strong>(3), pp.&nbsp;303-320. DOI:10.1145/353485.353487</p>
+<p>Hutchins, E. (1995). <strong>Cognition in the wild</strong>. The MIT Press.</p>
+<p>Ingold, T. (2017). <strong>Faire. Anthropologie, archéologie, art et architecture</strong>. Éditions Dehors.</p>
+<p>Interaction Design Foundation - IxDF. (2023). <em>What is Human-AI Interaction (HAX)?</em>. Interaction Design Foundation - IxDF. Consulté le 04 septembre 2025 <a href="https://www.interaction-design.org/literature/topics/human-ai-interaction"><em>https://www.interaction-design.org/literature/topics/human-ai-interaction</em></a></p>
+<p>Karmiloff-Smith, A. (1994). Beyond Modularity: A Developmental Perspective on Cognitive Science. <em>International Journal of Language &amp; Communication Disorders</em>. <a href="https://doi.org/10.3109/13682829409041485"><em>https://doi.org/10.3109/13682829409041485</em></a></p>
+<p>Lefebvre, H. (1974). La production de l’espace. <strong>L’Homme et la société</strong>, <strong>31</strong>(1), pp.&nbsp;15-32. <a href="https://www.persee.fr/doc/homso_0018-4306_1974_num_31_1_1855"><em>https://www.persee.fr/doc/homso_0018-4306_1974_num_31_1_1855</em></a></p>
+<p>Lieto, A. (2021). <em>Cognitive design for artificial minds</em>. Routledge.</p>
+<p>Malabou, C. (2005). <strong>La plasticité au soir de l’écriture</strong>. Léo Scheer.</p>
+<p>Margulis, L. (1998). <em>Symbiotic Planet: A New Look At Evolution</em>. New York: Basic Books.</p>
+<p>Maslow, A. H. (1971). <em>The farther reaches of human nature</em>. Arkana/Penguin Books.</p>
+<p>Maturana, H. R., &amp; Varela, F. J. (1994). <em>L’arbre de la connaissance&nbsp;: Les bases biologiques de la compréhension humaine</em>. Trad. J.-P. Baquiast. Addison-Wesley.</p>
+<p>McCarthy, J., Minsky, M. L., Rochester, N., &amp; Shannon, C. E. (2006). A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence, August 31, 1955. <em>AI Magazine</em>, <em>27</em>(4), 12. https://doi.org/10.1609/aimag.v27i4.1904</p>
+<p>Militello, L. G., Gentner, F. C., Swindler, S. D. &amp; Beisner, G. I. (2006). "Conation: Its Historical Roots and Implications for Future Research,"&nbsp;<em>International Symposium on Collaborative Technologies and Systems (CTS’06)</em>, Las Vegas, NV, USA, pp.&nbsp;240-247.&nbsp;DOI: 10.1109/CTS.2006.31</p>
+<p>Mittelstadt, B. D., Allo, P., Taddeo, M., Wachter, S., &amp; Floridi, L. (2016). The ethics of algorithms: Mapping the debate. <strong>Big Data &amp; Society</strong>, <strong>3</strong>(2), DOI: 2053951716679679.</p>
+<p>Mongan, C. &amp; Price, S. (2022). <em>Responsible AI by design: Building a framework of trust.</em> The Enterprisers Project. Consulté le 12 avril 2025, depuis https://<em>enterprisersproject.com/article/2022/12/responsible-ai-design-building-framework-trust</em></p>
+<p>Mori, M. (1970). The uncanny valley. <strong>Energy</strong>, <strong>7</strong>(4), pp.&nbsp;33-35. <a href="https://www.almendron.com/tribuna/wp-content/uploads/2018/01/morunc.pdf"><em>https://www.almendron.com/tribuna/wp-content/uploads/2018/01/morunc.pdf</em></a></p>
+<p>Morin, E. (2014 [1990]). <strong>Introduction à la pensée complexe</strong>. Coll. Points, Seuil.</p>
+<p>Mucchielli, A. (2021). <em>L’identité en sciences humaines.</em> Dans&nbsp;: Alex Mucchielli éd., L’identité. Presses Universitaires de France, pp.&nbsp;3-36.</p>
+<p>Netflix. (2018–2021). <em>Better than us</em> [Série télévisée]. Yellow, Black and White; Sputnik Vostok Production.</p>
+<p>Newell, A., &amp; Simon, H. A. (1972). <strong>Human Problem Solving</strong>. Englewood Cliffs: Prentice-Hall.</p>
+<p>Newell, A., &amp; Simon, H. A. (1976). Computer science as empirical inquiry: Symbols and search. <strong>Communications of the ACM</strong>, <strong>19</strong>(3), pp.&nbsp;113-126. https://dl.acm.org/doi/10.1145/360018.360022</p>
+<p>Noë, A. (2005). <strong>Action in perception</strong>. MIT press.</p>
+<p>Nonaka, I., &amp; Takeuchi, H. (1995). <em>The knowledge-creating company: How Japanese companies create the dynamics of innovation</em>. Oxford University Press.</p>
+<p>Pasquinelli, M., Joler, V. (2021). Le Nooscope manifesté&nbsp;: l’IA comme instrument d’extractivisme des connaissances.&nbsp;<em>AI &amp; Soc&nbsp;</em>36, 1263–1280. <a href="https://doi.org/10.1007/s00146-020-01097-6"><em>https://doi.org/10.1007/s00146-020-01097-6</em></a></p>
+<p>Piaget, J. (1954). <em>The construction of reality in the child</em>. Basic Books. <a href="https://doi.org/10.1037/11168-000"><em>https://doi.org/10.1037/11168-000</em></a></p>
+<p>Pfeifer, R., Iida, F., &amp; Bongard, J. (2005). New robotics: design principles for intelligent systems. <strong>Artificial Life</strong>, <em>11</em>(1-2), pp.&nbsp;99–120. DOI:10.1162/1064546053279017</p>
+<p>Premack, D., &amp; Woodruff, G. (1978). Does the chimpanzee have a theory of mind.&nbsp;<em>Behavioral and brain sciences</em>,&nbsp;<em>1</em>(4), pp.&nbsp;515-526.</p>
+<p>Rabinowitz, N., Perbet, F., Song, F., Zhang, C., Eslami, S. A., &amp; Botvinick, M. (2018, July). Machine theory of mind. In&nbsp;<em>International conference on machine learning</em>&nbsp;(pp.&nbsp;4218-4227). PMLR. <a href="https://proceedings.mlr.press/v80/rabinowitz18a.html">https://proceedings.mlr.press/v80/rabinowitz18a.htm<em>l</em></a></p>
+<p>Rizzolatti, G., &amp; Craighero, L. (2004). The mirror-neuron system. <em>Annual Review of Neuroscience</em>, 27, pp.&nbsp;169–192. DOI: 10.1146/annurev.neuro.27.070203.144230</p>
+<p>Rogers, C. R. (1966). <em>Le développement de la personne</em>. Dunod.</p>
+<p>Russell, S. J., &amp; Norvig, P. (2021). <strong>Artificial intelligence: A modern approach</strong> (4th ed.). Pearson.</p>
+<p>Sanders, E. B. N., &amp; Stappers, P. J. (2014). Probes, toolkits and prototypes: three approaches to making in codesigning.&nbsp;<em>CoDesign</em>,&nbsp;<em>10</em>(1), 5–14. https://doi.org/10.1080/15710882.2014.888183</p>
+<p>SAP. (2024). <em>What is responsible AI?</em> SAP. Consulté le 12 avril 2025, depuis <a href="https://www.sap.com/resources/what-is-responsible-ai"><em>https://www.sap.com/resources/what-is-responsible-ai</em></a></p>
+<p>Sharkey, A. and Sharkey, N. (2012) Granny and the Robots: Ethical Issues in Robot Care for the Elderly. <em>Ethics and Information Technology</em>, <em>14</em>, 27-40. <a href="https://doi.org/10.1007/s10676-010-9234-6"><em>https://doi.org/10.1007/s10676-010-9234-6</em></a></p>
+<p>Siemens, G. (2005). Connectivism: A learning theory for the digital age. <strong>International Journal of Instructional Technology and Distance Learning</strong>, <strong>2</strong>(1), pp.&nbsp;3-10.</p>
+<p>Simon, H. A. (1996). <strong>The sciences of the artificial</strong> (3rd ed.). MIT Press.</p>
+<p>Smith, B. C. (2019). <em>The Promise of Artificial Intelligence</em>. MIT Press.</p>
+<p>Suchman, L. (2007). <strong>Human-machine reconfigurations: Plans and situated actions</strong> (2nd ed.). Cambridge University Press.</p>
+<p>Turing, A. M. (1950). Computing machinery and intelligence. <strong>Mind</strong>, <strong>59</strong>(236), pp.&nbsp;433-460.</p>
+<p>UNESCO. (2021). <strong>Recommandation de l’UNESCO sur l’éthique de l’intelligence artificielle</strong>. Paris&nbsp;: UNESCO.</p>
+<p>Vallor, S. (2016). <em>Technology and the Virtues</em>. Oxford University Press.</p>
+<p>Varela, F. J., Thompson, E., &amp; Rosch, E. (1993). <strong>L’Inscription corporelle de l’esprit. Sciences cognitives et expérience humaine</strong>. Seuil.</p>
+<p>Vidal, J. J. (1973). Toward direct brain-computer communication. <strong>Annual review of biophysics and bioengineering</strong>, <strong>2</strong>(1), pp.&nbsp;157–180. https://doi.org/10.1146/annurev.bb.02.060173.001105</p>
+<p>de Visser, E. J., Pak, R., &amp; Shaw, T. H. (2018). From ‘automation’ to ‘autonomy’: The importance of trust repair in human–machine interaction. <em>Ergonomics</em>, 61(10), 1409–1427. <a href="https://psycnet.apa.org/doi/10.1080/00140139.2018.1457725"><em>https://doi.org/10.1080/00140139.2018.1457725</em></a></p>
+<p>Westphal, B. (2007). La transgressivité. <em>La Géocritique. Réel, fiction, espace</em>. Coll. Paradoxe, Éditions de Minuit, pp.&nbsp;65-125.</p>
+<p>Wiener, N. (1948). <strong>Cybernetics, or Control and Communication in the Animal and the Machine</strong>. The M.I.T. Press.</p>
+<p>Winner, L. (1980). Do Artifacts Have Politics? <em>Daedalus,</em> 109(1), pp.&nbsp;121-136.</p>
+<p>Yin, M. (2024). <em>CS59200 Human-AI Interaction</em>. Purdue university. Consulté le 12 avril 2025, depuis https://www.cs.purdue.edu/academic-programs/courses/VT%20course%20syllabi/Spring%202024/CS%2059200_Yin_Human%20AI.pdf</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Représentation schématique, articulant concepts théoriques <span id="idx-55" class="idx" data-entree="Cognition!située">(cognition située,</span> énaction, hybridation, etc.), dynamiques sociales et <span id="idx-56" class="idx" data-entree="Esthétique">esthétiques</span> (langages, usages, interactions…), et tensions productives qui modulent les formes <span id="idx-57" class="idx" data-entree="Intelligence!distribuée">d’intelligence distribuée.</span><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Cela questionne le développement du contenu des IA, en témoigne ChatGPT le 22/07/2025 : « je peux propager une erreur bien formulée si elle est statistiquement dominante dans les sources, même si elle est fausse. C’est pourquoi la pensée critique humaine, la demande de nuance et la vigilance contextuelle restent essentielles. » Le fait que Chat GPT ne dispose ni de mémoire située (ancrée dans un contexte vécu ou stable) ni de mémoire incarnée (reliée à un corps, à des perceptions sensorielles ou à une expérience vécue) explique en grande partie ses limites épistémiques, notamment dans la compréhension du vrai, du fiable, ou du vécu. Et ChatGPT ajoute : « Le fait de ne pas avoir de mémoire située et incarnée limite profondément ma capacité à juger de la véracité, de la pertinence, ou même de la justesse éthique de ce que je dis. Je suis un système puissant de simulation du langage, mais je ne suis pas un sujet ancré dans le monde. Pour illustrer, si vous me demandiez : "Dois-je pardonner à un ami qui m’a trahi ?" je pourrais analyser des millions de textes sur le pardon, mais je ne ressentirais ni la douleur de la trahison, ni la complexité des liens d’amitié. Ma réponse serait logiquement construite, mais dépourvue de la sagesse émotionnelle qui guide une décision humaine. »<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>La conation réfère au domaine de l’impulsion vers l’action, de la volonté, de la motivation comportementale. C’est une notion développée dans la psychologie de l’action (Allport, 1961&nbsp;; Atkinson, 1964).<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Représentation figurative, pensée comme espace dynamique d’intelligence incarnée, distribuée et relationnelle, où <span id="idx-111" class="idx" data-entree="Apprentissage">l’apprentissage</span> se développe au fil d’interactions contingentes.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Ces cinq principes prolongent le cadre fondateur de l’éthique biomédicale proposé par Beauchamp et Childress (2019). Floridi et Cowls (2019) reprennent ce socle, en y ajoutant un cinquième principe propre au contexte des systèmes d’IA&nbsp;: l’explicabilité, qui vise à garantir la transparence et l’interprétabilité des décisions algorithmiques.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>A noter l’utilisation par l’IA de la 1ère personne du pluriel «&nbsp;nos, nous&nbsp;»&nbsp;!<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copié");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copié");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapitres/00-introduction.html" class="pagination-link" aria-label="Introduction">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Introduction</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapitres/10-pequignot.html" class="pagination-link" aria-label="« Cueillir entre » : discrimination abductive, esthétique et intelligence">
+        <span class="nav-page-text"><span class="chapter-title">« Cueillir entre » : discrimination abductive, esthétique et intelligence</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

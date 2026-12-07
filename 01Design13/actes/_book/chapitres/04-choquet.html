@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA – Design de l'intelligence</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapitres/05-duque-buitrago.html" rel="next">
+<link href="../chapitres/03-bonu.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
+  }
+}</script>
+<script type="application/json" class="js-hypothesis-config">
+{
+  "theme": "clean"
+}
+</script>
+<script async="" src="https://hypothes.is/embed.js"></script>
+<script>
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    document.body.classList.add('hypothesis-enabled');
+  });
+</script>
+
+
+<link rel="stylesheet" href="../style/01d.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/03-bonu.html">Co-concevoir avec les acteurs : éthique, organisations, soin</a></li><li class="breadcrumb-item"><a href="../chapitres/04-choquet.html"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Design de l’intelligence</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Recherche"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Préface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/00-introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Penser l’intelligence : cognition, abduction, épistémologie</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/02-blanes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/10-pequignot.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">« Cueillir entre » : discrimination abductive, esthétique et intelligence</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">IA générative : discours, apprentissages et métiers</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/01-ben-amor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Du génératif à l’agentique dans un contexte d’accélération : effets sur les métiers de la communication</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/08-mace.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Les 3 C : Création, connexion, cognition ou comment rêver une hybridité éthique en didactique des langues</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/09-noy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">L’intelligence artificielle et la temporalité de la recherche doctorale : Entre processus de réflexion et immédiateté algorithmique</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/11-perea.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Co-concevoir avec les acteurs : éthique, organisations, soin</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/03-bonu.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/04-choquet.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/05-duque-buitrago.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/06-ellouze.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Co-concevoir l’intelligence : pour un design participatif des technologies de santé numérique</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Intelligences collectives et écosystèmes hybrides</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Basculer la section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/07-lacombe.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Une méthode de design de l’intelligence collective</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapitres/12-szoniecky.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Habiter les écosystèmes hybrides : design des intelligences collectives, artificielles et environnementales</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Sur cette page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#management-et-ia-responsable-quelle-compatibilité" id="toc-management-et-ia-responsable-quelle-compatibilité" class="nav-link" data-scroll-target="#management-et-ia-responsable-quelle-compatibilité">1. Management et IA responsable : quelle compatibilité ?</a></li>
+  <li><a href="#cadre-conceptuel-intelligences-multiples-en-mode-design-science" id="toc-cadre-conceptuel-intelligences-multiples-en-mode-design-science" class="nav-link" data-scroll-target="#cadre-conceptuel-intelligences-multiples-en-mode-design-science">2. Cadre conceptuel : Intelligences multiples en mode design science</a></li>
+  <li><a href="#méthodologie-mobiliser-lia-pour-questionner-les-intelligences-multiples-du-management-responsable" id="toc-méthodologie-mobiliser-lia-pour-questionner-les-intelligences-multiples-du-management-responsable" class="nav-link" data-scroll-target="#méthodologie-mobiliser-lia-pour-questionner-les-intelligences-multiples-du-management-responsable">3. Méthodologie : mobiliser l’IA pour questionner les intelligences multiples du management responsable</a></li>
+  <li><a href="#principaux-résultats" id="toc-principaux-résultats" class="nav-link" data-scroll-target="#principaux-résultats">4. Principaux résultats</a></li>
+  <li><a href="#approfondissements-théoriques-deux-enjeux-pour-une-convergence-protectrice-de-lhétérogénéité" id="toc-approfondissements-théoriques-deux-enjeux-pour-une-convergence-protectrice-de-lhétérogénéité" class="nav-link" data-scroll-target="#approfondissements-théoriques-deux-enjeux-pour-une-convergence-protectrice-de-lhétérogénéité">5. Approfondissements théoriques : deux enjeux pour une convergence protectrice de l’hétérogénéité</a></li>
+  <li><a href="#discussion-trois-tensions-constitutives-dune-recherche-en-cours" id="toc-discussion-trois-tensions-constitutives-dune-recherche-en-cours" class="nav-link" data-scroll-target="#discussion-trois-tensions-constitutives-dune-recherche-en-cours">6. Discussion : trois tensions constitutives d’une recherche en cours</a></li>
+  <li><a href="#bibliographie" id="toc-bibliographie" class="nav-link" data-scroll-target="#bibliographie">Bibliographie</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/03-bonu.html">Co-concevoir avec les acteurs : éthique, organisations, soin</a></li><li class="breadcrumb-item"><a href="../chapitres/04-choquet.html"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="auteurs">
+<p>Isabelle CHOQUET (1) et Anne ROUSSEAU (2)</p>
+<div class="affiliation">
+<p>1 Ichec Management School Bruxelles</p>
+</div>
+<div class="affiliation">
+<p>2 UCLouvain &amp; Ichec Management School Bruxelles.</p>
+</div>
+</div>
+<div class="resume">
+<p><strong>Résumé.</strong> Cet article interroge la capacité des dispositifs sociotechniques intégrant <span id="idx-1" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> à soutenir une convergence entre intelligences humaines et artificielles sans en réduire l’hétérogénéité. En mobilisant le modèle des cinq esprits de Gardner et l’approche <span id="idx-2" class="idx" data-entree="Design!science">design science,</span> nous analysons une expérimentation conduite avec l’outil NotebookLM. Les résultats mettent en évidence une tendance à l’homogénéisation des contenus produits et à une forme de circularité épistémique, conduisant à l’effacement progressif de certaines dimensions, notamment <span id="idx-3" class="idx" data-entree="Inclusion">l’inclusion</span> des profils <span id="idx-4" class="idx" data-entree="Inclusion">neurodivergents.</span> L’article propose alors de conceptualiser la convergence comme un problème de coordination entre régimes de savoir hétérogènes. Il identifie trois exigences de conception pour les dispositifs collaboratifs : distinguer les provenances des savoirs, maintenir des boucles explicites de validation humaine et développer une réflexivité sur la généalogie des sources mobilisées. Ces résultats contribuent à une approche critique du design des environnements intégrant <span id="idx-5" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle.</span></p>
+</div>
+<div class="motscles">
+<p><strong>Mots-clés.</strong> Convergence socio-technique, <span id="idx-6" class="idx" data-entree="Design!science">Design science,</span> <span id="idx-7" class="idx" data-entree="Intelligence artificielle">Intelligence artificielle</span> responsable, Régimes de savoir, Design critique</p>
+</div>
+<div class="abstract" lang="en">
+<p><strong>Abstract.</strong> This article examines the capacity of socio-technical systems integrating artificial intelligence to support convergence between human and artificial intelligences without reducing their heterogeneity. Drawing on Gardner’s five minds model and a <span id="idx-8" class="idx" data-entree="Design!science">design science</span> approach, we analyze an exploratory study conducted using the tool NotebookLM. The findings reveal a tendency toward epistemic homogenization and a form of circular knowledge production, leading to the progressive erasure of certain dimensions, particularly the <span id="idx-9" class="idx" data-entree="Inclusion">inclusion</span> of <span id="idx-10" class="idx" data-entree="Inclusion">neurodivergent</span> profiles. The article proposes to conceptualize convergence as a coordination problem between heterogeneous knowledge regimes rather than as a process of integration. It further identifies three key design requirements for collaborative systems: distinguishing the provenance of knowledge, maintaining explicit human validation loops, and fostering reflexivity regarding the genealogy of sources. These findings contribute to a critical design perspective on AI-enabled collaborative environments.</p>
+</div>
+<div class="keywords" lang="en">
+<p><strong>Keywords.</strong> Socio-technical convergence, <span id="idx-11" class="idx" data-entree="Design!science">Design science,</span> Responsible artificial intelligence, Knowledge regimes, Critical design</p>
+</div>
+<blockquote class="blockquote">
+<p><em>« Nous sommes condamnés à rester soudés, sinon cela finira mal pour chacun de nous »</em></p>
+<p>(Benjamin Franklin, cité par H. Gardner in « Les 5 formes d’intelligence pour affronter l’avenir », O. Jacob, 2009)</p>
+</blockquote>
+<section id="introduction" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="introduction">Introduction</h2>
+<p>À l’heure où les dispositifs intégrant <span id="idx-12" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> prétendent renforcer <span id="idx-13" class="idx" data-entree="Intelligence collective">l’intelligence collective,</span> leur capacité réelle à préserver la diversité des savoirs et des formes d’intelligence demeure largement sous-explorée.</p>
+<p>Des travaux en sciences de gestion et théories des organisations mettent en exergue l’actuel développement d’un management ‘autrement’, dit responsable qui se différencie des courants dominants en la matière. Ces derniers reposent, pour l’essentiel, sur la théorie de l’agence visant à aligner les décisions managériales sur les intérêts des actionnaires (Martinet, 2008). Ainsi, dès 2007, Dupuis souligne que l’entreprise, dans son approche économique, est considérée comme étant « en marché », espace amoral où la logique instrumentale prédomine. Toutefois, Martinet (2008) souligne quant à lui que la firme est aussi « en société ». Ainsi, l’approche dominante néo-libérale des organisations, qui promeut une croissance économique et technique au détriment des dimensions sociales et écologiques (Kemp &amp; Loorbach, 2006), s’est progressivement traduite par la financiarisation du management (d’Iribarne, 2017). Cette notion de financiarisation est utilisée depuis plusieurs années pour caractériser ces modèles et pratiques de gestion (Chiapello, 2017). Dénonçant cette dernière, une approche alternative propose une transition vers un management qualifié de responsable (Audebrand, 2018).</p>
+<p>Dans le même temps et bien que <span id="idx-14" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> (IA) soit et reste un objet polysémique et polymorphe (Chevalier &amp; Dejoux, 2021), l’idée qu’elle participe d’un monde meilleur n’est pas neuve et trouve ses racines dans l’histoire même du développement de l’IA (Jeannin, 2020). Elle est également répandue dans le monde des entreprises et de leur gestion. Ces dernières sont aujourd’hui considérées elles-mêmes comme des <span id="idx-15" class="idx" data-entree="Intelligence collective">intelligences collectives</span> soulignant combien le technologique et l’humain sont intrinsèquement liés (Desbiolles, 2019). Un mouvement dit d’IA responsable a émergé dans le monde des organisations reflétant une prise de conscience des enjeux sociaux et <span id="idx-16" class="idx" data-entree="Éthique">éthique</span> de l’IA dans le champ du management (Jeannin, 2020).</p>
+<p>Les perspectives critiques en gestion (Clegg&nbsp;et al., 2022) privilégiées dans cette communication nous amènent à dénaturaliser l’idée d’un lien direct entre intégration de <span id="idx-17" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> (IA) dans la gestion et renforcement de <span id="idx-18" class="idx" data-entree="Intelligence collective">l’intelligence collective</span> (IC) au service d’un idéal démocratique. Cette contribution s’inscrit ainsi dans une approche critique des dispositifs socio-techniques, attentive aux effets de normalisation qu’ils peuvent produire sur les régimes de savoir et les formes d’intelligence mobilisées.</p>
+<p>En effet, les intelligences, si elles sont aujourd’hui multiples, ne sont peut-être pas toutes compatibles (dans leurs interactions comme isolément) avec cet idéal, en particulier lorsqu’on les observe à travers le prisme de <span id="idx-19" class="idx" data-entree="Inclusion">l’inclusion</span> des profils dits <span id="idx-20" class="idx" data-entree="Inclusion">neurodivergents.</span></p>
+<p>Mais au-delà des pratiques managériales, cette communication entend poser une question plus fondamentale, de nature épistémologique et technique : comment instrumentaliser une convergence qui protège l’hétérogénéité des savoirs et des intelligences face aux risques de normalisation <span id="idx-21" class="idx" data-entree="Algorithme">algorithmique</span> ?</p>
+<p>La convergence ne peut être pensée comme une simple intégration des intelligences, mais comme un problème de coordination entre régimes de savoir irréductiblement hétérogènes, dont la mise en relation doit être conçue de manière à éviter leur homogénéisation par les logiques computationnelles dominantes (Rouvroy, 2013).</p>
+<p>Nous articulons cette réflexion autour de quatre dimensions : le <span id="idx-22" class="idx" data-entree="Management responsable">management responsable</span> et l’IA, le cadre des cinq esprits de Gardner mobilisé en mode <span id="idx-23" class="idx" data-entree="Design!science">design science,</span> les résultats d’une expérimentation avec NotebookLM, et enfin deux approfondissements théoriques : la dérive ontologique des savoirs générés par l’IA et le rôle médiateur du design.</p>
+<p>Cet article propose un cadre d’analyse de la convergence comme problème de coordination entre régimes de savoir hétérogènes, articulant trois exigences : distinction des provenances, validation humaine et réflexivité des sources.</p>
+</section>
+<section id="management-et-ia-responsable-quelle-compatibilité" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="management-et-ia-responsable-quelle-compatibilité">1. Management et IA responsable : quelle compatibilité ?</h2>
+<p>Poursuivant une triple performance économique, sociale et écologique, le <span id="idx-24" class="idx" data-entree="Management responsable">management responsable</span> constitue un nouveau paradigme (Laasch &amp; Conaway, 2015). Une de ses manifestations les plus connues aujourd’hui tient aux Principles of Responsable Management Education (PRME) énoncés par les Nations-Unies (https://www.unprme.org/). Depuis leur définition dans le dessein d’une économie globale inclusive et soutenable (Alcaraz et al., 2011), le <span id="idx-25" class="idx" data-entree="Management responsable">management responsable</span> fait l’objet d’un intérêt croissant (Carroll et al., 2020).</p>
+<p>Nos travaux nous amènent à le caractériser sur base de trois dimensions et de deux principes (De Ridder et al., 2023) : la performance globale (économique, environnementale et sociale), la gouvernance ouverte mobilisant une pluralité de parties prenantes et enfin la prise en compte des multiples <span id="idx-26" class="idx" data-entree="Temporalité">temporalités</span> de la gestion. Quant à ses principes/bornes, il s’agit, sur le plan organisationnel toujours, de justice d’une part et de soutenabilité d’autre part.</p>
+<p>Ce <span id="idx-27" class="idx" data-entree="Management responsable">management responsable</span> constitue donc une logique managériale alternative faite de ce que Berthelot appelle “<em>Un schème d’intelligibilité (ou, par commodité langagière, un schème explicatif) est une matrice d’opérations permettant d’inscrire un ensemble de faits dans un système d’intelligibilité, c’est-à-dire d’en rendre raison et d’en fournir une explication (au sens non restrictif</em>)” (Berthelot, 1990, p 23). Ces schèmes d’intelligibilité supposent en l’occurrence la prise en compte des paradoxes intrinsèquement constitutifs du <span id="idx-28" class="idx" data-entree="Management responsable">management responsable</span> : <em>“[…] scholars have found that embracing the tensions can lead to an innovative (”both-and”) solution, followed by sustainable outcomes (Tracey et al., 2011; Jarzabkowski et al., 2013; Jay, 2013; Van der Byl and Slawinski, 2015; Ortiz-de-Mandojana and Bansal, 2016). »</em> (Luo et al., 2020, p.&nbsp;2).</p>
+<p>Josserand et Perret (2000) soulignent quant à eux, la diversité des « réponses » apportées aux paradoxes organisationnels. Ces auteurs cherchent à comprendre comment les organisations naviguent à travers les paradoxes inhérents à la vie organisationnelle et leurs implications en termes de pratiques managériales. En ce sens, ils rappellent que les paradoxes sont des éléments contradictoires mais interconnectés, qui existent simultanément et persistent dans le temps (Smith et al., 2017). Il n’y a donc pas lieu de les supprimer mais de « vivre avec » et d’y « faire face ». Ils identifient ainsi plusieurs réponses possibles telles que la différenciation qui consiste à séparer les éléments contradictoires temporellement ou spatialement pour gérer les tensions ou encore l’oscillation, qui consiste à alterner entre les éléments contradictoires au fil du temps pour répondre aux différents besoins. Leurs travaux sont synthétisés dans le tableau ci-dessous :</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/04-choquet/Pictures/10000000000003B10000015FB8A9FF48.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<p><em>Source : Josserand et Perret, 2000</em></p>
+<p>Dès lors une des traductions concrètes de ce <span id="idx-29" class="idx" data-entree="Management responsable">management responsable</span> tient en l’expression d’un mode de raisonnement dialogique tant disciplinant qu’habilitant (Koenig et al., 2016).</p>
+<p>Au vu de sa définition et de ses caractéristiques, les <span id="idx-30" class="idx" data-entree="Intelligence!multiples (Gardner)">intelligences multiples</span> sont partie intégrante du <span id="idx-31" class="idx" data-entree="Management responsable">management responsable</span> ce qui pourrait laisser à penser un lien évident avec <span id="idx-32" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> (IA). Toutefois il nous semble opportun de soulever la question des compatibilités considérant les avancées du mouvement dit de l’IA responsable dont les principales productions ont été synthétisées par Jeannin (2020). L’auteure met en exergue le fait que : « <em>Les années 2015-2016 apparaissent comme des années charnières en matière d’éthique et d’IA, sonnant le point de départ d’une série d’initiatives concrètes et foisonnantes de la part d’acteurs multiples</em> » (Jeannin, 2020, p.&nbsp;116) qu’elle synthétise dans le tableau repris ci-dessous :</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/04-choquet/Pictures/1000000100000422000002B7F6FDB5EB.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
+</figure>
+</div>
+<p><em>Source : Jeannin H., 2020, p.&nbsp;116</em></p>
+<p>Son plaidoyer pour « <em>faire rentrer l’éthique dans les mécanismes décisionnels, les algorithmes, les pratiques</em> » (Jeannin, 2020, p.&nbsp;117) nous invite à mobiliser les travaux de Gardner ans une approche inspirée du <span id="idx-33" class="idx" data-entree="Design!science">design science</span> pour traiter de la question de la question qui nous occupe et ce, d’autant plus considérant l’essor des IA depuis les années 2000.</p>
+</section>
+<section id="cadre-conceptuel-intelligences-multiples-en-mode-design-science" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="cadre-conceptuel-intelligences-multiples-en-mode-design-science">2. Cadre conceptuel : Intelligences multiples en mode design science</h2>
+<p>Au cours des dernières décennies, l’attention des sciences s’est progressivement déplacée : après avoir élucidé une grande partie des lois régissant les mondes physique et biologique, c’est désormais le fonctionnement de l’esprit et du cerveau humain qui constitue un objet central de recherche (Dehaene, 2014 ; Gardner, 2009, Changeux, 2004). Parallèlement, l’essor de la neurobiologie, de la psychologie cognitive et des sciences computationnelles a contribué à redéfinir les contours de l’intelligence, non seulement humaine, mais également non humaine. Des travaux en biologie végétale (Trewavas, 2005) ou en éthologie (Godfrey-Smith, 2016, Tomasello, 2016) ont mis en lumière des formes d’intelligence chez les <span id="idx-34" class="idx" data-entree="Végétal">plantes,</span> les céphalopodes ou encore les grands singes, tandis que l’expansion des technologies numériques a légitimé l’usage du terme « intelligence » pour qualifier des systèmes <span id="idx-35" class="idx" data-entree="Algorithme">algorithmiques</span> (Russell &amp; Norvig, 2021).</p>
+<p>Dès lors, l’idée d’une intelligence unique ou strictement humaine est remise en question au profit d’une pluralité d’intelligences (humaines, non humaines et artificielles) qui exige de penser une nouvelle forme de cohabitation cognitive, marquée par l’hétérogénéité et l’interdépendance (Floridi, 2014 ; Haraway, 2016).</p>
+<p>Dans ce contexte de redéfinition élargie de l’intelligence, le modèle de Gardner offre un cadre conceptuel pertinent. Les cinq types d’esprit qu’il étudie : disciplinaire, synthétique, créatif, respectueux et <span id="idx-36" class="idx" data-entree="Éthique">éthique,</span> constituent « <em>des postures cognitives et sociales à articuler&nbsp;</em>» pour former des acteurs capables de naviguer dans des environnements hétérogènes et incertains. Le tableau ci-dessous en présente une application au <span id="idx-37" class="idx" data-entree="Management responsable">management responsable</span> et à l’IA :</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 91%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Les 5 Esprits de Gardner</th>
+<th>Application au management responsable et IA compatible</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Disciplinaire</td>
+<td><p>Maîtriser les savoirs du management ET ceux propres à l’IA.</p>
+<p>Assurer la formation continue pour une compréhension critique et une utilisation responsable des technologies IA (Cherif &amp; Lemoine, 2019)</p></td>
+</tr>
+<tr class="even">
+<td>Synthétique</td>
+<td><p>Relier les données issues de l’IA avec les connaissances humaines variées. Intégrer l’IA comme outil de croisement, sans oublier l’importance du jugement humain pour organiser les savoirs issus de multiples disciplines.</p>
+<p>Brown (2009), l’une des principales figures du design thinking encourage la synthèse des savoirs issus de différentes disciplines (management, sciences humaines, technologies…) et l’hybridation des compétences. C’est là l’essence même de l’esprit synthétique de Gardner.</p></td>
+</tr>
+<tr class="odd">
+<td>Créatif</td>
+<td>Exploiter le potentiel d’innovation de l’IA tout en stimulant la créativité humaine : générer des idées originales, prototyper, expérimenter, mais aussi remettre en question les routines algorithmiques : la créativité humaine reste essentielle pour challenger et enrichir l’IA (Brown, 2009).</td>
+</tr>
+<tr class="even">
+<td>Respectueux</td>
+<td><p>Utiliser l’IA pour favoriser <span id="idx-38" class="idx" data-entree="Inclusion">l’inclusion,</span> la diversité et l’écoute des parties prenantes, tout en restant vigilant face aux <span id="idx-39" class="idx" data-entree="Biais">biais</span> <span id="idx-40" class="idx" data-entree="Algorithme">algorithmiques.</span></p>
+<p>Garantir que l’IA serve l’équité sans imposer un modèle unique ou majoritaire (Cherif &amp; Lemoine, 2019)</p></td>
+</tr>
+<tr class="odd">
+<td>Éthique</td>
+<td>Examiner systématiquement l’impact de l’IA sur les personnes, les processus et la société. Mettre en place une gouvernance responsable des algorithmes : transparence, contrôle humain, protection des données, attention aux externalités sociales et environnementales (Cherif &amp; Lemoine, 2019).</td>
+</tr>
+</tbody>
+</table>
+<p><em>Source : tableau réalisé par les autrices de la communication.</em></p>
+<p>Il est dès lors aisé de comprendre que ces dimensions trouvent un écho direct dans les enjeux contemporains des sciences du design, qui ne se limitent plus à <span id="idx-41" class="idx" data-entree="Esthétique">l’esthétique</span> ou à la fonctionnalité des artefacts, mais s’étendent à la conception de systèmes de savoirs, de processus collaboratifs et de dispositifs d’anticipation (Findeli, 2010 ; Binder et al., 2011, Vial, 2015).</p>
+<p>Le design, entendu comme discipline réflexive et interdisciplinaire (Buchanan, 1992), est de plus en plus convoqué pour répondre à des problématiques sociétales complexes, nécessitant la mobilisation conjointe <span id="idx-42" class="idx" data-entree="Intelligence!multiples (Gardner)">d’intelligences multiples,</span> de capacités de synthèse et de sens <span id="idx-43" class="idx" data-entree="Éthique">éthique.</span> Dans cette perspective, les sciences du design apparaissent comme un espace fécond pour opérer la convergence entre les exigences posées par la pluralité des intelligences (humaines, non humaines et artificielles) et les nécessités d’une action responsable, située et orientée vers le bien commun. Elles participent ainsi à une reconfiguration des modes de production des connaissances (Latour, 1999 ; Vial, 2014, Vial, 2015), en articulant rigueur intellectuelle, créativité et engagement <span id="idx-44" class="idx" data-entree="Éthique">éthique,</span> à l’image des cinq esprits de Gardner.</p>
+<p>Nous avons choisi d’inscrire nos réflexions dans une approche issues du <span id="idx-45" class="idx" data-entree="Design!science">design science.</span> Van Aken (2005) souligne que cette approche représente un potentiel significatif pour canaliser les résultats de la recherche vers des artefacts utilisables et utiles (Dubois &amp; Rousseau, 2013). Plusieurs travaux ont ainsi mis en exergue des lignes directrices et des méthodes générales solides, tant dans le domaine de la recherche en systèmes d’information (Hevner &amp; al., 2004 ; Peffers &amp; al., 2008) que dans le domaine de la gestion et des théories des organisations (Jelinek &amp; al., 2008 ; Mohrman, 2007 ; van Aken 2005). Le design est à la fois un processus de « création de quelque chose de nouveau/différent » (= un ensemble d’activités) et un contenu (= l’artefact qui résulte de ce processus) (Walls et al.&nbsp;1992). Ainsi nous avons choisi d’expérimenter l’utilisation d’une IA pour traiter de notre question et nous relatons cette expérience dans les sections suivantes.</p>
+</section>
+<section id="méthodologie-mobiliser-lia-pour-questionner-les-intelligences-multiples-du-management-responsable" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="méthodologie-mobiliser-lia-pour-questionner-les-intelligences-multiples-du-management-responsable">3. Méthodologie : mobiliser l’IA pour questionner les intelligences multiples du management responsable</h2>
+<p>Pour explorer cette problématique nous avons mobilisé NoteBookLM, pour (1) identifier des sources traitant des débats actuels relatifs à l’IA responsable telle que définie ci-dessus et ensuite (2) questionner ces sources de façon itérative au regard de notre questionnement.</p>
+<p>Notre démarche relève d’une exploration qualitative instrumentée visant à analyser le comportement d’un système d’IA dans une situation de production de connaissances.</p>
+<p>En réponse à notre <span id="idx-46" class="idx" data-entree="Prompt">prompt</span> « Trouve des sources audio visuelles (vidéos, podcasts) qui exposent des débats contradictoires (avec plusieurs parties prenantes) à propos de l’IA responsable (soutenable et <span id="idx-47" class="idx" data-entree="Éthique">éthique)</span> », l’IA a identifié 10 sources dont nous en avons exclu deux portant d’une part sur le milieu scolaire et d’autre part sur les décisions de justice. NoteBookLM produit ainsi un carnet avec un résumé de l’ensemble de ces sources.</p>
+<p>Nous avons volontairement choisi des sources audiovisuelles afin d’éviter les (déjà connus) articles scientifiques (soulignant e.a les nombreux <span id="idx-48" class="idx" data-entree="Biais">biais)</span> et avons mis le focus sur l’aspect contradictoire pour faire référence aux productions de type « Débats » mentionnées par Jeannin précédemment, en lien avec le fait de pouvoir traiter/faire face aux paradoxes inhérents au <span id="idx-49" class="idx" data-entree="Management responsable">management responsable.</span></p>
+<p>Nous avons donc validé parmi les 10 sources présentées, 3 vidéos Youtube et 5 autres types de documents « papiers » dont le programme d’un Forum à venir (le 2 octobre 2025) et qui se tiendra en Belgique. Un autre document en provenance de la France est un Manifeste qui appelle à une maîtrise démocratique, exigeant une limitation drastique de ses usages pour prioriser le bien-être humain et planétaire. La troisième source papier provient de Suisse et relève plus de la boîte à outils pour travailler avec une IA durable. La quatrième source, également française, présente une méthodologie de l’analyse de la controverse<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> appliquée à l’IA et au monde du travail.</p>
+<p>Parmi les trois vidéos, la première présente de longs débats pluridisciplinaires mobilisant plusieurs experts autour de la question de l’IA <span id="idx-50" class="idx" data-entree="Éthique">éthique.</span> La seconde s’inscrit dans le Tour de France de la <span id="idx-51" class="idx" data-entree="Sobriété numérique">Sobriété Numérique</span> avec l’ADEME, le CNRS et l’INRIA. La dernière provient de l’Institut Français des Relations Internationales et explore la gouvernance mondiale de l’IA.</p>
+<p>Ces sources présentent toutes bien des approches contradictoires et proviennent de pays voisins francophones. En outre, le document qui présente le Forum à venir en Belgique est une source intéressante pour identifier les protagonistes tout près de chez nous ainsi que leurs sphères de pouvoir respectives.</p>
+<p>Nous avons ensuite questionné cette même IA avec quatre <span id="idx-52" class="idx" data-entree="Prompt">prompts</span> successifs :</p>
+<p>[1] dans ces sources, lesquelles et comment abordent-elles la <span id="idx-53" class="idx" data-entree="Inclusion">neurodivergence</span> ?</p>
+<p>[2] en mobilisant les cinq esprits de H. Gardner dis-moi comment les questions <span id="idx-54" class="idx" data-entree="Inclusion">d’inclusion</span> sont abordées et traitées dans ces sources ?</p>
+<p>[3] dans ces résultats qu’est ce qui concerne le monde de l’entreprise (privée/publique, marchande/non marchande) et de sa gestion ?</p>
+<p>[4] dans ces résultats, où est passée la <span id="idx-55" class="idx" data-entree="Inclusion">neurodivergence</span> et l’IA inclusive ?</p>
+<p>Nous avons compilé et analysé les rapports fournis par l’IA en réponse à chaque question.</p>
+</section>
+<section id="principaux-résultats" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="principaux-résultats">4. Principaux résultats</h2>
+<p>Dans cette expérimentation nous sommes parties sur la vision d’une dynamique d’ouverture partagée tant par Gardner (2009) que par Vial (2015) ainsi que le <span id="idx-56" class="idx" data-entree="Design!science">design science.</span> Elle plaide pour une vision moins réductionniste de l’intelligence (qui n’est pas univoque) et du design (qui n’est pas qu’un art ou qu’une technique) ; chaque domaine se nourrit d’interdisciplinarité, de transversalité et d’un enrichissement continu des savoirs.</p>
+<p>Ces travaux se rejoignent également dans la « manière d’aborder la <span id="idx-57" class="idx" data-entree="Complexité">complexité</span> » : le design tout comme le modèle de Gardner, se fondent sur une lecture des situations complexes, non linéaires, qui exigent adaptabilité, synthèse, et reconnaissance de la diversité des talents ou des solutions. Le <span id="idx-58" class="idx" data-entree="Prompt">prompt</span> premier a été utilisé pour s’inscrire dans cette démarche.</p>
+<p>Force est de constater dès la consultation des sources ainsi collectées que la notion d’IA soutenable et <span id="idx-59" class="idx" data-entree="Éthique">éthique</span> ne génère pas de résultats incluant une IA inclusive. En consultant ensuite les résumés des différentes sources sélectionnées, nous ne retrouvons que brièvement les <span id="idx-60" class="idx" data-entree="Biais">biais</span> traditionnels concernant les femmes et les personnes racisées dans les processus de recrutement, mais rien sur les profils <span id="idx-61" class="idx" data-entree="Inclusion">neurodivergents</span> n’est par exemple mentionné.</p>
+<p>Nous décidons alors de lancer un deuxième <span id="idx-62" class="idx" data-entree="Prompt">prompt</span> sur la justification des sources en lien avec l’IA inclusive et les 5 esprits de Gardner. Il nous semble que c’est là, le seul endroit où les réponses de l’IA amorcent des pistes de réflexion et des idées contradictoires mais la conclusion proposée est assez logiquement « cadrée » dans notre demande initiale de lien avec Gardner. Voici ce qu’elle suggère en guise de conclusion sur le sujet : « <em>En conclusion, les sources révèlent une conscience aiguë des enjeux d’inclusion liés à l’IA. Elles appellent à une&nbsp;compréhension disciplinée des défis techniques et de leurs biais, à une&nbsp;synthèse des perspectives diverses pour une approche holistique, à la&nbsp;création de solutions innovantes pour une IA équitable, à un&nbsp;respect profond de la diversité humaine et de ses besoins, et à une&nbsp;éthique rigoureuse pour garantir que l’IA serve l’humanité de manière juste et responsable</em>. » (rapport sur l’IA et les 5 esprits pour une <span id="idx-63" class="idx" data-entree="Inclusion">inclusion</span> <span id="idx-64" class="idx" data-entree="Éthique">éthique).</span> Nous constatons à la lecture de cette conclusion que le sujet questionné est mis « à la sauce » des 5 esprits de Gardner mais aucun élément ne ressort vraiment. L’IA se trompe quant à l’interprétation de l’esprit « disciplinaire » en lien avec l’action de formation aux diverses formes d’intelligence dans le cadre de <span id="idx-65" class="idx" data-entree="Apprentissage">l’apprentissage</span> et le qualificatif de discipliné qu’elle utilise ici.</p>
+<p>Nous poursuivons alors avec un troisième <span id="idx-66" class="idx" data-entree="Prompt">prompt</span> qui nous renvoie uniquement dans les réponses obtenues à la source du débat avec Luc Ferry et al.&nbsp;Nous nous posons alors la question de savoir pourquoi NotebookLM ne mobilise-t-il pas la source en lien avec le monde du travail du CESE et de l’analyse de controverses ?</p>
+<p>Le 4<sup>ème</sup> <span id="idx-67" class="idx" data-entree="Prompt">prompt</span> renvoie à nouveau l’IA sur les concepts de <span id="idx-68" class="idx" data-entree="Inclusion">neurodivergence</span> et d’inclusivité pour la pousser à aller plus loin sur cette piste, ce qui démontre qu’au fil de l’échange, notre préoccupation de départ sur l’IA inclusive et la <span id="idx-69" class="idx" data-entree="Inclusion">neurodivergence</span> disparaissent…</p>
+<p>Si nous reprenons maintenant le tableau synthétique avec les 5 esprits de Gardner en lien avec une IA inclusive, nous constatons au sein de notre exploration expérientielle, une dominance marquée de l’esprit synthétique qui se manifeste à travers des sources variées, contradictoires, et qui mêle divers savoirs comme la GRH, les politiques environnementales, la philosophie etc.</p>
+<p>Quant à l’esprit disciplinaire, il arrive en seconde place et ne se révèle vraiment que lors de <span id="idx-70" class="idx" data-entree="Prompt">prompts</span> plus précis ou encore, lorsque dans les autres outils, l’IA propose l’option du « document de synthèse » où les résultats sont alors présentés en fonction des disciplines abordées mais sans autre référence à d’autres formes d’intelligence. Il faut quitter la zone de discussion de NotebookLM pour accéder au « studio » qui permet une présentation des résultats plus diversifiée que les textes présentés dans la zone « discussion »&nbsp;. C’est en effet dans le studio qu’il est possible de demander une carte mentale, une ligne du temps ou un podcast, formes qui sont plus adaptées à certaines formes d’intelligence. Toutefois, l’outil reste peu transparent quant à l’utilisation des données intégrées.</p>
+<p>Quant à l’esprit créatif, nous sommes plus réservées : l’idée de « jouer »/&nbsp; « challenger » l’outil est bien en amont de ce que son utilisation suscite. Si les options sont riches, elles restent néanmoins peu convaincantes pour nous ouvrir de nouveaux pans de connaissances. Toutefois, l’IA propose d’autres modalités de présentation des connaissances et là c’est déjà un peu plus original (carte mentale, ligne du temps, podcast, vidéo parlée, guide d’étude…) et ouvert à d’autres formes d’intelligences (voir point plus haut). Le fait de pouvoir partager/communiquer le(s) rapport(s) à d’autres personnes, qui peuvent (ou non selon les droits conférés) modifier/enrichir le contenu, font de l’outil une aide concrète pour soutenir <span id="idx-71" class="idx" data-entree="Intelligence collective">l’intelligence collective.</span></p>
+<p>Quant aux deux derniers types d’Esprits mentionnés par Gardner, le Respectueux et <span id="idx-72" class="idx" data-entree="Éthique">l’Éthique,</span> nous ne pouvons, tant dans les résultats obtenus que dans l’utilisation de l’outil, dire les avoir rencontrés spontanément. Il faut à chaque fois relancer la question autour de l’inclusivité ou de <span id="idx-73" class="idx" data-entree="Éthique">l’éthique</span> pour constater <em>in fine</em> que les résultats n’apportent rien de neuf à ce que tout le monde sait déjà. Nous restons donc sur notre faim en ce qui concerne la dimension inclusive et les profils <span id="idx-74" class="idx" data-entree="Inclusion">neurodivergents.</span></p>
+</section>
+<section id="approfondissements-théoriques-deux-enjeux-pour-une-convergence-protectrice-de-lhétérogénéité" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="approfondissements-théoriques-deux-enjeux-pour-une-convergence-protectrice-de-lhétérogénéité">5. Approfondissements théoriques : deux enjeux pour une convergence protectrice de l’hétérogénéité</h2>
+<section id="la-dérive-ontologique-quand-les-savoirs-générés-par-lia-deviennent-sources" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="la-dérive-ontologique-quand-les-savoirs-générés-par-lia-deviennent-sources">5.1. La dérive ontologique : quand les savoirs générés par l’IA deviennent sources</h3>
+<p>Notre expérimentation avec NotebookLM a mis en évidence un risque de transformation des régimes de production et de validation des savoirs. Le contenu traité et généré par l’IA peut lui-même devenir une source (par validation humaine) et rejoindre le corpus des sources validées en amont. En procédant de la sorte, une dérive ontologique s’opère : en permettant aux sources générées par l’IA de devenir l’égale des documents produits par les humains on confère à l’IA le statut d’auteur, sur le même pied que les productions humaines.</p>
+<p>Ce glissement n’est pas anodin. Il touche au cœur de ce Berthelot (1990) appelle les schèmes d’intelligibilité : les cadres qui donnent sens aux faits en les inscrivant dans un système d’explication. Si l’IA produit des sources qui alimentent en retour ses propres raisonnements, le risque est celui d’une circularité épistémique, un régime de validation auto-référentiel où la diversité des savoirs sources se réduit progressivement non par décision délibérée mais par inertie <span id="idx-75" class="idx" data-entree="Algorithme">algorithmique.</span></p>
+<p>Cette dérive est d’autant plus préoccupante dans une perspective de <span id="idx-76" class="idx" data-entree="Management responsable">management responsable.</span> Gardner (2009) alerte sur le fait qu’une IA conçue sans vigilance <span id="idx-77" class="idx" data-entree="Éthique">éthique</span> et respectueuse risque de produire une « fausse <span id="idx-78" class="idx" data-entree="Intelligence collective">intelligence collective</span> » en agrégeant des données, elle peut fabriquer un consensus mou plutôt que de valoriser la confrontation créative et la diversité productive des singularités.</p>
+<p>Comment y répondre ? concrètement cela implique de distinguer clairement dans les dispositifs collaboratifs, les savoirs de provenance humaine et ceux de provenance <span id="idx-79" class="idx" data-entree="Algorithme">algorithmique</span> ; de maintenir des boucles de validation humaine explicites, critiques et non automatisées ; et d’inscrire dans la gouvernance des projets convergents une réflexivité sur la généalogie des sources mobilisées.</p>
+<p>Cette exigence rejoint les travaux en SIC et en design critique sur la nécessité de distinguer les régimes de production des savoirs (Cardon (2015) ; Rouvroy (2013)), de maintenir des dispositifs de validation humaine situés face aux automatisations (Suchman (2007) ; Friedman (2006) ; approches human-in-the-loop), et de développer une réflexivité généalogique sur les sources et leurs <span id="idx-80" class="idx" data-entree="Médiation">médiations</span> (Foucault (1971) ; Haraway (1988) ; Jeanneret (2008)).</p>
+</section>
+<section id="le-design-comme-discipline-réflexive-de-médiation-concevoir-des-espaces-pour-la-pluralité" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="le-design-comme-discipline-réflexive-de-médiation-concevoir-des-espaces-pour-la-pluralité">5.2. Le design comme discipline réflexive de médiation : concevoir des espaces pour la pluralité</h3>
+<p>Comme nous l’avons mentionné plus haut, le design offre des ressources conceptuelles et pratiques pour concevoir des espaces qui permettent la collaboration entre paradigmes hétérogènes, sans réduire cette hétérogénéité à un consensus de façade. Toutefois, notre expérimentation illustre à quel point l’absence d’une conception réflexive se traduit concrètement par des oublis : la <span id="idx-81" class="idx" data-entree="Inclusion">neurodivergence</span> disparaît du fil de la discussion, les esprits respectueux et <span id="idx-82" class="idx" data-entree="Éthique">éthique</span> restent des angles morts, et l’outil impose ses propres logiques d’optimisation à l’insu de l’utilisateur.</p>
+<p>Le <span id="idx-83" class="idx" data-entree="Design!science">design science,</span> tel que mobilisé dans nos travaux, ambitionne de dépasser cette limite. Hevner (2007) le caractérise par trois boucles d’activités : rigueur, pertinence, design, qui impliquent un aller-retour continu entre la conception d’artefacts et leur évaluation dans des contextes réels. Appliqué à la question de la convergence transdisciplinaire, cela signifie concevoir des systèmes de plateformes collaboratives non pas comme des simples contenants neutres, mais comme des « objets-frontières numériques » (au sens de Star et Griesemer (1989)) capables de stabiliser une intelligibilité mutuelle entre communautés épistémiques divergentes, tout en préservant leurs différences productives.</p>
+<p>Les sciences du design apparaissent ainsi comme un espace fécond pour opérer la convergence entre les exigences posées par la pluralité des intelligences et les nécessités d’une action responsable, située et orientée vers le bien commun. Elles participent à une reconfiguration des modes de production des connaissances (Latour, 1999 ; Vial, 2014,2015) en articulant rigueur intellectuelle, créativité et engagement <span id="idx-84" class="idx" data-entree="Éthique">éthique,</span> à l’image des cinq esprits de Gardner. Un design réflexif de la convergence reconnaît que les environnements technologiques peuvent aussi bien amplifier la diversité épistémologique que la réduire : le choix entre ces deux trajectoires est l’enjeu politique et <span id="idx-85" class="idx" data-entree="Éthique">éthique</span> central de la <span id="idx-86" class="idx" data-entree="Co-conception">co-construction</span> numérique.</p>
+</section>
+</section>
+<section id="discussion-trois-tensions-constitutives-dune-recherche-en-cours" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="discussion-trois-tensions-constitutives-dune-recherche-en-cours">6. Discussion : trois tensions constitutives d’une recherche en cours</h2>
+<p>En croisant nos résultats empiriques avec les deux approfondissements théoriques qui précèdent, nous formulons que la convergence transdisciplinaire médiatisée numériquement ne protège pas spontanément l’hétérogénéité des savoirs et des intelligences. Elle requiert une vigilance ontologique sur la généalogie des sources et une conception réflexive des espaces collaboratifs.</p>
+<p>Cette formulation appelle cependant trois clarifications, que nous traitons ici non comme des limites à minimiser mais comme des tensions constitutives du programme de recherche que nous proposons.</p>
+<section id="vers-une-activation-explicite-des-trois-boucles-du-design-science" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="vers-une-activation-explicite-des-trois-boucles-du-design-science">6.1. Vers une activation explicite des trois boucles du design science</h3>
+<p>Nous avons situé nos travaux dans le cadre du <span id="idx-87" class="idx" data-entree="Design!science">design science</span> research (DSR) tel que caractérisé par Hevner et al.&nbsp;(2004) et Hevner (2007) autour de trois boucles d’activités interdépendantes. Il convient d’en préciser l’activation concrète dans notre démarche, afin d’en clarifier la portée et les prolongements.</p>
+<p>La « boucle de pertinence » a été activée dès le cadrage du problème : la question de <span id="idx-88" class="idx" data-entree="Inclusion">l’inclusion</span> des profils <span id="idx-89" class="idx" data-entree="Inclusion">neurodivergents</span> dans les pratiques de <span id="idx-90" class="idx" data-entree="Management responsable">management responsable</span> est, comme nous l’avons établi, non pas un sujet neuf mais un sujet <em>mal résolu</em>. Les pratiques existantes ne l’adressent pas de manière satisfaisante. C’est ce gap entre l’ambition déclarée <span id="idx-91" class="idx" data-entree="Inclusion">d’inclusion</span> et sa traduction réelle dans les artefacts technologiques qui constitue le problème de design au sens de Van Aken (2005).</p>
+<p>La « boucle de rigueur » s’est appuyée sur deux corpus distincts : d’une part, les cadres conceptuels établis (Gardner, Hevner, Jeannin, Berthelot) ; d’autre part, les sources empiriques collectées via NoteBookLM. Cette double base n’est pas anodine : elle nous a précisément permis de <em>mesurer l’écart</em> entre ce que la littérature pose comme exigences d’une IA inclusive et ce que les outils produisent effectivement, constituant ainsi une donnée de recherche à part entière.</p>
+<p>La « boucle de design », enfin, est celle qui reste la plus ouverte à ce stade. Notre expérimentation a produit un premier artefact, non pas un outil, mais un <em>protocole d’interrogation réflexive</em> d’un outil d’IA existant, dont l’évaluation itérative reste à conduire dans d’autres contextes organisationnels. Les pistes tracées dans la section 5 constituent les spécifications fonctionnelles de cet artefact en construction.</p>
+</section>
+<section id="conclusions-partielles-sur-la-compatibilité-entre-management-responsable-et-ia" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="conclusions-partielles-sur-la-compatibilité-entre-management-responsable-et-ia">6.2. Conclusions partielles sur la compatibilité entre management responsable et IA</h3>
+<p>Au terme de cette exploration, nous sommes en mesure d’avancer des conclusions qui, sans prétendre à l’exhaustivité, s’affirment avec netteté sur trois points.</p>
+<p>Premièrement, la compatibilité entre IA et <span id="idx-92" class="idx" data-entree="Management responsable">management responsable</span> n’est pas impossible, mais elle est conditionnelle. Elle suppose que les outils d’IA soient conçus dès leur architecture pour valoriser la divergence cognitive plutôt que pour la réduire à un consensus optimisé. Or, notre expérimentation montre que les outils actuels, même lorsqu’ils sont paramétrables, restent structurellement orientés vers la synthèse homogénéisante. La compatibilité n’est donc pas un état atteignable par simple usage responsable d’outils existants : elle requiert une refonte des logiques de conception.</p>
+<p>Deuxièmement, les intelligences respectueuse et <span id="idx-93" class="idx" data-entree="Éthique">éthique</span> au sens de Gardner constituent les angles morts systématiques des IA actuelles, y compris de celles qui se revendiquent « responsables ». Ce n’est pas un défaut corrigeable à la marge : c’est le symptôme d’une conception fondée sur des métriques de performance qui ne savent pas mesurer l’attention portée à l’autre, la vigilance face aux <span id="idx-94" class="idx" data-entree="Biais">biais,</span> ou la prise en compte des <span id="idx-95" class="idx" data-entree="Temporalité">temporalités</span> longues. Un management véritablement responsable ne peut s’appuyer sur de tels outils sans une instrumentation critique explicite.</p>
+<p>Troisièmement, la <span id="idx-96" class="idx" data-entree="Inclusion">neurodivergence</span> demeure un impensé structurel de l’IA responsable, non par négligence délibérée, mais parce que les cadres d’évaluation dominants <span id="idx-97" class="idx" data-entree="Biais">(biais</span> de genre, <span id="idx-98" class="idx" data-entree="Biais">biais</span> raciaux) n’y incluent pas la diversité cognitive. Combler cet impensé n’est pas seulement une question d’équité : c’est une condition de la robustesse épistémique des systèmes d’IA, qui ne peuvent prétendre à la diversité des savoirs sans intégrer la diversité des modes de pensée qui les produisent.</p>
+</section>
+<section id="distanciation-critique-face-au-risque-de-circularité-épistémique" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="distanciation-critique-face-au-risque-de-circularité-épistémique">6.3. Distanciation critique face au risque de circularité épistémique</h3>
+<p>Un lecteur attentif pourrait légitimement retourner contre notre propre démarche l’alerte formulée en section 5.1 : nous critiquons la circularité épistémique des IA qui s’alimentent de leurs propres productions, mais nous nous appuyons largement sur les synthèses générées par NoteBookLM pour construire nos résultats. Il nous appartient donc de marquer explicitement la distance critique qui structure notre rapport aux outputs de l’outil.</p>
+<p>Trois dispositifs méthodologiques ont encadré cette distanciation. D’abord, nous n’avons jamais traité les synthèses de NoteBookLM comme des résultats de recherche en tant que tels, mais comme des <em>données</em> révélant le comportement de l’outil face à des questions précises. C’est le comportement de l’outil, et non son contenu, qui constitue notre objet d’analyse. Ensuite, chaque synthèse produite par l’IA a été systématiquement confrontée aux cadres conceptuels préétablis (Gardner, Jeannin, Hevner), permettant d’identifier non seulement ce que l’outil produit, mais surtout <em>ce qu’il ne produit pas</em> : les silences, les déplacements de sens, les disparitions progressives de certaines questions. Enfin, aucun des deux approfondissements théoriques de la section 5 ne repose sur du contenu généré par l’IA : ils sont construits à partir des cadres disciplinaires existants, la production de l’IA n’y intervenant qu’à titre d’illustration du phénomène décrit.</p>
+<p>Cette posture de recherche qui mobilise un outil pour observer ses propres limites, sans lui déléguer la production des conclusions, est elle-même une réponse pratique au défi de la circularité épistémique. Elle constitue, en creux, une proposition méthodologique pour tout chercheur souhaitant instrumenter une IA dans une démarche qui prétend à la rigueur critique : il s’agit moins de ne pas utiliser ces outils que de ne jamais en faire des coauteurs silencieux.</p>
+</section>
+</section>
+<section id="bibliographie" class="level2 unnumbered bibliographie">
+<h2 class="unnumbered bibliographie anchored" data-anchor-id="bibliographie">Bibliographie</h2>
+<p>Alcaraz, J. M., Wiktoria Marcinkowska, M., &amp; Thiruvattal, E. (2011). The UN‐Principles for Responsible Management Education: Sharing (and evaluating) information on progress.&nbsp;<em>Journal of Global Responsibility</em>,&nbsp;<em>2</em>(2), 151-169.</p>
+<p>Arruda Filho, N. D. P., Hino, M. C., &amp; Przybylowicz Beuter, B. S. (2019). Including SDGs in the education of globally responsible leaders.&nbsp;<em>International Journal of Sustainability in Higher Education</em>,&nbsp;<em>20</em>(5), 856-870.</p>
+<p>Audebrand, L. K. (2018).&nbsp;<em>Le management responsable: Une approche axiologique</em>. Presses de l’Université Laval.</p>
+<p>Berthelot J-M., (1990) , "L’intelligence du social", P.U.F</p>
+<p>Binder, T., Brandt, E., Ehn, P., &amp; Halse, J. (2011). <em>Design Things</em>. MIT Press.</p>
+<p>Buchanan, R. (1992). Wicked Problems in Design Thinking. <em>Design Issues</em>, 8(2), 5–21.</p>
+<p>Brown, T. (2009).&nbsp;<em>Change by Design: How Design Thinking Creates New Alternatives for Business and Society</em>. HarperBusiness</p>
+<p>Cardon, D. (2015). <em>À quoi rêvent les algorithmes ? Nos vies à l’heure des big data</em>. Seuil.</p>
+<p>Carroll, A. B., Adler, N. J., Mintzberg, H., Cooren, F., Suddaby, R., Freeman, R. E., &amp; Laasch, O. (2020). What are responsible management? A conceptual potluck. In&nbsp;<em>Research handbook of responsible management</em>&nbsp;(pp.&nbsp;56-71). Edward Elgar Publishing.</p>
+<p>Changeux, J.-P. (2004). <em>L’homme neuronal</em>. Odile Jacob.</p>
+<p>Cherif, M., &amp; Lemoine, J.-F. (2019). Design de l’intelligence artificielle et responsabilités de l’organisation.&nbsp;<em>Management &amp; Datascience</em>, 3(2), 45–63.</p>
+<p>Chevalier F., Dejoux C. (2021), Intelligence artificielle et Management des ressources humaines : pratiques d’entreprises, <em>Le numérique et la refondation du système électrique</em>, pp.&nbsp;94-105, Annales des Mines - Enjeux numériques</p>
+<p>Chiapello, È. (2017). La financiarisation des politiques publiques.&nbsp;<em>Mondes en développement</em>,&nbsp;<em>178</em>(2), 23-40.</p>
+<p>Claeyé, F., &amp; Rousseau, A. (2024). Est-ce bien responsable d’enseigner le management responsable en business school?. <em>Management &amp; Avenir-PedagogiA</em>, <em>2</em>(1), 65-86.</p>
+<p>Clegg, S., Pina e Cunha, M., &amp; Berti, M. (2022). Research movements and theorizing dynamics in management and organization studies.&nbsp;<em>Academy of Management Review</em>,&nbsp;<em>47</em>(3), 382-401.</p>
+<p>Dehaene, S. (2014). <em>Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts</em>. Viking.</p>
+<p>De Ridder, M., Durieux, C., &amp; Rousseau, A. (2023). Quelles pratiques managériales pour soutenir un management responsable? Une revue systématique de la littérature. Conférence AIMS, Strasbourg.</p>
+<p>Desbiolles, J. (2019). IA et big data : L’ère de l’entreprise agile et collaborative. [Artificial Intelligence and Big Data: the era of the agile and collaborative enterprise]&nbsp;<em>Revue Française De Comptabilité,&nbsp;</em>(537), 44-45. Retrieved from <a href="https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2" class="uri">https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2</a></p>
+<p>d’Iribarne, A. (2017). L’entreprise libérée et les «talents»: un avènement annonce?.&nbsp;<em>Revue internationale de psychosociologie et de gestion des comportements organisationnels</em>, (56), 247-264.</p>
+<p>Dubois, E., &amp; Rousseau, A. (2013, February). Service science: A service system design science research method?. In&nbsp;<em>International Conference on Exploring Services Science</em>&nbsp;(pp.&nbsp;100-113). Berlin, Heidelberg: Springer Berlin Heidelberg.</p>
+<p>Dupuis, J. C. (2007). La RSE, de la gouvernance de la firme à la gouvernance de réseau.&nbsp;<em>Revue française de gestion</em>,&nbsp;<em>180</em>(11), 159-175.</p>
+<p>Findeli, A. (2001). Rethinking design education for the 21st century: Theoretical, methodological, and ethical discussion.&nbsp;<em>Design Issues</em>, 17(1), 5–17.&nbsp;<a href="https://doi.org/10.1162/07479360152103731" class="uri">https://doi.org/10.1162/07479360152103731</a></p>
+<p>Findeli, A. (2010). Searching for Design Research Questions: Some Conceptual Clarifications. In <em>Proceedings of the Swiss Design Network Symposium</em>.</p>
+<p>Floridi, L. (2014). <em>The Fourth Revolution: How the Infosphere is Reshaping Human Reality</em>. Oxford University Press.</p>
+<p>Foucault, M. (1971). Nietzsche, la généalogie, l’histoire. In <em>Dits et écrits</em> (Vol. 2, pp.&nbsp;136–156). Gallimard. (Texte original publié en 1971)</p>
+<p>Friedman, B., Kahn, P. H., Jr., &amp; Borning, A. (2006). Value sensitive design and information systems. In P. Zhang &amp; D. Galletta (Eds.), <em>Human-Computer Interaction in Management Information Systems: Foundations</em> (pp.&nbsp;348–372). M.E. Sharpe.</p>
+<p>Gardner, H. (2009).&nbsp;<em>Les 5 formes de l’intelligence pour affronter l’avenir</em>&nbsp;(trans. 1re édition). Odile Jacob.</p>
+<p>Godfrey-Smith, P. (2016). <em>Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness</em>. Farrar, Straus and Giroux.</p>
+<p>Haraway, D. (1988). Situated knowledges: The science question in feminism and the privilege of partial perspective. <em>Feminist Studies</em>, 14(3), 575–599. https://doi.org/10.2307/3178066</p>
+<p>Haraway, D. (2020). <em>Vivre avec le trouble.</em> Les Editions Les Mondes à faire<em>.</em></p>
+<p>Hevner, A. R., March, S. T., Park, J., &amp; Ram, S. (2004). Design science in information systems research.&nbsp;<em>MIS Quarterly</em>, 75-105.</p>
+<p>Jeanneret, Y. (2008). <em>Penser la trivialité. Volume 1 : La vie triviale des êtres culturels</em>. Hermès-Lavoisier.</p>
+<p>Jeannin H. (2020) L’émergence du mouvement IA responsable dans les organisations : structuration et enjeux, <em>Intelligence artificielle et communication des organisations</em>, n°2, pp.&nbsp;105-120</p>
+<p>Jelinek M., Romme G., Boland R., (2008), ” Introduction to the special issue: Organization studies as a science for design: Creating collaborative artifacts and research”, <em>Organization Studies</em>, 29(3), pp.&nbsp;317-329</p>
+<p>Josserand, E., &amp; Perret, V. (2000). Logiques et enjeux des pratiques organisationnelles paradoxales.&nbsp;<em>Management international</em>,&nbsp;<em>5</em>(1), 31-44.</p>
+<p>Kemp, R., &amp; Loorbach, D. (2006). Transition management: a reflexive governance approach. In&nbsp;<em>Reflexive governance for sustainable development</em>. Edward Elgar Publishing.</p>
+<p>Koenig G., Vandangeon-Derumez I., Marty M-C., Auroy Y., Dumond J-P. (2016) Le respect des règles élémentaires : enjeu d’un management dialogique, habilitant et disciplinant, Revue <em>M@n@gement</em>/1 (Vol. 19), pages 1 à 45</p>
+<p>Laasch, O., &amp; Conaway, R. N. (2015).&nbsp;<em>Principles of responsible management:: glocal sustainability, responsibility, ethics</em>. Cengage.</p>
+<p>Latour, B. (1999). Politiques de la nature. Comment faire entrer les sciences en démocratie ? Ed. La Découverte</p>
+<p>Luo BN, Tang Y, Chen EW, Li S and Luo D (2020) Corporate Sustainability Paradox Management: A Systematic Review and Future Agenda. Front. Psychol. 11:57922. doi: 10.3389/fpsyg.2020.579272</p>
+<p>Martinet, A. C. (2008). 50 ans de recherche en stratégie: normalisation ou pluralisme épistémologique?.&nbsp;<em>Finance Contrôle Stratégie</em>,&nbsp;<em>11</em>, 39-66.</p>
+<p>Mohrman S.A, (2007), “Having relevance and impact: The benefits of integrating the perspectives of design science and organizational development”, <em>Journal of Applied Behavioural Science</em>, 43 (1), pp.&nbsp;12-22</p>
+<p>Peffers K., Tuunanen T., Rothenberger M., Chatterjee S., (2008), “A Design Science Research Methodology for Information Systems Research”, Journal of Management Information Systems, 24(3), pp 45-77</p>
+<p>Rouvroy, A., &amp; Berns, T. (2013). Gouvernementalité algorithmique et perspectives d’émancipation. <em>Réseaux</em>, 177(1), 163–196. https://doi.org/10.3917/res.177.0163</p>
+<p>Russell, S., &amp; Norvig, P. (2021). <em>Artificial Intelligence: A Modern Approach</em> (4th ed.). Pearson.</p>
+<p>Smith, W. K., Lewis, M. W., Jarzabkowski, P., &amp; Langley, A. (Eds.). (2017).&nbsp;<em>The Oxford handbook of organizational paradox</em>. Oxford University Press.</p>
+<p>Star, S. L., &amp; Griesemer, J. R. (1989). Institutional ecology, ‘translations’ and boundary objects: Amateurs and professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39. <em>Social Studies of Science,</em> 19(3), 387–420. <a href="https://doi.org/10.1177/030631289019003001" class="uri">https://doi.org/10.1177/030631289019003001</a></p>
+<p>Suchman, L. (2007). <em>Human-Machine Reconfigurations: Plans and Situated Actions</em> (2nd ed.). Cambridge University Press.</p>
+<p>Tremblay, D.-G., Psyché, V. et Yagoubi, A (2023). La mise en œuvre de l’IA dans les</p>
+<p>organisations est-elle compatible avec une société éthique? <em>Ad Machina</em>, 7(1), 166-187.</p>
+<p><a href="https://doi.org/10.1522/radm.no7.1663" class="uri">https://doi.org/10.1522/radm.no7.1663</a></p>
+<p>Trewavas, A. (2005). Green plants as intelligent organisms. <em>Trends in Plant Science</em>, 10(9), 413–419.</p>
+<p>Tomasello, F. (2016), <em>A natural history of human morality</em>. Cambridge, MA: Harvard University Press.</p>
+<p>Van Aken, J. E. (2005). Management research as a design science: Articulating the research products of mode 2 knowledge production in management.&nbsp;<em>British journal of management</em>,&nbsp;<em>16</em>(1), 19-36.</p>
+<p>Vial, S. (2014). <em>L’être et l’écran. Comment le numérique change la perception</em>. PUF.</p>
+<p>Vial, S. (2015). Qu’est-ce que les sciences du design ? <em>Sciences du Design</em>, 1, 22-36.</p>
+<p>Vial, S., &amp; Findeli, A. (2015). Les sciences du design : introduction et perspectives.&nbsp;<em>Sciences du Design</em>, 1, 11–25.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>L’analyse de controverses est quant à elle une&nbsp;méthode de clarification des arguments, en amont de toute position « pour » ou « contre ». Elle permet d’aboutir à une description documentée des arguments présentés à l’appui des différentes réponses envisageables. Elle ne vise pas à prendre parti sur le choix des réponses mais à identifier des points de vue différents, en décrivant de façon documentée leurs arguments.&nbsp;(CESE, 2024).<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copié");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copié");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapitres/03-bonu.html" class="pagination-link" aria-label="Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Un design sonore organisationnel : l’annonce du SAMU de Saint-Étienne</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapitres/05-duque-buitrago.html" class="pagination-link" aria-label="Éthique située pour le co-design d’algorithmes">
+        <span class="nav-page-text"><span class="chapter-title">Éthique située pour le co-design d’algorithmes</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
