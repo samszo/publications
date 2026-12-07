@@ -250,15 +250,15 @@ Cette recherche ouvre plusieurs chantiers méthodologiques et appliqués au sein
 
 ## Bibliographie sélective
 
-- **Balpe, Jean-Pierre.** (1986). *Initiation à la génération de textes en langue naturelle : exemples de programmes en Basic*. Paris : Eyrolles \[12\].
-- **Balpe, Jean-Pierre.** (1990). *Hyperdocuments : hypertextes, hypermédias*. Paris : Eyrolles \[12\].
-- **Balpe, Jean-Pierre.** (1999). *La toile*. Paris : Éditions Cylibris \[12\].
-- **Balpe, Jean-Pierre.** (2000). *Production de sens et informatique*. Université de tous les savoirs (UTLS) \[2, 12\].
-- **Balpe, Jean-Pierre.** (2001). « Le livre est tout le problème... ». *Document numérique*, 5(1-2), 9-15 \[2, 13\].
-- **Balpe, Jean-Pierre.** (2021). « Pour une littérature anoptique ». *Hybrid*, n°7 \[2, 13\].
-- **Card, Stuart K., Mackinlay, J. D., & Shneiderman, B.** (1999). *Readings in Information Visualization: Using Vision to Think*. Morgan Kaufmann \[25\].
-- **Reyes, Everardo, Szoniecky, Samuel, & Balpe, Jean-Pierre.** (2016). "Generative Stein Poems". *Extended Proceedings of the 27th ACM conference on Hypertext and Hypermedia (Hypertext'16)* \[16\].
-- **Saemmer, Alexandra.** (2023). « Écrire avec les modèles de l'esprit encodés dans les dispositifs numériques ». *Sens public* \[17\].
-- **Szoniecky, Samuel.** (2020). *Ecosystèmes d'information et design des connaissances*. Paris : Hermès Science - Lavoisier.
-- **Szoniecky, Samuel, Hachour, Hakim, & Bouhaï, Nasreddine.** (2011). « Générateur hypertextuel pour l'interprétation des médias sociaux dans une topologie sémantique ». *Les Cahiers du numérique*, 7(3-4), 93-121 \[17\].
-- **Szoniecky, Samuel.** (2025). *Des générateurs chaotiques aux IA génératives*. ConfErrance / Colloque international Jean-Pierre Balpe, (méta-)auteur : l'écriture infinie, Université Paris 8 \[1, 18\].
+-   **Balpe, Jean-Pierre.** (1986). *Initiation à la génération de textes en langue naturelle : exemples de programmes en Basic*. Paris : Eyrolles \[12\].
+-   **Balpe, Jean-Pierre.** (1990). *Hyperdocuments : hypertextes, hypermédias*. Paris : Eyrolles \[12\].
+-   **Balpe, Jean-Pierre.** (1999). *La toile*. Paris : Éditions Cylibris \[12\].
+-   **Balpe, Jean-Pierre.** (2000). *Production de sens et informatique*. Université de tous les savoirs (UTLS) \[2, 12\].
+-   **Balpe, Jean-Pierre.** (2001). « Le livre est tout le problème... ». *Document numérique*, 5(1-2), 9-15 \[2, 13\].
+-   **Balpe, Jean-Pierre.** (2021). « Pour une littérature anoptique ». *Hybrid*, n°7 \[2, 13\].
+-   **Card, Stuart K., Mackinlay, J. D., & Shneiderman, B.** (1999). *Readings in Information Visualization: Using Vision to Think*. Morgan Kaufmann \[25\].
+-   **Reyes, Everardo, Szoniecky, Samuel, & Balpe, Jean-Pierre.** (2016). "Generative Stein Poems". *Extended Proceedings of the 27th ACM conference on Hypertext and Hypermedia (Hypertext'16)* \[16\].
+-   **Saemmer, Alexandra.** (2023). « Écrire avec les modèles de l'esprit encodés dans les dispositifs numériques ». *Sens public* \[17\].
+-   **Szoniecky, Samuel.** (2020). *Ecosystèmes d'information et design des connaissances*. Paris : Hermès Science - Lavoisier.
+-   **Szoniecky, Samuel, Hachour, Hakim, & Bouhaï, Nasreddine.** (2011). « Générateur hypertextuel pour l'interprétation des médias sociaux dans une topologie sémantique ». *Les Cahiers du numérique*, 7(3-4), 93-121 \[17\].
+-   **Szoniecky, Samuel.** (2025). *Des générateurs chaotiques aux IA génératives*. ConfErrance / Colloque international Jean-Pierre Balpe, (méta-)auteur : l'écriture infinie, Université Paris 8 \[1, 18\].
