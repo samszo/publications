@@ -2,6 +2,10 @@
 
 ::: {.auteurs}
 Balkis ELLOUZE
+
+CES Lab - Computer & Embedded Systems
+ISAMS
+Université de Sfax - University of Sfax
 :::
 
 ::: {.resume}
@@ -12,16 +16,20 @@ Balkis ELLOUZE
 Nous interrogerons également les limites et les tensions de ces processus : comment articuler les temporalités du design et celles du soin ? Comment faire dialoguer expertise médicale, technique et vécus subjectifs ? Enfin, nous discuterons en quoi ces démarches peuvent contribuer à redéfinir l’intelligence dans les technologies de santé, non comme une simple optimisation fonctionnelle, mais comme une capacité à relier, à inclure et à prendre soin.
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** design participatif, santé numérique, co-conception, intelligence située, artefacts encapacitants
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** With the rise of so-called “smart” technologies in the health sector (connected devices, remote monitoring platforms, medical AI), design is often called upon to facilitate the adoption of these innovations. Yet these systems are very often designed “for” patients rather than with them. This paper proposes to rethink the notion of intelligence not as an autonomous technological property, but as the result of a collective design process in which the experiential knowledge of users (patients, carers, health professionals) is fully integrated.
+
+Through the analysis of participatory design projects carried out in the field of digital health, we explore how co-design allows a situated intelligence to emerge, distributed among human and non-human actors. These approaches, rooted in empathy, listening and negotiation, make it possible to design empowering artefacts that are closer to real needs and contexts of use.
+
+We also examine the limits and tensions of these processes: how can the temporalities of design be reconciled with those of care? How can medical and technical expertise be brought into dialogue with subjective experience? Finally, we discuss how these approaches can help redefine intelligence in health technologies, not as mere functional optimisation, but as a capacity to connect, to include and to care.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Participatory design, digital health, co-design, situated intelligence, empowering artefacts
 :::
 
 ## 1. Introduction {.unnumbered}

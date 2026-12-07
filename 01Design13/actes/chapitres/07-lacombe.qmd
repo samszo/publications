@@ -2,6 +2,9 @@
 
 ::: {.auteurs}
 Eric LACOMBE
+
+Centre de Recherche sur les Sociétés et Environnements en Méditerranées (CRESEM)
+Médiation, Information, Communication, Art (MICA)
 :::
 
 ::: {.resume}
@@ -10,16 +13,18 @@ Eric LACOMBE
 Un premier travail collaboratif, initié en 2023 et mobilisant plus de 60 personnes, a permis de réaliser le **Cadre de Gestion de l’ORE**. Parmi les 39 actions, 2 projets : 1. La conception et mise en œuvre d’un **archéo-jardin** pour transmettre des savoirs sur les vestiges archéologiques enfouis et sensibiliser les visiteurs à la protection de la biodiversité, 2. le prototypage d’un **Laboratoire d’Espeyrance**, au fonctionnement pluridisciplinaire pour accélérer les projets, expérimenter des solutions et essaimer.
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** intelligence collective, méthode T!O, obligation réelle environnementale, archéo-jardin, biodiversité, patrimoine
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** The Centre National du Microfilm et de la Numérisation (CNMN, the French national microfilm and digitisation centre) is the first cultural institution to have signed, in 2022, an Environmental Real Obligation (ORE) agreement, a land-based environmental protection scheme that commits it for 50 years to taking living things into account in each of its actions. The CNMN is a heritage site which, in addition to the microfilm conservation silo and a photographic laboratory, includes a museum made up of the château and its outbuildings, among them an **archaeological reserve**.
+
+A first collaborative effort, launched in 2023 and involving more than 60 people, produced the **ORE Management Framework**. Among its 39 actions are two projects: 1. the design and implementation of an **archaeo-garden** to pass on knowledge about buried archaeological remains and raise visitors’ awareness of biodiversity protection; 2. the prototyping of a **Laboratoire d’Espeyrance**, operating in a multidisciplinary way to speed up projects, experiment with solutions and spread them.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Collective intelligence, T!O method, environmental real obligation, archaeo-garden, biodiversity, heritage
 :::
 
 Le Centre National du Microfilm et de la Numérisation (CNMN-Château d’Espeyran) est la première institution culturelle à avoir signé, en 2022, une convention d’Obligation Réelle Environnementale (ORE), dispositif foncier de protection de l’environnement qui l’engage pour 50 ans à prendre en compte le vivant dans chacune de ses actions, en intégrant le questionnement du rapport nature-culture (Descola, 2005) et en mobilisant l’intelligence collective. Le CNMN-Château d’Espeyran est un site patrimonial qui comporte en plus du silo de conservation des microfilms et d’un laboratoire photographique, un musée, constitué par le château et ses dépendances, dont une *réserve archéologique*.
@@ -183,72 +188,59 @@ Malgré l’apparent succès de cette expérimentation, dont nous avons noté de
 
 ## Bibliographie {.unnumbered .bibliographie}
 
--   Acosta, A. (2014). *Le Buen Vivir*. Utopia.
--   Aït-Touati F., Arènes A., Grégoire A. (2019). *Terra Forma, Manuel de cartographies potentielles*. B42.
--   Alexander C. (2002). *The Nature of Order, The Phenomenon of Life*. CFES.
--   Barruol G., Py M. (1978). « Recherches récentes sur la ville antique d’Espeyran à Saint-Gilles-du-Gard ». *Revue archéologique de Narbonnaise*. Tome 11, p. 19-100.\
+Acosta, A. (2014). *Le Buen Vivir*. Utopia.
+Aït-Touati F., Arènes A., Grégoire A. (2019). *Terra Forma, Manuel de cartographies potentielles*. B42.
+Alexander C. (2002). *The Nature of Order, The Phenomenon of Life*. CFES.
+Barruol G., Py M. (1978). « Recherches récentes sur la ville antique d’Espeyran à Saint-Gilles-du-Gard ». *Revue archéologique de Narbonnaise*. Tome 11, p. 19-100.\
     [*https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023*](https://www.persee.fr/doc/ran_0557-7705_1978_num_11_1_1023)
--   Bertrand G., Favard M., dir. (2014). *Poïetique du design, Vers des nouveaux paradigmes de la conception ?* L’Harmattan.
--   Bridle J. (2023), *Toutes les intelligences du monde*. Seuil.
--   Browayes C. (2019). *La matérialité à l’ère digitale. L’humain connecté à la matière*. PUG.
--   Chaudhary Y., Penn J. (2024). « Beware the Intention Economy: Collection and Commodification of Intent via Large Language Models ». *HDSR, Harvard Data Science Review*. MIT Press.\
+Bertrand G., Favard M., dir. (2014). *Poïetique du design, Vers des nouveaux paradigmes de la conception ?* L’Harmattan.
+Bridle J. (2023), *Toutes les intelligences du monde*. Seuil.
+Browayes C. (2019). *La matérialité à l’ère digitale. L’humain connecté à la matière*. PUG.
+Chaudhary Y., Penn J. (2024). « Beware the Intention Economy: Collection and Commodification of Intent via Large Language Models ». *HDSR, Harvard Data Science Review*. MIT Press.\
     [*https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1*](https://hdsr.mitpress.mit.edu/pub/ujvharkk/release/1)
--   CIDL, Collective Intelligence Design Lab (2021). *Supermind Design Primer*. MIT CCI, Center for Collective Intelligence.
--   Collard Dutilleul F., Negrutiu, I., Hamant, O. (2023). *Manifeste pour une santé commune.* Utopia.
--   Da Empoli G. (2019). *Les ingénieurs du chaos*. Gallimard.
--   De Ceglie, A. , Pelissier, C., Moutouh J.-A. (2024). *Quand le numérique amène l’apprenant à se construire une orientation au quotidien : un modèle théorique, des cartes heuristiques et des graphes pour aider à s’orienter.* Ludovia 21, Ax-les-Thermes.
--   Descola P. (2005). *Par-delà nature et culture*. Gallimard.
--   Estivals R. (2003). *Théorie générale de la schématisation, tome 2. Sémiotique du schéma*. L’Harmattan.
--   FNH, Fondation pour la Nature et l’Homme (2015). *Démocratie Participative : guide des outils pour agir*. [*https://www.fnh.org/guide-democratie-participative/*](https://www.fnh.org/guide-democratie-participative/)
--   Frechin J.-L. (2024). *Le design des choses à l’heure du numérique et de l’intelligence artificielle*. Fyp.
--   Guillaud H. (2025). « De la matérialisation des données ». Blog *Dans les Algorithmes*. [*https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/*](https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/)
--   Guillaud H. (2025). « Design vs IA, la grande rivalité »*.* Blog *Dans les algorithmes*.\
+CIDL, Collective Intelligence Design Lab (2021). *Supermind Design Primer*. MIT CCI, Center for Collective Intelligence.
+Collard Dutilleul F., Negrutiu, I., Hamant, O. (2023). *Manifeste pour une santé commune.* Utopia.
+Da Empoli G. (2019). *Les ingénieurs du chaos*. Gallimard.
+De Ceglie, A. , Pelissier, C., Moutouh J.-A. (2024). *Quand le numérique amène l’apprenant à se construire une orientation au quotidien : un modèle théorique, des cartes heuristiques et des graphes pour aider à s’orienter.* Ludovia 21, Ax-les-Thermes.
+Descola P. (2005). *Par-delà nature et culture*. Gallimard.
+Estivals R. (2003). *Théorie générale de la schématisation, tome 2. Sémiotique du schéma*. L’Harmattan.
+FNH, Fondation pour la Nature et l’Homme (2015). *Démocratie Participative : guide des outils pour agir*. [*https://www.fnh.org/guide-democratie-participative/*](https://www.fnh.org/guide-democratie-participative/)
+Frechin J.-L. (2024). *Le design des choses à l’heure du numérique et de l’intelligence artificielle*. Fyp.
+Guillaud H. (2025). « De la matérialisation des données ». Blog *Dans les Algorithmes*. [*https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/*](https://danslesalgorithmes.net/2025/04/22/de-la-materialisation-des-donnees/)
+Guillaud H. (2025). « Design vs IA, la grande rivalité »*.* Blog *Dans les algorithmes*.\
     [*https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/*](https://danslesalgorithmes.net/2025/09/09/design-vs-ia-la-grande-rivalite/)
--   Hamant O. (2022). *La Troisième Voie du vivant*. Odile Jacob.
--   Harvey P.L. (2006). « Design communautique et coopération organisationnelle », *Intelligence collective*. Presses des Mines. p.81-107.
--   Karaki S. (2025) « Le social est incalculable », interview de H. Guillaud. Blog *Dans les algorithmes*.\
+Hamant O. (2022). *La Troisième Voie du vivant*. Odile Jacob.
+Harvey P.L. (2006). « Design communautique et coopération organisationnelle », *Intelligence collective*. Presses des Mines. p.81-107.
+Karaki S. (2025) « Le social est incalculable », interview de H. Guillaud. Blog *Dans les algorithmes*.\
     [*https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/*](https://danslesalgorithmes.net/2025/05/06/samah-karaki-le-social-est-incalculable/)
--   Lacombe, E. (2016). Sous les algorithmes, des « Graines d’Information » : ouvrir le design numérique à un réseau d’acteurs du tourisme, *Sciences du Design*, n° 4, p.51-62.
--   Lacombe, E. (2021). Transformation numérique des organisations en réseau : les potentiels d’une schématisation dynamique de l’information. *Thèse*. Université Bordeaux-Montaigne.
--   Lacombe, E. (2023). « Vers un langage pour exprimer la complexité, Exemple d’usage, l’analyse des relations entre l’individu et le groupe », *Langage et pensée complexe*, *LHUMAINE*, n°2.
--   Lacombe, E., Lukas, D., Durost, S. (2024). « The transformation of an archaeological community and its resulting representations in the context of the co-development of open Archaeological Information Systems ». *Peer Community In Archeology*, CAA 50, Amsterdam.
--   Lacombe E. (2024). « Les sens du code. La formidable métamorphose numérique ». *Engagement(s) et citoyenneté(s) numériques*. Presses des Mines. p.131-150.
--   Lévy P. (1990). *Les technologies de l’intelligence. L’avenir de la pensée à l’ère informatique*. Seuil.
--   Lupasco, S. (1951). *Le principe d’antagonisme et la logique de l’énergie.* Hermann.
--   Macy J. (2021). Ecopsychologie pratique et rituels pour la Terre. Revenir à la vie. Souffle d’Or.
--   Malone T. , Bernstein M. (2015). *Handbook of Collective Intelligence*. MIT Press.
--   Malone T. (2018). *Superminds*. *The Surprising Power of People and Computers Thinking Together.* MIT Press.
--   Meadows D., Meadows D., Randers J. (2017). *Les limites à la croissance (dans un monde fini)*. Rue de l’échiquier.
--   Marsan C., Simon M., Lavens J., Chapelle G., Saint Girons S., Gérard T. E. Julien E (2014). *L’intelligence collective. Co-créons en conscience le monde de demain*. Yves Michel.
--   Morel C. (2002). *Les décisions absurdes*. Gallimard.
--   Pélissier, C. , Lacombe, E. , Moutouh, J.-A. (2023). Comment accompagner l’individu dans une démarche réflexive pour un choix de parcours de formation ? Colloque individu et formation, une relation en complexité, INSPE Bourgogne, Dijon.
--   Starhawk (2015). *Rêver l’obscur. Femmes, magie et politique*. Cambourakis.
--   Valéry P. (2011). *Le bilan de l’intelligence*. Allia.
+Lacombe, E. (2016). Sous les algorithmes, des « Graines d’Information » : ouvrir le design numérique à un réseau d’acteurs du tourisme, *Sciences du Design*, n° 4, p.51-62.
+Lacombe, E. (2021). Transformation numérique des organisations en réseau : les potentiels d’une schématisation dynamique de l’information. *Thèse*. Université Bordeaux-Montaigne.
+Lacombe, E. (2023). « Vers un langage pour exprimer la complexité, Exemple d’usage, l’analyse des relations entre l’individu et le groupe », *Langage et pensée complexe*, *LHUMAINE*, n°2.
+Lacombe, E., Lukas, D., Durost, S. (2024). « The transformation of an archaeological community and its resulting representations in the context of the co-development of open Archaeological Information Systems ». *Peer Community In Archeology*, CAA 50, Amsterdam.
+Lacombe E. (2024). « Les sens du code. La formidable métamorphose numérique ». *Engagement(s) et citoyenneté(s) numériques*. Presses des Mines. p.131-150.
+Lévy P. (1990). *Les technologies de l’intelligence. L’avenir de la pensée à l’ère informatique*. Seuil.
+Lupasco, S. (1951). *Le principe d’antagonisme et la logique de l’énergie.* Hermann.
+Macy J. (2021). Ecopsychologie pratique et rituels pour la Terre. Revenir à la vie. Souffle d’Or.
+Malone T. , Bernstein M. (2015). *Handbook of Collective Intelligence*. MIT Press.
+Malone T. (2018). *Superminds*. *The Surprising Power of People and Computers Thinking Together.* MIT Press.
+Meadows D., Meadows D., Randers J. (2017). *Les limites à la croissance (dans un monde fini)*. Rue de l’échiquier.
+Marsan C., Simon M., Lavens J., Chapelle G., Saint Girons S., Gérard T. E. Julien E (2014). *L’intelligence collective. Co-créons en conscience le monde de demain*. Yves Michel.
+Morel C. (2002). *Les décisions absurdes*. Gallimard.
+Pélissier, C. , Lacombe, E. , Moutouh, J.-A. (2023). Comment accompagner l’individu dans une démarche réflexive pour un choix de parcours de formation ? Colloque individu et formation, une relation en complexité, INSPE Bourgogne, Dijon.
+Starhawk (2015). *Rêver l’obscur. Femmes, magie et politique*. Cambourakis.
+Valéry P. (2011). *Le bilan de l’intelligence*. Allia.
 
-[*https://cci.mit.edu/research/cidesignlab/*](https://cci.mit.edu/research/cidesignlab/)
 
-*ibid*.
+[^07-1]:[*https://cci.mit.edu/research/cidesignlab/*](https://cci.mit.edu/research/cidesignlab/)
 
-[*https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence*](https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence)
+[^07-2]:*ibid*.
 
-Si ce découpage évoque la théorie CK de l’équipe d’Armand Hatchuel, sa genèse et son usage s’en différencient.
+[^07-3]:[*https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence*](https://www.undp.org/acceleratorlabs/smarter-together/what-collective-intelligence)
 
-[*https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva*](https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva)
+[^07-4]:Si ce découpage évoque la théorie CK de l’équipe d’Armand Hatchuel, sa genèse et son usage s’en différencient.
 
-Critères : projet terminé dans les délais, les budgets et avec les résultats escomptés.
+[^07-5]:[*https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva*](https://geoconfluences.ens-lyon.fr/glossaire/ager-saltus-et-silva)
 
-Considérée comme une des meilleures du monde : https://www.topuniversities.com/world-university-rankings/2024
+[^07-6]:Critères : projet terminé dans les délais, les budgets et avec les résultats escomptés.
 
-[^07-1]:
-
-[^07-2]:
-
-[^07-3]:
-
-[^07-4]:
-
-[^07-5]:
-
-[^07-6]:
-
-[^07-7]:
+[^07-7]:Considérée comme une des meilleures du monde : https://www.topuniversities.com/world-university-rankings/2024

@@ -2,6 +2,8 @@
 
 ::: {.auteurs}
 Fanny MACÉ
+
+Département d’Études Françaises - Langue et Linguistique, Université Concordia, Canada
 :::
 
 ::: {.resume}
@@ -10,16 +12,18 @@ Fanny MACÉ
 À la croisée de la cognition distribuée (Conein, 2004), de la linguistique appliquée et de la didactique des langues secondes et tierces, nous proposons une approche située de l’intelligence hybride, où la créativité, l’intelligence émotionnelle et l’expressivité sont au cœur de pratiques pédagogiques multilingues. Dans une perspective inspirée par les travaux de Suchman (2007) et Dellermann et al. (2021), nous explorerons les reconfigurations possibles des rôles humains et machinés dans des environnements d’enseignement-apprentissage-évaluation où les frontières entre planification, interaction et improvisation se redessinent. Ce cadre s’appuie également sur la notion d'**intelligence collective** (Lévy, 2013), comprise non comme une accumulation de compétences, mais plutôt comme une co-présence dynamique de subjectivités en interaction --- humaines et non humaines.
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** IA générative, didactique des langues, créativité, intelligence hybride, cognition distribuée, intelligence collective
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** Rather than fearing it, let us ask ourselves: what if generative artificial intelligence were ultimately to become a full partner in creative processes in the teaching, learning and assessment of second and additional languages (L2+)? This paper is rooted in a critical reflection on the hybridity between human and machine, examining not only the technological and ethical dimensions of this relationship, but also its affective, aesthetic and epistemic implications.
+
+At the crossroads of distributed cognition (Conein, 2004), applied linguistics and the teaching of second and additional languages, we propose a situated approach to hybrid intelligence, in which creativity, emotional intelligence and expressiveness lie at the heart of multilingual teaching practices. From a perspective inspired by the work of Suchman (2007) and Dellermann et al. (2021), we explore possible reconfigurations of human and machine roles in teaching, learning and assessment environments where the boundaries between planning, interaction and improvisation are being redrawn. This framework also draws on the notion of **collective intelligence** (Lévy, 2013), understood not as an accumulation of skills, but rather as a dynamic co-presence of interacting subjectivities, both human and non-human.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Generative AI, language teaching, creativity, hybrid intelligence, distributed cognition, collective intelligence
 :::
 
 ## 1. Introduction : Repenser la pédagogie à l’ère de l’IA générative {.unnumbered}

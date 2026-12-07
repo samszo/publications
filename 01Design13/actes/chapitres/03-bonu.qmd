@@ -2,6 +2,7 @@
 
 ::: {.auteurs}
 Bruno BONU
+LHUMAIN - Langages HUmanités Médiations Apprentissages Interactions Numérique
 :::
 
 ::: {.resume}
@@ -14,12 +15,14 @@ L’annonce joue un rôle (entre autres) dans la constitution d’une « zone d
 **Mots-clés.** SAMU, Interaction, Objets Sonores, Organisation, Écologie de l’action
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** The recorded reception message that answers emergency calls to the SAMU (French emergency medical service) is an interactional and organisational object that delegates the service’s first reception to technology. It marks the start of the process of receiving, assessing and handling a medical emergency. Although often overlooked in research on interaction, this moment nonetheless holds an important place in the opening sequence of an emergency call. We examine it using corpora recorded during calls to the SAMU of Saint-Étienne, as part of a multi-year collaboration with the managers and teams of this service.
+
+Among other things, the announcement contributes to constituting a “waiting zone” for incoming calls, through a dual temporal orientation of the message, both retrospective and prospective. This paper examines how this structuring entity, which our proposal seeks to help define, unfolds and is established. The perception of waiting is asymmetrical. Callers know that they are waiting in a queue and that efforts are being made to take their call, but at no point do they know their position relative to other callers, except when the call is picked up at the other end of the line by the first responder, the medical regulation assistant (ARM). For operators and practitioners, by contrast, the announcement constitutes the “queue” as a “concrete organisational entity” (Goodwin & Goodwin, 1997), materially anchored (Hutchins, 2005) in professional activity and in the spatial environment of the Centre 15, by means of screens in the room. As a result, the queue has effects on the clinical telephone enquiry conducted by the regulating physician (MR). Moreover, the announcement follows the organisational changes of the SAMU; in particular, it adapts to the arrival of the Healthcare Access Service (SAS), intended to prioritise life-threatening emergencies and to respond to other health requests.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** SAMU (French emergency medical service), interaction, sound objects, organisation, ecology of action
 :::
 
 ## Introduction {.unnumbered}
@@ -44,7 +47,7 @@ L’annonce est un objet interactionnel et organisationnel délégué à la tech
 
 ![Figure1 : Annonce au SAMU de Saint-Etienne enregistré en 2018 (avant le SAS, commencé en 2021)](images/03-bonu/Pictures/1000000100000567000002F0342FB3B1.png){width="100%" fig-align="center"}
 
-La « zone d’attente »
+## La « zone d’attente »
 
 La première partie de l’annonce au SAMU est rétrospective (jusqu’à la l.3). Le message traite de manière temporaire l’action que l’appelant accompli. Il constitue la paire avec l’interpellation constitué par la sonnerie (Schegloff 1988) : « An:{sonnerie +sigle} » (l.1). La prise en compte de l’appel par le serveur informatique constitue une pré-réponse organisationnelle. Les séquences d’ouverture téléphonique sont produites par les participants avec une orientation vers le principe de continuité. Il s’agit bien de Paires Adjacentes, des unités de deux tours, liés par une relation forte, en principe autonomes. Ils établissent ainsi un principe cognitif de base qui permet de produire et de reconnaître ces tours comme « appariés » et interdépendants. Dans l’échange téléphonique néanmoins, elles projettent obligatoirement une ou plusieurs autres séquences. De plus, c’est un élément appartenant à notre culture technologique qui nous signale que nous entrons dans une « zone d’attente » (souvent accompagnée de musique) avant de recevoir une réponse à une demande à une organisation, pour obtenir une information, un service ou un bien.
 
@@ -68,7 +71,7 @@ Les lignes de 7 à 9 matérialisent l’attente potentielle avec une quantificat
 
 Cette action indiquerait une potentielle « première position » pour l’appelant (qui pourrait signifier pour lui la sortie de la zone d’attente) ce qui sera confirmé (ou infirmé) par la suite de l’échange, puisque au moins un autre interlocuteur sera éventuellement sollicité, lors de l’enquête clinique téléphonique, soit le MR dans le cas d’urgences vitales, soit la Permanence De Soins (PDS) pour la médecine de ville.
 
-La « file d’attente »
+## La « file d’attente »
 
 En revanche, pour les opérateurs et praticiens l’appariement entre la sonnerie et l’annonce contribue à constituer la file d’attente comme une « entité organisationnelle pertinente » (Goodwin & Goodwin 1997 : 132 et suiv.) ancrée cognitivement et matériellement (Hutchins 2005) dans l’activité professionnelle et dans l’environnement spatial du Centre 15. En fait l’annonce relie l’appel singulier à des schémas organisationnels plus larges, comme le fonctionnement du SAMU (Latour 1986). Cette matérialisation apparaît clairement sur les écrans disponibles dans la salle d’écoute. Sont affichées les différentes chronologies de réponse. De plus est proposée une quantification de certains aspects du service. En fait, l’écran montre différentes formes de mathématisation du flux continu de la « file d’attente » temporalisée et perçue par le personnel sanitaire, ainsi que celle plus générique de l’activité du Centre 15, dans ses différentes temporalités[^03-6]. Ces dernières sont organisées suivant deux formes principales concernant des périodes temporelles glissantes, partant donc du moment actuel de la vision de l’écran : les douze dernières heures (Image 6, les deux encadrés à gauche et au centre de l’écran), une forme intermédiaire (le tableau au centre droite) et la dernière heure (les deux bandeaux dans la partie haute)**.**
 
@@ -107,7 +110,9 @@ Nous avons ainsi étudié la « ...'forme organisationnelle hybride' » (Heath
  *du principe de la \"file d’attente\" comme d’un \"blended space\"*
 
 Le message suit à la fois l’innovation technologique et le changement organisationnel. Il est ainsi destiné à s’adapter aux transformations inhérentes à l’arrivée du Service d’Accès aux Soins. Ainsi, il est nécessaire de continuer à examiner aussi bien les interactions, dans la prise en compte de l’attente, dans l’enquête téléphonique clinique que ces artefacts « destinés à fournir des informations pour les actions à venir en dirigeant l’attention vers le social, l’interactionnel et le contingent. » (Heath, Knoblauch & Luff 2000 : 303).
+
 ## Bibliographie {.unnumbered .bibliographie}
+
 Button, G. (1990). On member’s time. *Réseaux. Communication-Technologie-Société*, *8*(1), 161-182.
 
 Gardner, H. (2015). The theory of multiple intelligences 1. In *Handbook of Educational Ideas and Practices (Routledge Revivals)* (pp. 930-938). Routledge.

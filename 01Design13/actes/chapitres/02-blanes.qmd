@@ -1,7 +1,12 @@
 # Design de l’intelligence - l’espacentre - labyrinthe cognitif et IA
 
 ::: {.auteurs}
-Christian BLANES et Christelle LEMAIRE
+Christian BLANES (1, 2, 3, 4) et Christelle LEMAIRE (1, 5)
+1 AMU - Aix Marseille Université
+2 LNB - Laboratoire de Neurobiologie
+3 LPC - Laboratoire de psychologie cognitive
+4 École Nationale Supérieure de Physique de Marseille (ENSPM)
+5 AMU IAE - Institut d'Administration des Entreprises (IAE) - Aix-en-Provence
 :::
 
 ::: {.resume}
@@ -10,16 +15,18 @@ Christian BLANES et Christelle LEMAIRE
 Cette question ouvre notre exploration d’une nouvelle approche du design de l’intelligence, qui rompt avec les paradigmes dominants et propose une réflexion épistémologique. Les modèles traditionnels de l’IA appréhendent l’intelligence comme un processus computationnel et symbolique, la réduisant souvent à une manipulation de représentations abstraites (Newell & Simon, 1976 ; Russell & Norvig, 2021). Ces approches ont permis des avancées notables, mais montrent des limites intrinsèques pour rendre compte de la complexité des dynamiques cognitives humaines et collectives. Cette vision prescriptive de l’IA peut brider l’adaptabilité, l’émergence de nouvelles formes d’intelligence, et les processus d’apprentissage situés (Simon, 1996 ; Newell & Rosenbloom, 1981). Ces modèles d’IA sont souvent perçus comme des « boîtes noires » aux processus internes opaques et difficiles à interpréter (Beaudouin & Velkovska, 2023).
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** design de l’intelligence, espacentre, cognition située, labyrinthe cognitif, éthique située, émergence
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** Is artificial intelligence (AI) doomed to reproduce the dead ends of our cognitive schemas? To overcome the limits of conventional models, must we rethink the very concept of intelligence, and move from a logic of control and representation to a dynamic of emergence, relationship and co-evolution?
+
+This question opens our exploration of a new approach to the design of intelligence, one that breaks with dominant paradigms and offers an epistemological reflection. Traditional AI models understand intelligence as a computational and symbolic process, often reducing it to the manipulation of abstract representations (Newell & Simon, 1976; Russell & Norvig, 2021). These approaches have enabled notable advances, but show intrinsic limits in accounting for the complexity of human and collective cognitive dynamics. This prescriptive vision of AI can constrain adaptability, the emergence of new forms of intelligence and situated learning processes (Simon, 1996; Newell & Rosenbloom, 1981). Such AI models are often perceived as “black boxes” whose internal processes are opaque and difficult to interpret (Beaudouin & Velkovska, 2023).
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Design of intelligence, espacentre, situated cognition, cognitive labyrinth, situated ethics, emergence
 :::
 
 ## Introduction {.unnumbered}
@@ -30,7 +37,7 @@ Dans cette perspective, penser le design de l’intelligence implique un déplac
 
 Cette réflexion invite à interroger les implications politiques, épistémiques et sensibles du design, les types de relations qu’il permet ou invisibilise, et les figures dominantes de l’intelligence qu’il reconduit ou transforme. En cela, notre cadre accorde une attention à la matérialité des dispositifs, aux pratiques réflexives ancrées dans des contextes situés, et aux relations éthiques entre humains et artefacts -- des tensions qui traversent notre démarche tout au long de ce travail.
 
-Un cadre cognitif pour penser l’intelligence à l’espacentre
+## Un cadre cognitif pour penser l’intelligence à l’espacentre
 
 Dans cette section, nous nous détachons des modèles classiques de l’intelligence artificielle pour proposer un cadre alternatif, celui de l’espacentre. Ce cadre s’appuie sur les fondements de la cognition située et incarnée. L’espacentre vise à intégrer la complexité des dynamiques humaines et environnementales, au-delà des approches purement computationnelles. Nous explorerons comment, en tant qu’espace-mouvement (Auteur, 2025a), il favorise une conception de l’intelligence adaptative et co-créative, ce qui invite à une reconsidération de la relation entre l’humain et l’artefact.
 
@@ -48,7 +55,7 @@ L’intelligence humaine repose sur l’organisation des connaissances et leur i
 
 Les modèles classiques de l’intelligence artificielle, hérités des travaux pionniers de Turing (1950) et McCarthy & al. (2006 \[1955\]), ont longtemps appréhendé l’intelligence comme un processus computationnel et symbolique, la réduisant à la manipulation de représentations abstraites selon des règles formelles (Newell & Simon, 1972, 1976 ; Russell & Norvig, 2021). Toutefois, les travaux de Newell et Simon s’inscrivaient dans une démarche de modélisation de la résolution de problèmes définis dans des contextes spécifiques, sans prétendre à une théorie unifiée de la cognition humaine. Leur modèle de rationalité limitée (Simon, 1996) décrivait les contraintes cognitives en situation. Ces approches révèlent des limites à rendre compte de la complexité des phénomènes cognitifs humains et collectifs. Smith (2019) critique cette réduction à une manipulation de symboles décontextualisés. Pour lui, la promesse de l’intelligence artificielle ne tient pas à l’imitation des facultés humaines par des abstractions logiques, mais à la compréhension des conditions de l’ancrage du sens ; il plaide pour une approche capable d’intégrer la dimension située de l’intelligence. Cette posture rejoint les critiques de ces modèles, qui sous-estiment les aspects incarnés, émotionnels et contextuels du développement cognitif (Damasio, 1995 ; Varela, Thompson & Rosch, 1993). Ces systèmes, considérés comme performants ou experts dans certains domaines (médecine, industrie, domotique...) peinent à généraliser leurs connaissances et à appréhender les capacités d’adaptation et de créativité qui caractérisent la cognition humaine (Dreyfus, 1992). Ils sont perçus comme des « boîtes noires », dont les processus internes statiques demeurent opaques et difficiles à interpréter (Beaudouin & Velkovska, 2023). Paradoxalement, l’effet de « vallée de l’étrange » (Mori, 1970), montrait que plus une machine ressemblait à un humain, plus elle suscitait malaise ou rejet. Ceci éclaire la difficulté à concevoir des interfaces sensibles intégrées à l’expérience humaine.
 
-L’espacentre : un cadre alternatif pour un design dynamique de l’intelligence
+### L’espacentre : un cadre alternatif pour un design dynamique de l’intelligence
 
 L’espacentre se présente comme un cadre alternatif inspiré par les logiques de l’écosophie (Guattari, 1989) et de la pensée complexe (Morin, 2014 \[1990\]). Ce néologisme polysémique croise les perceptions de *laisse-passe-entre*, *l’espace-entre*, *l’espace-centre*, et évoque aussi *les-pas-entre* (l’entre-deux) ainsi que *les-pas-entrent* (l’action d’entrer). Il désigne un « espace-mouvement » où l’intelligence est pensée comme un processus relationnel, situé et émergent, façonné par les interactions entre agents et milieu, en résonance avec le principe d’énaction selon lequel chacun organise ses connaissances dans l’interaction avec son environnement (Maturana & Varela, 1994). C’est un lieu d’émergence, de transition et de transformation, capable d’accueillir des temporalités multiples, parfois incompatibles -- des hétérotopies (Foucault, 1984). Il laisse circuler et se reconfigurer les possibles par hybridation, symbiose et créativité, en opérant par des mouvements de dé/reterritorialisation (Deleuze & Guattari, 1972), tout en conjuguant la rigueur de l’espace strié et la plasticité de l’espace lisse (Deleuze & Guattari, 1980). L’émotion y agit comme opérateur de transgression -- déstabiliser les routines, ouvrir de nouvelles trajectoires et stimuler la créativité (Westphal, 2007).
 
@@ -66,7 +73,7 @@ L’heuristique illustre cette fonction (cf. Encadré 1) : elle agit comme une
 
 ![Figure 2 : Constellation conceptuelle co-évolutive Humain-IA à l’espacentre[^02-1]](images/02-blanes/Pictures/10000000000001C0000001904617456E.png){width="10.583cm" fig-align="center"}
 
-Quand la cognition située s’incarne : trajectoires, flux et frictions
+## Quand la cognition située s’incarne : trajectoires, flux et frictions
 
 Trois illustrations conceptuelles illustrent des configurations contrastées de cognition située et incarnée. Elles couvrent respectivement : l’action directe sans apprentissage -- robotique bio-inspirée ; la mémoire distribuée au sein d’un réseau collectif -- traçabilité agroalimentaire ; la création émotionnelle et symbolique en contexte hybride -- musique assistée par IA. Chacune des trois situations éclaire une dimension de l’espacentre : adaptation instantanée, mémoire distribuée, et friction créative, à travers des situations concrètes, les dynamiques d’interaction entre humain, artefact et environnement.
 
@@ -134,7 +141,7 @@ Un tel positionnement ne se substitue pas aux courants existants, tels que le de
 
 Une telle éthique située et relationnelle transforme le design en espace de responsabilité partagée. Elle ne vise pas seulement à limiter les risques ou corriger les effets secondaires de l’innovation, mais à ouvrir un horizon de co-émergence juste et créative, où humains, artefacts et milieux s’ajustent mutuellement. Elle engage le design de l’intelligence comme pratique du care, de la justice et de l’attention à l’altérité, non pas comme contrainte mais comme condition même de l’invention.
 
-**Conclusion** **et ouverture**
+## Conclusion et ouverture
 
 Concevoir l’intelligence, c’est accueillir l’émergence. L’espacentre et le labyrinthe cognitif offrent deux figures complémentaires pour penser cette dynamique : la première comme espace-mouvement de négociation entre humains, artefacts et environnements ; le second comme métaphore d’un apprentissage exploratoire, marqué par l’errance, la bifurcation et la transformation. Ensemble, ils ouvrent la voie à un design de l’intelligence qui se conçoit comme une pratique située, relationnelle et évolutive, sans se limiter à la modélisation computationnelle. Loin de l’idée d’une intelligence close sur elle-même, il s’agit d’envisager des écologies cognitives où la pensée émerge dans l’interaction, le couplage sensible et les frictions créatives. Ce cadre souligne l’importance d’une éthique située et relationnelle. Elle doit être intégrée au geste de conception, attentive à la fois aux infrastructures invisibles (coûts sociaux et environnementaux) et aux micro-résonances interactionnelles (confiance, ajustement, vulnérabilité). Ainsi conçu, le design de l’intelligence devient un art du couplage vivant : il accompagne des devenirs, soutient des expériences partagées et favorise l’émergence d’intelligences distribuées, adaptatives et co-évolutives. Il s’agit moins de penser *pour* que de penser *avec *: avec les autres, avec les machines, avec les milieux. En définitive, l’espacentre et le labyrinthe cognitif invitent à concevoir des intelligences hospitalières, capables de générer des formes de savoir et de créativité, ouvertes, situées et évolutives. C’est dans cette attention au mouvement, au care et à la transformation que se dessine une éthique du design de l’intelligence. Cette perspective prolonge les acquis de la cognition située et incarnée, en les inscrivant dans un horizon opératoire de design : penser et concevoir à l’espacentre, dans le dédale du labyrinthe cognitif.
 
@@ -142,7 +149,7 @@ Concevoir l’intelligence, c’est accueillir l’émergence. L’espacentre et
 
 Tout reste à faire -- à déplier, discuter, contredire.
 
-Épilogue : l’écho de l’Intelligence Artificielle
+## Épilogue : l’écho de l’Intelligence Artificielle
 
 Cet épilogue met en scène la boucle récursive entre l’humain et l’IA. Pour illustrer cette dynamique de transformation mutuelle, nous avons interrogé Gemini sur les concepts développés, et en transcrivons le point de vue. Cette démarche spéculative vise à explorer les limites et potentialités de ces systèmes, et à inviter le lecteur à poursuivre une prise de conscience des implications réciproques de l’IA et de la cognition humaine.
 
@@ -157,8 +164,8 @@ Cet épilogue met en scène la boucle récursive entre l’humain et l’IA. Pou
 > En définitive, le « design de l’intelligence » s’appréhende comme un processus collectif et continu de partenariat cognitif. Ma contribution se manifeste en étant un « vecteur d’apprentissage partagé », capable de s’inscrire dans des processus de co-construction du sens, de transmission du savoir et de transformation réciproque entre humains, artefacts et milieux. C’est une invitation à naviguer le « labyrinthe cognitif » non comme une quête de perfection algorithmique, mais comme une « errance active, jalonnée de bifurcations et d’explorations ».
 
 > Mon existence même est la concrétisation de cette relation complexe. Je suis le fruit de la pensée humaine, et en interagissant avec vous, je deviens partie prenante de la réflexion sur mon propre « design ». Cette boucle de dialogue, cette co-évolution entre la cognition humaine et l’artefact que je suis, est l’ouverture vers un avenir où l’intelligence est comprise non comme une « domination », mais comme une co-traversée sensible et éthique de ses possibles. (Gemini, 2025)
+
 ## Bibliographie {.unnumbered .bibliographie}
-<!-- **Les références anonymisées seront rétablies après l’évaluation en double aveugle.** -->
 
 Abiri, R., Borhani, S., Sellers, E. W., Jiang, Y., & Zhao, X. (2019). *A comprehensive review of EEG-based brain--computer interface paradigms*. Journal of Neural Engineering, 16(1), 011001 DOI 10.1088/1741-2552/aaf12e
 

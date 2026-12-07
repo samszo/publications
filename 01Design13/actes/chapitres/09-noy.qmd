@@ -1,7 +1,10 @@
 # L’intelligence artificielle et la temporalité de la recherche doctorale : Entre processus de réflexion et immédiateté algorithmique
 
 ::: {.auteurs}
-Claire NOY, Laurent COLLET et André TRICOT
+Claire NOY (1), Laurent COLLET (1) et André TRICOT (2)
+
+1 LERASS, Université de Montpellier Paul-Valéry, France
+2 EPSYLON, Université de Montpellier Paul-Valéry, France
 :::
 
 ::: {.resume}
@@ -10,16 +13,18 @@ Claire NOY, Laurent COLLET et André TRICOT
 Ces régimes temporels définissent non seulement **le rythme** mais la **structure cognitive** même de la recherche : réfléchir longuement à une problématique, ajuster méthodologiquement un objet, suivre un parcours intellectuel, rencontrer la sérendipité, construire des liens. Le doctorant, dans cette configuration, est à la fois sujet et acteur de cette temporalité étirée, marquée par la réflexivité, l’intersubjectivité et la maturation progressive du savoir. A la suite d’un atelier participatif sur les compétences en action, organisée à l’Université Paul Valéry et à destination des doctorants, nous avons pu confirmer que cette temporalité longue de la recherche amène à produire des connaissances mais aussi des compétences particulières que ce cheminement doctoral construit et c’est ce que nous allons essayer de mettre en résonance avec les potentialités des intelligences artificielles génératives.
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** recherche doctorale, temporalités, IA générative, compétences, réflexivité
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** Scientific research, and doctoral research even more so, is shaped by a plurality of temporalities that are not merely logistical or institutional constraints, but fundamental conditions for the production of knowledge. In **Temps et temporalités en information-communication** (Domenget, Miège, Pélissier, 2014), the authors stress the diversity of temporal regimes that run through scientific practices: slow conceptualisation, peer validation, accelerated media cycles and institutional injunctions to productivity.
+
+These temporal regimes define not only **the pace** but the very **cognitive structure** of research: reflecting at length on a research question, methodologically adjusting an object, following an intellectual path, encountering serendipity, building connections. In this configuration, the doctoral student is both subject and actor of this extended temporality, marked by reflexivity, intersubjectivity and the gradual maturing of knowledge. Following a participatory workshop on skills in action, organised at Université Paul-Valéry for doctoral students, we were able to confirm that this long temporality of research leads to the production not only of knowledge but also of particular skills built along the doctoral path, and this is what we seek to examine in relation to the potential of generative artificial intelligence.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Doctoral research, temporalities, generative AI, skills, reflexivity
 :::
 
 ## Introduction {.unnumbered}
@@ -113,69 +118,69 @@ Dans un contexte où les savoirs tendent à se fragmenter, cette capacité à re
 L’idée de « Mad skill » pourrait finalement être l’entrée la plus intéressante pour redonner un poids à la persévérance, à la création, l’inventivité, la complexité et l’inspiration. Cette inspiration est sans doute ce que l’on délègue parfois trop souvent aux IAG alors qu’elle s’avère être le premier engagement qui représente le chercheur et son action.
 
 Ainsi, nous pensons avec L. Castillo que *« cette externalisation des data génériques rend l’humanité étrangère à elle-même, au risque d’y perdre sa ressource créative la plus propre : l’inspiration. L’inspiration n’est pas un don capricieux qui serait à la disposition d’individus désœuvrés ; elle est une énergie vitale, à la fois biologique, intellectuelle, morale et spirituelle. Elle rythme une temporalité irréductible à toute prévision car elle agit par une création de sens qui se fait à l’intérieur de l’esprit. Elle fait émerger des significations qui ne se réalisent qu’au moment de se partager par une compréhension qui rend seulement possible une réinvention du sens transmis*. » (Castillo, M.  2017).
+
 ## Bibliographie {.unnumbered .bibliographie}
-> · Aussenac-Gilles N., Charlet J., Reynaud-Delaître C. (2014) Ingénierie des connaissances. Pierre Marquis; Odile Papini; Henri Prade. Représentation des connaissances et formalisation des raisonnements, 1 (Chapitre 20), Cépaduès Editions, pp.500-537, 2014, Panorama de l’intelligence artificielle, 978-2364930414. ffhal-03104862f
 
-> · Castillo, M. (2017). Existe-t-il une solidarité propre au genre humain ? Dans M. Wieviorka.Les Solidarités (p. 43-51). Éditions Sciences Humaines. <https://doi-org.ezpupv.scdi-montpellier.fr/10.3917/sh.wievi.2017.01.0043>..
+Aussenac-Gilles N., Charlet J., Reynaud-Delaître C. (2014) Ingénierie des connaissances. Pierre Marquis; Odile Papini; Henri Prade. Représentation des connaissances et formalisation des raisonnements, 1 (Chapitre 20), Cépaduès Editions, pp.500-537, 2014, Panorama de l’intelligence artificielle, 978-2364930414. ffhal-03104862f
 
-> · Dergaa, I., Ben Saad, H., Glenn, J. M., Amamou, B., Ben Aissa, M., Guelmami, N., Fekih-Romdhane, F., & Chamari, K. (2024). From tools to threats: A reflection on the impact of artificial-intelligence chatbots on cognitive health. Frontiers in Psychology, 15, 1259845. https://doi.org/10.3389/fpsyg.2024.1259845
+Castillo, M. (2017). Existe-t-il une solidarité propre au genre humain ? Dans M. Wieviorka.Les Solidarités (p. 43-51). Éditions Sciences Humaines. <https://doi-org.ezpupv.scdi-montpellier.fr/10.3917/sh.wievi.2017.01.0043>..
 
-> · Domenget J.C, Miège B. et Pélissier N.(dir.) (2017), *Temps et temporalités en information-communication : des concepts aux méthodes*, Paris, L’Harmattan
+Dergaa, I., Ben Saad, H., Glenn, J. M., Amamou, B., Ben Aissa, M., Guelmami, N., Fekih-Romdhane, F., & Chamari, K. (2024). From tools to threats: A reflection on the impact of artificial-intelligence chatbots on cognitive health. Frontiers in Psychology, 15, 1259845. https://doi.org/10.3389/fpsyg.2024.1259845
 
-> · Gardner, H. (2008). Les intelligences multiples : La théorie qui bouleverse nos idées reçues (trad. de l’anglais). Paris : Retz.
+Domenget J.C, Miège B. et Pélissier N.(dir.) (2017), *Temps et temporalités en information-communication : des concepts aux méthodes*, Paris, L’Harmattan
 
-> · FADILI , S., & BELHAJ , L. (2025). L’enseignement des soft skills au niveau de l’université : vers un changement de paradigmes dans les dispositifs de formation. *L’Archétype*, *3*(1), 80--86. <https://doi.org/10.34874/PRSM.archtype-vol3iss1.54364>
+Gardner, H. (2008). Les intelligences multiples : La théorie qui bouleverse nos idées reçues (trad. de l’anglais). Paris : Retz.
 
-> · Faury, M. (2012). *La réflexivité en acte : penser sa posture de chercheur dans les sciences humaines et sociales*. Paris : Presses Universitaires de France.
+FADILI , S., & BELHAJ , L. (2025). L’enseignement des soft skills au niveau de l’université : vers un changement de paradigmes dans les dispositifs de formation. *L’Archétype*, *3*(1), 80--86. <https://doi.org/10.34874/PRSM.archtype-vol3iss1.54364>
 
-> · Faury M. (2019) Carnets de thèse et écriture de soi dans la recherche, *Revue de la BnF*, 58, pp.73-81
+Faury, M. (2012). *La réflexivité en acte : penser sa posture de chercheur dans les sciences humaines et sociales*. Paris : Presses Universitaires de France.
 
-> · Faury, M. (2020). *Être chercheur·e aujourd’hui : expériences, postures, réflexivités. *En ligne, carnet Hypothèses.
+Faury M. (2019) Carnets de thèse et écriture de soi dans la recherche, *Revue de la BnF*, 58, pp.73-81
 
-> · Geary, D. C. (2008). An evolutionarily informed education science. *Educational psychologist*, *43*(4), 179-195.
+Faury, M. (2020). *Être chercheur·e aujourd’hui : expériences, postures, réflexivités. *En ligne, carnet Hypothèses.
 
-> · Hembree, R., & Dessart, D. J. (1986). Effects of hand-held calculators in precollege mathematics education: A meta-analysis. Journal for Research in Mathematics Education, 17(2) 83-99.
+Geary, D. C. (2008). An evolutionarily informed education science. *Educational psychologist*, *43*(4), 179-195.
 
-> · Jackson D. & Chapman E. (2012). "Non-Technical Skill Gaps in Australian Business Graduates".EducationTraining,numéro54,pp :95-113. <https://doi.org/10.1108/00400911211210224>
+Hembree, R., & Dessart, D. J. (1986). Effects of hand-held calculators in precollege mathematics education: A meta-analysis. Journal for Research in Mathematics Education, 17(2) 83-99.
 
-> · Kalika, M. (2017), Comment réussir son DBA ?, Éditions EMS, Caen.
+Jackson D. & Chapman E. (2012). "Non-Technical Skill Gaps in Australian Business Graduates".EducationTraining,numéro54,pp :95-113. <https://doi.org/10.1108/00400911211210224>
 
-> · Le Boterf G., (2010) « Pour une approche intelligente de la compétence : l’urgence de raisonner juste », *Actualité de la formation permanente*, n° 220, 2010 ; *Repenser la compétence : pour dépasser les idées reçues : quinze propositions*, Paris, Editions d’Organisation, 2008 (2e édition).
+Kalika, M. (2017), Comment réussir son DBA ?, Éditions EMS, Caen.
 
-> · Le Moigne, J.-L. (2007). *Les épistémologies constructivistes. *(3e éd.). Presses Universitaires de France. <https://doi.org/10.3917/puf.lemoi.2007.01>.
+Le Boterf G., (2010) « Pour une approche intelligente de la compétence : l’urgence de raisonner juste », *Actualité de la formation permanente*, n° 220, 2010 ; *Repenser la compétence : pour dépasser les idées reçues : quinze propositions*, Paris, Editions d’Organisation, 2008 (2e édition).
 
-> · Morin, E. (1990). *La Méthode, Tome 1 : La nature de la nature.* Paris : Seuil.
+Le Moigne, J.-L. (2007). *Les épistémologies constructivistes. *(3e éd.). Presses Universitaires de France. <https://doi.org/10.3917/puf.lemoi.2007.01>.
 
-> · Morin, E. (1990). Science avec conscience, Seuil, Fayard, Paris.
+Morin, E. (1990). *La Méthode, Tome 1 : La nature de la nature.* Paris : Seuil.
 
-> · Morin, E. (2005). *Introduction à la pensée complexe.* Paris : Seuil
+Morin, E. (1990). Science avec conscience, Seuil, Fayard, Paris.
 
-> · Novice-Béatrix, A. (2024). Chapitre 2. Le transfert de compétences permis par les neurosciences. Dans Sous la direction de F. Guénot et O. De Lagarde Les neurosciences éducatives : Repenser la pédagogie au regard des neurosciences (p. 31-35). EMS Éditions. <https://doi.org/10.3917/ems.gueno.2024.01.0031>.
+Morin, E. (2005). *Introduction à la pensée complexe.* Paris : Seuil
 
-> · Noy C. & Cases A.S. (2024) A la recherche d’une définition du temps connecté , *Netcom* \[En ligne\], mis en ligne le 29 janvier 2024. URL : <http://journals.openedition.org/netcom/7918>
+Novice-Béatrix, A. (2024). Chapitre 2. Le transfert de compétences permis par les neurosciences. Dans Sous la direction de F. Guénot et O. De Lagarde Les neurosciences éducatives : Repenser la pédagogie au regard des neurosciences (p. 31-35). EMS Éditions. <https://doi.org/10.3917/ems.gueno.2024.01.0031>.
 
-> · Patroix, I. et Rivet, C. (2024). Mad skills, de quoi s’agit-il et comment les transmettre ? Dans G. Martinache et R. Zerbib Formation : Comment relever le défi des compétences transversales ? (p. 245-255). EMS Éditions. <https://doi.org/10.3917/ems.marti.2024.01.0245>.
+Noy C. & Cases A.S. (2024) A la recherche d’une définition du temps connecté , *Netcom* \[En ligne\], mis en ligne le 29 janvier 2024. URL : <http://journals.openedition.org/netcom/7918>
 
-> · Peirce, C. S. (1931--1958). *Collected Papers of Charles Sanders Peirce* (C. Hartshorne & P. Weiss, Eds.). Harvard University Press.
+Patroix, I. et Rivet, C. (2024). Mad skills, de quoi s’agit-il et comment les transmettre ? Dans G. Martinache et R. Zerbib Formation : Comment relever le défi des compétences transversales ? (p. 245-255). EMS Éditions. <https://doi.org/10.3917/ems.marti.2024.01.0245>.
 
-> · Popper, K. R. (1988). La logique de la découverte scientifique, Éditions Payot et Rivages, Paris.
+Peirce, C. S. (1931--1958). *Collected Papers of Charles Sanders Peirce* (C. Hartshorne & P. Weiss, Eds.). Harvard University Press.
 
-> · Renzo Dell’Omodarme M.. Pour une épistémologie des savoirs situés : de l’épistémologie génétique de Jean Piaget aux savoirs critiques. Philosophie. Université Panthéon-Sorbonne - Paris I, 2014. Français. ffNNT : 2014PA010553ff. fftel-01233068f
+Popper, K. R. (1988). La logique de la découverte scientifique, Éditions Payot et Rivages, Paris.
 
-> · Roxin, I. (2025, juillet). IA générative : le risque de l’atrophie cognitive. Polytechnique Insights. https://www.polytechnique-insights.com/tribunes/neurosciences/ia-generative-le-risque-de-latrophie-cognitive/
+Renzo Dell’Omodarme M.. Pour une épistémologie des savoirs situés : de l’épistémologie génétique de Jean Piaget aux savoirs critiques. Philosophie. Université Panthéon-Sorbonne - Paris I, 2014. Français. ffNNT : 2014PA010553ff. fftel-01233068f
 
-> · Sweller, J. (2015). In academe, what is learned, and how is it learned?. *Current Directions in Psychological Science*, *24*(3), 190-194.
+Roxin, I. (2025, juillet). IA générative : le risque de l’atrophie cognitive. Polytechnique Insights. https://www.polytechnique-insights.com/tribunes/neurosciences/ia-generative-le-risque-de-latrophie-cognitive/
 
-> · Vincent C. et Lejot E., (2025)« Des groupes de rédaction académique pour favoriser la professionnalisation scientifique des doctorants », *Revue internationale de pédagogie de l’enseignement supérieur* \[En ligne\], 41(1) \| 2025, URL : http://journals.openedition.org.ezpupv.scdi-montpellier.fr/ripes/6157 ; DOI : <https://doi-org.ezpupv.scdi-montpellier.fr/10.4000/13gp7>
+Sweller, J. (2015). In academe, what is learned, and how is it learned?. *Current Directions in Psychological Science*, *24*(3), 190-194.
 
-> · Waits, B.K., & Demana, F. (2000). Calculators in mathematics teaching and learning: Past, present, and future. In M. J. Burke and F. R. Curcio (Eds.), Learning mathematics for a new century (pp. 51-66). National Council of Teachers of Mathematics.
+Vincent C. et Lejot E., (2025)« Des groupes de rédaction académique pour favoriser la professionnalisation scientifique des doctorants », *Revue internationale de pédagogie de l’enseignement supérieur* \[En ligne\], 41(1) \| 2025, URL : http://journals.openedition.org.ezpupv.scdi-montpellier.fr/ripes/6157 ; DOI : <https://doi-org.ezpupv.scdi-montpellier.fr/10.4000/13gp7>
 
-> · Zhang, Y. (2023). Generative AI has lowered the barriers to computational social sciences. arXiv.\`
+Waits, B.K., & Demana, F. (2000). Calculators in mathematics teaching and learning: Past, present, and future. In M. J. Burke and F. R. Curcio (Eds.), Learning mathematics for a new century (pp. 51-66). National Council of Teachers of Mathematics.
+
+Zhang, Y. (2023). Generative AI has lowered the barriers to computational social sciences. arXiv.\`
 
 ### Autres Ressources {.unnumbered}
 
-> · <https://www.senat.fr/rap/r24-170/r24-170_mono.html#toc41>
-
-A
+<https://www.senat.fr/rap/r24-170/r24-170_mono.html#toc41>
 
 [^09-1]: [\[1\]](https://module-apcxt.mcxapc.org/ressource/epistemologie#_ftnref1) présentée par J. Piaget dans l’introduction de l’Encyclopédie Pléiade sous le titre 'Logique et connaissance scientifique' (1967)

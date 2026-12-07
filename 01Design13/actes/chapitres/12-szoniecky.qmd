@@ -2,22 +2,23 @@
 
 ::: {.auteurs}
 Samuel SZONIECKY et Khaldoun ZREIK
+Laboratoire Paragraphe, CITU,  Université Paris 8
 :::
 
-::: {.resume}
-**Résumé.** [À compléter par les auteurs]{.a-completer}
+::: {.resume .genere}
+**Résumé.** Ce chapitre examine les mutations des rapports que nous entretenons au sein d’écosystèmes hybrides composés d’humains, d’agents numériques et d’environnements info-communicationnels, pris entre la déterritorialisation des pratiques et un besoin accru d’ancrage environnemental. Il adopte une démarche onto-éthique, qui tient pour indissociables l’ordre de l’être et celui de l’action, et reconnaît une agentivité aux entités non humaines, à commencer par le végétal. Il explore d’abord les fondements épistémologiques de l’intelligence végétale et le basculement qu’elle impose aux SIC, de la neurobiologie végétale vers une écosémiotique de la co-énonciation. Il propose ensuite un métamodèle onto-éthique fondé sur l’économie des affects, un circuit quantique et la cinématique d’une spirale conique de Pappus. Il présente enfin des agents discursifs conçus pour la recherche ouverte (Atelier d’articles, exploZoteroAnno, chaoticumSeminario). Le design de l’intelligence y apparaît comme un « jardinage collaboratif » des savoirs, dans le cadre de la Science ouverte et des principes FAIR.
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** écosystèmes hybrides, onto-éthique, intelligence végétale, écosémiotique, agents d’IA, science ouverte
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** This chapter examines the changing relationships we maintain within hybrid ecosystems made up of humans, digital agents and info-communicational environments, caught between the deterritorialisation of practices and a growing need for environmental grounding. It adopts an onto-ethical approach, which holds the order of being and the order of action to be inseparable, and recognises the agency of non-human entities, starting with plants. It first explores the epistemological foundations of plant intelligence and the shift it imposes on information and communication sciences, from plant neurobiology towards an ecosemiotics of co-enunciation. It then proposes an onto-ethical metamodel based on the economy of affects, a quantum circuit and the kinematics of a Pappus conical spiral. Finally, it presents discursive agents designed for open research (Atelier d’articles, exploZoteroAnno, chaoticumSeminario). The design of intelligence emerges as a “collaborative gardening” of knowledge, within the framework of open science and the FAIR principles.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Hybrid ecosystems, onto-ethics, plant intelligence, ecosemiotics, AI agents, open science
 :::
 
 

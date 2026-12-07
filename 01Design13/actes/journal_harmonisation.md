@@ -4,9 +4,10 @@ Interventions de mise en forme. Le fond des textes n'est pas modifié.
 
 ## 00-introduction
 
-- Texte barré retiré : « et problématiques »
-- Texte barré retiré : « Argumentaires, »
-- Texte barré retiré : « les »
+- Texte remplacé par Intr-Ouvrage-01D13.docx (version de samszo du 2026-12-04), converti avec pandoc.
+- Titre « DESIGN DE L'INTELLIGENCE » remplacé par « Introduction » (titre du livre déjà en couverture) ; « Contextes » et « Argumentaires, enjeux et perspectives » passés en titres de section.
+- Apostrophes droites remplacées par des apostrophes typographiques (’), points de suspension unifiés (…).
+- Orthographe vérifiée avec hunspell (fr + en) : aucune correction nécessaire.
 
 ## 01-ben-amor
 
@@ -83,3 +84,12 @@ Interventions de mise en forme. Le fond des textes n'est pas modifié.
 - Orthographe : « infromationnels » → « informationnels » (1×)
 - Orthographe : « l'expériementation » → « l'expérimentation » (1×)
 - Orthographe : « reflexivité » → « réflexivité » (1×)
+
+## Résumés et mots-clés générés (2026-12-05)
+
+À la demande de samszo, les emplacements vides ont été remplis par Claude. Les blocs concernés portent la classe `.genere` dans les .qmd ; ils restent à faire valider par les auteurs.
+
+- Résumés FR rédigés à partir de l'introduction et de la conclusion de l'article : 10-pequignot, 13-szoniecky.
+- Mots-clés FR proposés : tous les chapitres sauf 03-bonu et 11-perea (mots-clés d'auteur conservés).
+- Abstracts EN : traduction fidèle du résumé français de chaque chapitre (13 chapitres).
+- Keywords EN : traduction des mots-clés français (13 chapitres).

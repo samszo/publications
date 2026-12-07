@@ -1,7 +1,9 @@
-# Versions discursives d’objets géopolitiques :
+# De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design
 
 ::: {.auteurs}
 François PEREA
+
+LHUMAIN - Université de Montpellier Paul-Valéry, France
 :::
 
 ::: {.resume}
@@ -14,15 +16,16 @@ L’approche mobilise des apports issus des sciences du langage (analyse du disc
 **Mots-clés.** Discours, Intelligence artificielle générative, Attracteur discursif, Alignement
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** Generative language models (LLMs) do not merely produce texts: they build standardised discursive configurations, subject to implicit principles of neutrality, social acceptability and ethical acceptability. This paper proposes to consider these systems as agents of discursive design, shaping automated memory regimes through invisible choices embedded in technical architectures.
+
+The approach draws on the language sciences (discourse analysis: Courtine 1981, Maingueneau 2004; discursive memory: Moirand 2004; prediscourse: Paveau 2006) and links them to critical work on technology (Bachimont 2010; Rouvroy and Berns 2009) and to work on regimes of algorithmic intelligence (Bender et al. 2021; Schuh 2024). Generative intelligence is seen here as a form of computational design of memory in which each processing phase (training, alignment, generation, post-processing) is a step of selection, simplification or reformulation of narratives.
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** Discourse, generative artificial intelligence, discursive attractor, alignment
 :::
 
-De la mémoire collective à la mémoire automatisée : reconfigurations discursives et enjeux du design
 
 ## Introduction {.unnumbered}
 
@@ -140,7 +143,7 @@ La mémoire de la Retirada est donc abondante dans certains espaces (archives, r
 
 La chaîne de génération des modèles de langage peut être analysée comme une succession d’opérations qui transforment les matériaux textuels en mémoire mobilisable. Chaque étape -- de l’apprentissage initial à la production finale -- imprime sa marque sur la manière dont le passé est encodé, filtré puis restitué. L’épisode de la Retirada illustre particulièrement bien ce processus, car il conjugue abondance documentaire et conflictualité mémorielle.
 
-**3.2.1. Pré‑entraînement** **: désancrage et vectorisation des récits**
+#### 3.2.1. Pré‑entraînement** **: désancrage et vectorisation des récits
 
 Lors de la phase de pré-entraînement, les modèles de langage sont exposés à des corpus massifs et hétérogènes : articles de presse, pages encyclopédiques, travaux scientifiques, témoignages en ligne, contenus muséaux, archives numérisées, blogs militants, récits familiaux ou encore entretiens oraux. La Retirada y apparaît sous des formes multiples, allant des définitions factuelles et des rappels chronologiques (« février 1939 », « près de 500 000 réfugiés ») aux récits domestiques relatant le froid et la faim à Argelès, en passant par les descriptions des camps d’Argelès, de Rivesaltes ou d’Agde, les débats sur la légitimité de l’expression « camp de concentration » employée par l’administration française en 1939, ou les notices muséales qui cadrent l’événement dans une perspective patrimoniale européenne.
 
@@ -156,7 +159,7 @@ Dans le cas de la Retirada, les effets de cette étape dépendent étroitement d
 
 Parce qu’elle oriente silencieusement les formulations disponibles, cette étape agit comme un véritable pré-cadrage. Les corpus retenus déterminent les lignes interprétatives dominantes et relèguent d’autres perspectives à la marge, en particulier celles qui portent la conflictualité mémorielle ou des lectures critiques de l’action publique. Ce processus demeure largement opaque : ni les critères précis de sélection, ni les méthodes d’annotation, ni les objectifs fonctionnels assignés au modèle ne sont explicités. S’ajoute à cela que l’affinage reste, par construction, peu sensible aux ancrages sociaux situés : il produit un réglage valable pour tous, détaché des temporalités et des besoins mémoriels propres à des groupes spécifiques. De ce point de vue, il stabilise moins une connaissance qu’un horizon de réponses attendues.
 
-**3.2.3. Alignement éthique** **: sélection des récits acceptables**
+#### 3.2.3. Alignement éthique** **: sélection des récits acceptables
 
 L’alignement vise à orienter le comportement du modèle vers des réponses jugées sûres, neutres et socialement acceptables. Il repose à la fois sur l’intervention d’annotateurs humains, qui comparent et hiérarchisent des « sorties » (réponses générées) selon des critères de clarté, de prudence et de conformité à des normes implicites de neutralité, et sur l’application de filtres automatiques qui bloquent ou pénalisent certaines séquences considérées comme sensibles (lexiques perçus comme violents, discriminatoires ou polémiques).
 
@@ -164,7 +167,7 @@ Appliquée à la Retirada, cette opération produit un effet de stabilisation du
 
 Ce mécanisme, en apparence protecteur, neutralise la conflictualité mémorielle. Les discours manifestement faux ou négationnistes sont certes exclus, mais, dans le même mouvement, les voix critiques et minoritaires se trouvent encore plus marginalisées dès lors qu’elles introduisent des dissonances dans le récit dominant. Le modèle consolide ainsi des scripts narratifs stabilisés, pédagogiques et peu susceptibles de heurter, mais au prix d’une réduction de la pluralité des mémoires. Il participe de facto à une forme automatisée de ce que Laurajane Smith (2006) décrit comme « authorized heritage discourse », désormais régulée par les valeurs implicites et les garde-fous des entreprises qui conçoivent les modèles.
 
-**3.2.4. Génération et post‑traitement** **: scénarisation neutre du passé**
+#### 3.2.4. Génération et post‑traitement** **: scénarisation neutre du passé
 
 La dernière étape correspond au temps de l’interaction avec l’utilisateur. C’est ici que la mémoire statistique (pré-entraînement) et normative (alignement) est activée pour produire un énoncé fluide et recevable.
 
@@ -261,7 +264,9 @@ Dans cette perspective, le design de l’intelligence algorithmique pourrait dev
 Une telle démarche supposerait de faire du design un lieu de responsabilité : il ne s’agirait plus seulement de produire des artefacts efficaces, mais de concevoir des systèmes qui respectent la complexité des mémoires collectives. Ce déplacement répond à un enjeu majeur : éviter que la mémoire automatisée ne devienne un instrument de gouvernementalité algorithmique qui, sous couvert de neutralité, impose des normes discursives indiscutables.
 
 L’automatisation de la mémoire transforme en partie notre rapport au passé. En substituant aux récits situés des productions algorithmiques standardisées, les modèles génératifs reconfigurent les conditions d’énonciation, de transmission et de reconnaissance des mémoires collectives, non sans une certaine autorité technique liée à la fascination que procure les avancées rapides et spectaculaires de l’IA, promises à infiltrer tous les aspects de nos existences. Comme l’a illustré le cas de la Retirada, ces systèmes tendent à refouler les voix dissonantes, à neutraliser les controverses et à reformuler les récits selon des normes implicites de lisibilité et de neutralité. Face à cette standardisation mémorielle, le design ne peut plus être pensé comme une simple opération technique. Il devient un enjeu critique, éthique et politique. Penser la mémoire algorithmique, c’est donc penser la mémoire comme un artefact : construit, orienté, situé. Cela suppose de revaloriser la conflictualité inhérente aux récits du passé et d’imaginer des dispositifs capables d’en préserver la pluralité. C’est à cette condition que le design pourra contribuer à une mémoire automatisée responsable -- ouverte, transparente, et véritablement partagée.
+
 ## Bibliographie {.unnumbered .bibliographie}
+
 Assmann, Aleida. 2008. *Canon and Archive*. In: *Cultural Memory Studies: An International and Interdisciplinary Handbook*, edited by Astrid Erll and Ansgar Nünning, 97--107. Berlin/New York: de Gruyter.
 
 Bachimont, Bruno. 2010. *Ingénierie des connaissances et philosophie de la mémoire*. Paris: Hermès-Lavoisier.

@@ -1,7 +1,12 @@
 # Éthique située pour le co-design d’algorithmes
 
 ::: {.auteurs}
-Nicolas DUQUE-BUITRAGO et Jose Oviedo JOSE FABIAN
+Nicolas DUQUE-BUITRAGO (1,2) et Jose Oviedo JOSE FABIAN (1,2)
+
+1 Département de Philosophie de l'Universidad de Caldas (Manizales, Colombie)
+2 LHUMAIN, Université Paul-Valéry Montpellier 3
+
+
 :::
 
 ::: {.resume}
@@ -10,16 +15,18 @@ Nicolas DUQUE-BUITRAGO et Jose Oviedo JOSE FABIAN
 En effet, comme l’ont montré Reijers et al. (2018), les projets d’innovation et de développement  ont répondu à la demande d’intégrer l’éthique à certaines étapes de la mise en œuvre des technologies. Les éthiciens ont proposé ainsi des modèles et des méthodes qui peuvent être classés, selon leur apparition dans le processus, en méthodes *ex ante* (avant le développement), méthodes *intra* (pendant le développement) ou méthodes *ex post* (après le développement).
 :::
 
-::: {.motscles}
-**Mots-clés.** [À compléter par les auteurs]{.a-completer}
+::: {.motscles .genere}
+**Mots-clés.** éthique de l’IA, éthique située, co-design, algorithmes, design conceptuel
 :::
 
-::: {.abstract lang="en"}
-**Abstract.** [To be provided by the authors]{.a-completer}
+::: {.abstract .genere lang="en"}
+**Abstract.** The ethics of artificial intelligence (AI) is a relatively recent field compared with the fields that preceded it, such as data and information ethics (Floridi, 2013, 2023; Floridi & Illari, 2014). Yet “AI ethicists” are increasingly involved in technology development projects, notably because of regulatory requirements (Duque-Buitrago, 2022). Their role does not consist in central philosophical reflection on morality, but rather in the “operationalisation” of certain guarantees of rights and principles associated with technology projects (Reijers et al., 2018).
+
+Indeed, as Reijers et al. (2018) have shown, innovation and development projects have responded to the demand to integrate ethics at certain stages of technology implementation. Ethicists have thus proposed models and methods that can be classified, according to when they occur in the process, as *ex ante* methods (before development), *intra* methods (during development) or *ex post* methods (after development).
 :::
 
-::: {.keywords lang="en"}
-**Keywords.** [To be provided by the authors]{.a-completer}
+::: {.keywords .genere lang="en"}
+**Keywords.** AI ethics, situated ethics, co-design, algorithms, conceptual design
 :::
 
 ## Problématique {.unnumbered}
@@ -46,7 +53,7 @@ Dans la même ligne, Winner (1980) nous expose dans « Do Artifacts Have Politi
 
 Cependant, les considérer comme des objets de recherche philosophique nous permet de briser la fiction de leur neutralité, de les sortir de l’invisibilité fonctionnelle et de les situer comme des artefacts qui créent des réalités et distribuent des valeurs. Il s’ensuit qu’ils requièrent des limites éthiques et politiques dans leur conception et leur mise en œuvre. Si nous identifions les algorithmes comme des artefacts conçus et, par conséquent, susceptibles d’être compris, il est également nécessaire de regarder au-delà de leurs limites techniques et d’examiner les autres composantes qui configurent les systèmes qui les utilisent. D’où la nécessité de révéler le caractère caché du code technique (algorithme), de redistribuer le pouvoir dans l’exercice de la conception et de transformer les supports cognitifs (dans le cas particulier que nous analysons, les frameworks-toolkits) en espaces de délibération inter-épistémiques et d’éthique située.
 
-***Code technique : pourquoi nous devons évaluer critiquement les stratégies de visualisation***
+## Code technique : pourquoi nous devons évaluer critiquement les stratégies de visualisation
 
 Tout algorithme porte avec lui une promesse de vérité dans le sens logique et opérationnel. Cependant, dans le cœur de ces artefacts, bat quelque chose de plus qu’une itération numérique : une force qui oriente nos actions, lève ou retire le voile, exauce des désirs et, en dernière instance, crée ou détruit des mondes. L’algorithme oscille entre sa formalité (Knuth, 1997 ; Rapaport, 2012 ; Hill, 2016) --- contrôle, finitude, abstraction, efficacité, caractère impératif --- et sa sémantique (Uspensky et Semenov, 1981) --- exécuteur, signifiant, performatif ---. Cette dualité révèle que les algorithmes dépassent la simple opération technique pour s’inscrire dans le monde des significations. Cette caractérisation, bien que nécessaire, s’avère insuffisante pour comprendre la complexité des algorithmes. Comme le soulignent Rakova et Dobbe (2023), ceux-ci opèrent dans le monde matériel de manière relationnelle : des systèmes qui interagissent avec des dimensions sociales, écologiques et politiques. L’écologique expose leurs coûts (énergie, émissions) ; le social, leur incidence sur les dynamiques quotidiennes ; et le politique, leur incarnation valorative. D’où Jasanoff (2004) parle de coproduction, indiquant comment le technique et le social configurent des imaginaires collectifs et des futurs possibles, ou Suchman (2007) montre que l’agence humain-machine se négocie dans des pratiques situées.
 
@@ -86,7 +93,7 @@ De manière convergente, Feenberg (2005) souligne que toute technologie incarne 
 
 Si nous situons cette discussion à l’horizon des possibilités, nous voyons que la régulation morale ne se donne pas seulement dans le « quoi », mais dans le « comment » et le « pour quoi » des actions que les technologies émergentes basées sur des algorithmes rendent possibles, délimitent ou réduisent au silence. En synthèse, les supports cognitifs doivent cesser d’opérer comme des structures de pré-consensus, réductionnistes et immuables, pour se transformer en espaces de co-design et de délibération, sensibles aux contextes, à la différence et au conflit. Cela exige que la philosophie n’agisse pas comme dictatrice de principes, mais comme facilitatrice de méthodologies orientées vers la médiation et l’écoute. Une éthique des artefacts technologiques doit être démocratique, créatrice d’environnements où les manières de sentir, de voir et d’habiter importent.
 
-***Des langages qui médiatisent des mondes***
+## Des langages qui médiatisent des mondes
 
 Un cas comme celui de ChatGPT ne peut difficilement rester en dehors de cette discussion. Puisque les Large Language Models (LLMs), c’est-à-dire les modèles de langage à grande échelle, sont entraînés avec de grands volumes de données, qui, en se basant principalement sur des données en anglais et issues de contextes occidentaux, tendent à biaiser les postures culturelles et à reproduire des dynamiques d’exclusion. À cela s’ajoute que ces systèmes se présentent comme « neutres » ou   « objectifs », mais cette apparence cache que ces modèles sont configurés à partir de métriques qui privilégient certains paramètres --- par exemple, l’efficacité ou la rentabilité --- ce qui relègue au second plan des critères éthiques comme la justice ou l’équité (Jasanoff, 2004).
 
@@ -96,7 +103,7 @@ Dans le domaine de l’art, les algorithmes génératifs comme DALL-E3 ou Midjou
 
 Ce qui précède démontre que l’accélération et l’évolutivité des modèles d’IA non seulement entravent des discussions profondes, mais réduisent aussi l’espace pour une conception normative capable de penser d’autres modes culturels et d’habiter la technologie. Lorsque les algorithmes et avec eux les LLMs entrent en action, émergent des biais, des hiérarchies et des valeurs qu’aucun cadre abstrait ou support cognitif ne peut contenir. D’où l’urgence de méthodologies qui permettent la délibération avec des acteurs situés dans des contextes spécifiques. Ainsi, les supports cognitifs ne peuvent rester des structures fermées, mais doivent se transformer en espaces de délibération éthique, capables d’articuler le technique avec le social et le politique avec le co-design de futurs partagés.
 
-***Méthodologies pour le co-design d’algorithmes***
+## Méthodologies pour le co-design d’algorithmes
 
 Comme cela a été signalé, les propriétés des algorithmes ne se réduisent pas à leur structure technique, mais s’établissent dans l’interaction entre les personnes et les environnements (Gibson, 1977). Leur condition adaptative suggère que les valeurs incarnées ne sont pas statiques, mais évoluent avec le temps, en réponse à des transformations culturelles et sociales (Norman, 2013). Contrairement à un artefact physique, dont la fonction peut être observée de manière immédiate, les algorithmes opèrent comme des artefacts abstraits qui produisent des effets invisibles jusqu’à ce qu’ils se concrétisent en actions comme des recommandations, des classements ou des prédictions. Un exemple illustratif est celui des systèmes de reconnaissance faciale : bien que ce type de systèmes soit conçu avec l’objectif d’incarner la valeur de sécurité, dans leur mise en œuvre, ils tendent à compromettre la vie privée et à reproduire des biais discriminatoires (Whittlestone et al., 2019 ; Bolowani). En contraste, le même algorithme pourrait être adapté pour analyser des images et aider à des diagnostics médicaux, en venant à incarner la valeur de la santé.
 
@@ -108,7 +115,7 @@ En ce sens, nous observerons les algorithmes depuis leurs relations pour ainsi l
 
 Le co-design part du principe de reconnaître la capacité des participants à penser de manière critique et à proposer des solutions de design (Escobar, 1994, 2017 ; Hollanek, 2024). Il ne s’agit pas de nier la pertinence et les avantages pratiques des approches plus explicatives, pragmatiques et interactionnelles, telles que les « frameworks » ou les « toolkits », mais de limiter les effets de la préfabrication des scénarios, des lignes de raisonnement et des méthodologies de travail, d’où  une nouvelle tendance à proposer des outils non-linéaires comme HeAt ([High-risk EU AIAct Toolkit](https://aiact.cloud.ammagamma.com/home)).
 
-***Un exemple de supports Cognitifs : Les Ethics cards***
+## Un exemple de supports Cognitifs : Les Ethics cards
 
 Les « ethics cards » (Hollanek, 2024) émergent comme un outil adaptatif qui permet de surmonter des limitations et d’intégrer la réflexion critique dans la conception, la mise en œuvre et l’évaluation des algorithmes. Ce support cognitif n’est pas statique : il pose des questions et rend possibles des actions qui révèlent des biais, exigent de l’explicabilité et s’adaptent aux espaces sociotechniques où les systèmes se déploient. Par exemple, une carte pourrait interroger : quels groupes sociaux seront impactés négativement par cet algorithme et pourquoi ?, exigeant des concepteurs une analyse critique des données d’entraînement et de leurs restrictions. Une autre pourrait questionner : Quelles valeurs ce modèle priorise-t-il (efficacité, précision, équité) et comment pourraient-elles entrer en conflit ?, interrogeant la fausse neutralité qui enveloppe les technologies algorithmiques. À l’échelle mondiale, une carte questionnerait l’évolutivité : Comment un algorithme serait-il mis en œuvre dans des contextes culturels et sociaux différents ?, permettant que les résultats soient flexibles et adaptatifs.
 
@@ -125,7 +132,9 @@ Notre analyse montre que ces supports cognitifs, bien que pratiques, ne sont pas
 Face à cet écueil, une possibilité est la transformation de ces outils en espaces de co-design délibératif. Des méthodologies adaptatives, comme les « ethics cards » ou les récits narratifs, illustrent cette voie : elles ne dictent pas des principes, mais facilitent un questionnement critique, continu et contextuel tout au long du cycle de vie de l’artefact. Néanmoins, il est nécessaire de faire des observations directes des applications à des cas particuliers qui permettent d’étudier les effets pratiques de ce type de délibérations.
 
 L’idée de considérer la philosophie et l’éthique comme un « design conceptuel » est une alternative critique intéressante dans un monde techno-social qui nécessite de réfléchir au design à plusieurs échelles. Néanmoins, les designs conceptuels concrets (frameworks et toolkits) doivent faire l’objet d’une analyse critique afin d’éviter une nouvelle instrumentalisation.
+
 ## Bibliographie {.unnumbered .bibliographie}
+
 Barth, Adam D and Datta, Anupam and Mitchell, John and Nissenbaum, Helen F., Privacy and Contextual Integrity: Framework and Applications (2007). Showcased in \"The Logic of Privacy,\" The Economist, January 2007, Proceedings of the IEEE Symposium on Security and Privacy, May 2006, Available at SSRN: <https://ssrn.com/abstract=2567438>
 
 Besançon, A. (1994). L’image interdite: une histoire intellectuelle de l’iconoclasme. Fayard.

@@ -170,10 +170,6 @@ Méthode : pour chaque chapitre, les citations auteur-date du texte sont rapproc
     - Rousso, Henry. 1990. Le syndrome de Vichy (1944--198...) : Histoire et mémoire du régime de Vichy. Paris: Seuil.
     - Wieviorka, Annette. 1998. L’Ère du témoin. Paris: Plon.
 
-## SAUVAGE
-
-- **Pas d'article** : seule la proposition est disponible (sa bibliographie indicative est conservée provisoirement).
-
 ## SZONIECKY et ZREIK
 
 - Citations Pandoc (`[@clé]`) résolues automatiquement depuis `references.bib` : aucune citation orpheline signalée au rendu.

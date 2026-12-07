@@ -9,23 +9,22 @@ L'ordre alphabétique des auteurs est conservé **à l'intérieur** de chaque pa
 ### Partie I — Penser l'intelligence : cognition, abduction, épistémologie
 1. BLANES & LEMAIRE — Design de l'intelligence : l'espacentre, labyrinthe cognitif et IA
 2. PEQUIGNOT — « Cueillir entre » : discrimination abductive, esthétique et intelligence
-3. SAUVAGE — Quel design de l'intelligence pour structurer un esprit scientifique ?
 
 ### Partie II — IA générative : discours, apprentissages et métiers
-4. BEN AMOR & DURAMPART — Du génératif à l'agentique : effets sur les métiers de la communication
-5. MACÉ — Les 3 C : création, connexion, cognition en didactique des langues
-6. NOY, COLLET & TRICOT — L'IA et la temporalité de la recherche doctorale
-7. PEREA — Versions discursives d'objets géopolitiques
+3. BEN AMOR & DURAMPART — Du génératif à l'agentique : effets sur les métiers de la communication
+4. MACÉ — Les 3 C : création, connexion, cognition en didactique des langues
+5. NOY, COLLET & TRICOT — L'IA et la temporalité de la recherche doctorale
+6. PEREA — Versions discursives d'objets géopolitiques
 
 ### Partie III — Co-concevoir avec les acteurs : éthique, organisations, soin
-8. BONU — Un design sonore organisationnel : l'annonce du SAMU de Saint-Étienne
-9. CHOQUET — Management responsable et intelligences multiples : quels apports du design science ?
-10. DUQUE-BUITRAGO & OVIEDO — Éthique située pour le co-design d'algorithmes
-11. ELLOUZE — Co-concevoir l'intelligence : design participatif des technologies de santé numérique
+7. BONU — Un design sonore organisationnel : l'annonce du SAMU de Saint-Étienne
+8. CHOQUET — Management responsable et intelligences multiples : quels apports du design science ?
+9. DUQUE-BUITRAGO & OVIEDO — Éthique située pour le co-design d'algorithmes
+10. ELLOUZE — Co-concevoir l'intelligence : design participatif des technologies de santé numérique
 
 ### Partie IV — Intelligences collectives et écosystèmes hybrides
-12. LACOMBE — Une méthode de design de l'intelligence collective
-13. SZONIECKY & ZREIK — Habiter les écosystèmes hybrides
+11. LACOMBE — Une méthode de design de l'intelligence collective
+12. SZONIECKY & ZREIK — Habiter les écosystèmes hybrides
 
 Logique : I interroge ce qu'est l'intelligence (cognition, inférence, esprit scientifique) ; II traite des effets de l'IA générative sur le langage, l'enseignement et les professions ; III réunit les démarches de conception menées avec les usagers et les organisations ; IV ouvre sur l'intelligence collective et les milieux vivants.
 
