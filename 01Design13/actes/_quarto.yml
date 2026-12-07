@@ -38,6 +38,7 @@ book:
       chapters:
         - chapitres/07-lacombe.qmd
         - chapitres/12-szoniecky.qmd
+    - index-termes.qmd
 
 lang: fr
 bibliography: references.bib
@@ -47,6 +48,7 @@ toc: true
 toc-depth: 1
 toc-title: "Table des matières"
 crossref:
+  chapters: false
   fig-prefix: Figure
   tbl-prefix: Tableau
 filters:
