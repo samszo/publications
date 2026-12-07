@@ -73,6 +73,7 @@
 
 
 \usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
 \usepackage{multirow}
 \usepackage{calc} % for calculating minipage widths
 % Correct order of tables after \paragraph or \subparagraph
@@ -135,19 +136,16 @@
 \newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
 
 \ifLuaTeX
-\usepackage[bidi=basic]{babel}
+\usepackage[bidi=basic,shorthands=off]{babel}
 \else
-\usepackage[bidi=default]{babel}
+\usepackage[bidi=default,shorthands=off]{babel}
 \fi
 \ifPDFTeX
 \else
 \babelfont{rm}[]{Futura}
 \fi
-% get rid of language-specific shorthands (see #6817):
-\let\LanguageShortHands\languageshorthands
-\def\languageshorthands#1{}
 \ifLuaTeX
-  \usepackage[english]{selnolig} % disable illegal ligatures
+  \usepackage{selnolig} % disable illegal ligatures
 \fi
 
 
@@ -181,7 +179,7 @@
 \RedeclareSectionCommand[beforeskip=0.3\textheight,afterskip=1.5em,innerskip=0pt]{chapter}
 \renewcommand*{\chapterlinesformat}[3]{\centering #3\par}
 \renewcommand*{\raggedchapter}{\centering}
-\newcommand{\chapterauteurs}[1]{\begin{center}\scshape #1\end{center}\clearpage}
+\newcommand{\chapterauteurs}[2]{\begin{center}{\scshape #1}\par\vspace{0.8em}{\footnotesize #2}\end{center}\clearpage}
 \usepackage{imakeidx}
 \makeindex[intoc,title=Index,columns=2,options=-s style/index.ist]
 \AtEndDocument{\printindex}
@@ -248,6 +246,10 @@
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
 \hypersetup{
   pdftitle={Design de l'intelligence},
   pdfauthor={Sous la direction de Khaldoun ZREIK \& Samuel SZONIECKY},
@@ -277,7 +279,6 @@ sciences et technologies de la conception}
 
 \renewcommand*\contentsname{Table des matières}
 {
-\hypersetup{linkcolor=}
 \setcounter{tocdepth}{0}
 \tableofcontents
 }
@@ -7249,6 +7250,7 @@ de naviguer dans des environnements hétérogènes et incertains. Le
 tableau ci-dessous en présente une application au management
 responsable\index{Management responsable} et à l'IA :
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.0841}}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.9159}}@{}}
@@ -7293,6 +7295,7 @@ des algorithmes\,: transparence, contrôle humain, protection des
 données, attention aux externalités sociales et environnementales
 (Cherif \& Lemoine, 2019). \\
 \end{longtable}
+}
 
 \emph{Source : tableau réalisé par les autrices de la communication.}
 
@@ -7831,7 +7834,7 @@ Desbiolles, J. (2019). IA et big data : L'ère de l'entreprise agile et
 collaborative. {[}Artificial Intelligence and Big Data: the era of the
 agile and collaborative enterprise{]}~\emph{Revue Française De
 Comptabilité,~}(537), 44-45. Retrieved from
-\url{https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2}
+\href{https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2}{https://www.proquest.com/trade-journals/ia-et-big-data-lère-de-lentreprise-agile/docview/2348213470/se-2}
 
 d'Iribarne, A. (2017). L'entreprise libérée et les «talents»: un
 avènement annonce?.~\emph{Revue internationale de psychosociologie et de
@@ -9220,6 +9223,7 @@ constats et illustre, par des cas précis, la manière dont la conception,
 les usages et les contextes d'appropriation\index{Appropriation}
 interagissent au sein du dispositif Keesense.
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1060}}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4812}}
@@ -9254,6 +9258,7 @@ et du confort de port. & Alertes automatiques en cas de variation
 anormale ; possibilité pour le patient de consulter ses données via
 l'application ; ajustements de l'habillement pour port prolongé. \\
 \end{longtable}
+}
 
 Ces résultats, organisés selon les quatre axes théoriques de la grille
 d'analyse montre que le dispositif de santé
@@ -9792,6 +9797,7 @@ Rappelons en quelques points clés.
   synonymes du tableau 1.
 \end{itemize}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0800}}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2800}}
@@ -9817,6 +9823,7 @@ d'Espeyran \\
 0 & concept, thème & la biodiversité, le design, l'intelligence
 collective \\
 \end{longtable}
+}
 
 \begin{itemize}
 \tightlist
@@ -10944,7 +10951,7 @@ un cycle continu de « pulsations existentielles » --- ou cycles de
 sémiose\index{Semiose@Sémiose} ---, qui orchestre la circulation des
 flux d'information entre le milieu matériel extérieur et l'intériorité
 cognitive des actants. Comme nous l'avons formalisé (Szoniecky, 2024) à
-l'aide d'Augustin Berque (Berque, 2009a) et du Groupe µ (µ et al.,
+l'aide d'Augustin Berque (Berque, 2009a) et du Groupe µ ({µ et al.},
 2015), chaque pulsation existentielle engage une respiration entre
 l'univers ambiant et le monde intérieur. Ce cycle s'éclaire à la lumière
 de l'économie politique des affects théorisée par Gabriel Tarde
@@ -11872,7 +11879,7 @@ l'expérimentation délicate d'habiter ensemble la Terre.
 
 \markright{Bibliographie}
 
-\phantomsection\label{refs}
+\protect\phantomsection\label{refs}
 \begin{CSLReferences}{1}{0}
 \bibitem[\citeproctext]{ref-alombert2023}
 Alombert, A. (2023). Panser la bêtise artificielle. \emph{Appareil},
@@ -12138,7 +12145,7 @@ Wiesner, M. J. (1883). \emph{La faculté motrice des plantes}.
 \url{https://www.zotero.org/support/dev/web_api/v3/basics}
 
 \bibitem[\citeproctext]{ref-uxb52015}
-µG., Edeline, F., \& Klinkenberg, J.-M. (2015). \emph{Principia
+{µG., Edeline, F., \& Klinkenberg, J.-M.} (2015). \emph{Principia
 semiotica : Aux sources du sens}. Les impressions nouvelles éditions.
 
 \end{CSLReferences}

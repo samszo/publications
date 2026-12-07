@@ -18,7 +18,7 @@
 \RedeclareSectionCommand[beforeskip=0.3\textheight,afterskip=1.5em,innerskip=0pt]{chapter}
 \renewcommand*{\chapterlinesformat}[3]{\centering #3\par}
 \renewcommand*{\raggedchapter}{\centering}
-\newcommand{\chapterauteurs}[1]{\begin{center}\scshape #1\end{center}\clearpage}
+\newcommand{\chapterauteurs}[2]{\begin{center}{\scshape #1}\par\vspace{0.8em}{\footnotesize #2}\end{center}\clearpage}
 \usepackage{imakeidx}
 \makeindex[intoc,title=Index,columns=2,options=-s style/index.ist]
 \AtEndDocument{\printindex}

@@ -1,6 +1,11 @@
 project:
   type: book
   output-dir: _book
+  resources:
+    - style/logo01Design13.jpg
+  post-render:
+    - outils/index_html.py
+    - outils/telechargements.py
 
 book:
   title: "Design de l'intelligence"
@@ -9,6 +14,7 @@ book:
     - "Sous la direction de Khaldoun ZREIK & Samuel SZONIECKY"
   publisher: "Europia Productions"
   date: "2026"
+  downloads: [pdf, docx]
   chapters:
     - index.qmd
     - chapitres/00-introduction.qmd
@@ -46,11 +52,13 @@ crossref:
 filters:
   - style/auteurs.lua
   - style/index.lua
+  - style/telechargements.lua
 
 format:
   html:
     theme: cosmo
     css: style/01d.css
+    include-before-body: style/banniere.html
     lang: fr
     toc: true
     toc-depth: 2

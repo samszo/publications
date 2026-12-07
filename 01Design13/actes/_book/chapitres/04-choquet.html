@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.26">
+<meta name="generator" content="quarto-1.10.20">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA – Design de l'intelligence</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,15 +40,14 @@ ul.task-list li input[type="checkbox"] {
 <link href="../chapitres/03-bonu.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-27c261d06b905028a18691de25d09dde.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d3f7f8e73c8d287b30bcf59c2b563615.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -111,6 +116,25 @@ ul.task-list li input[type="checkbox"] {
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="../">Design de l’intelligence</a> 
+        <div class="sidebar-tools-main">
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Design-de-l-intelligence.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="../Design-de-l-intelligence.docx">
+              <i class="bi bi-file-word pe-1"></i>
+            Download Docx
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -258,6 +282,14 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<div class="banniere-01d" role="banner" aria-label="01D.13 — Design de l'intelligence"></div>
+<script>
+// bannière placée en tête de page, sur toute la largeur, au-dessus du sommaire
+document.addEventListener("DOMContentLoaded", function () {
+  var b = document.querySelector(".banniere-01d");
+  if (b) document.body.prepend(b);
+});
+</script>
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapitres/03-bonu.html">Co-concevoir avec les acteurs : éthique, organisations, soin</a></li><li class="breadcrumb-item"><a href="../chapitres/04-choquet.html"><span class="chapter-title">Contre l’homogénéisation algorithmique : concevoir la convergence des régimes de savoir. Une approche en design science des dispositifs collaboratifs intégrant l’IA</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -286,6 +318,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="affiliation">
 <p>2 UCLouvain &amp; Ichec Management School Bruxelles.</p>
 </div>
+</div>
+<div class="telechargements">
+<p>Télécharger ce chapitre : <a href="../telechargements/04-choquet.pdf" class="telecharger telecharger-pdf" download="">PDF</a> <a href="../telechargements/04-choquet.docx" class="telecharger telecharger-docx" download="">DOCX</a></p>
 </div>
 <div class="resume">
 <p><strong>Résumé.</strong> Cet article interroge la capacité des dispositifs sociotechniques intégrant <span id="idx-1" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle</span> à soutenir une convergence entre intelligences humaines et artificielles sans en réduire l’hétérogénéité. En mobilisant le modèle des cinq esprits de Gardner et l’approche <span id="idx-2" class="idx" data-entree="Design!science">design science,</span> nous analysons une expérimentation conduite avec l’outil NotebookLM. Les résultats mettent en évidence une tendance à l’homogénéisation des contenus produits et à une forme de circularité épistémique, conduisant à l’effacement progressif de certaines dimensions, notamment <span id="idx-3" class="idx" data-entree="Inclusion">l’inclusion</span> des profils <span id="idx-4" class="idx" data-entree="Inclusion">neurodivergents.</span> L’article propose alors de conceptualiser la convergence comme un problème de coordination entre régimes de savoir hétérogènes. Il identifie trois exigences de conception pour les dispositifs collaboratifs : distinguer les provenances des savoirs, maintenir des boucles explicites de validation humaine et développer une réflexivité sur la généalogie des sources mobilisées. Ces résultats contribuent à une approche critique du design des environnements intégrant <span id="idx-5" class="idx" data-entree="Intelligence artificielle">l’intelligence artificielle.</span></p>

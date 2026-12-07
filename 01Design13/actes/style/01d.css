@@ -13,3 +13,10 @@ h1.title, h2, h3 { font-variant: small-caps; }
 #index-ouvrage dd { margin: 0 0 0 1.2em; font-size: .92em; }
 #index-ouvrage .sous { display: block; font-style: italic; margin-top: .2em; }
 #index-ouvrage .sous + .ref, #index-ouvrage .sous ~ .ref { margin-left: 1.2em; }
+/* liens de téléchargement du chapitre (style/telechargements.lua) */
+.telechargements { text-align: center; margin: -1em 0 2em; font-size: .9em; }
+.telechargements p { margin: 0; }
+.telechargements a.telecharger { display: inline-block; margin: 0 .3em; padding: .15em .7em; border: 1px solid var(--cyan-01d); border-radius: 3px; text-decoration: none; font-variant: small-caps; }
+.telechargements a.telecharger:hover { background: var(--cyan-01d); color: #fff; }
+/* bannière en tête de toutes les pages (style/banniere.html) */
+.banniere-01d { width: 100%; height: clamp(110px, 16vw, 230px); background: url("logo01Design13.jpg") no-repeat center / contain, linear-gradient(90deg, #598883, #65998F); }
